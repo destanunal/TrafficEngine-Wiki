@@ -1,0 +1,27 @@
+---
+title: "Çalışan bir kavşak kur"
+---
+
+import Kit, {Figure} from "@site/src/components/Kit"
+
+<Kit ids="traffic_light traffic_sign_post traffic_light_controller traffic_light_linker wrench traffic_light_request_button"/>
+
+<Figure file="junction" alt="Çalışan bir kavşak kur"/>
+
+## İki hareket grubu oluştur
+
+1. Düz zeminde iki yolu kesiştir. Her girişe sürücüye bakan bir lamba koy. Kontrolcüyü erişilebilir yere yerleştir. İlk denemede dört lamba da görüş alanında olsun.
+
+2. Kontrolcüyü İngiliz anahtarıyla aç. Programı düzenle ve otomatiği seç. Kuzey–güneye 1 numara ve 12 saniye, doğu–batıya 2 numara ve 8 saniye yeşil ver. Deneme için tetikleyiciyi Yok olarak bırak. Onayla.
+
+## Dört lambayı eşzamanla
+
+3. Her lambayı anahtarla aç. Üç lamba seç, kontrol modunu trafik lambası kontrolcüsüne getir ve yön numarasını gir. Kuzey ve güney 1, doğu ve batı 2 alır. Deneme için birinde sayacı aç.
+
+4. Bağlayıcının önceki kaynağını Shift + havaya sağ tıkla temizle. Eğilip tekerlekle bağlama moduna geç. Kontrolcüye, ardından her lambaya sağ tıkla. Her tıklamanın bağlantı mesajını kontrol et.
+
+## Tam çevrimi sına
+
+5. İki eksenin sırayla yeşile dönmesini izle. Karşılıklı yönler eşleşmeli. Kesişen yol da yeşilse kimlikleri ve [zamanlamayı](./timing.mdx) karşılaştır. Tek lamba uymuyorsa modunu ve bağlı yüzü kontrol et.
+
+6. En son [geçidi](./crossing.mdx) ekle. İstek tetikleyicisinden önce ayrı zamanlanan dönüşler dâhil her araç yönüyle dene.

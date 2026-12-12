@@ -1,0 +1,21 @@
+---
+title: "Fazlar ve sıralı programlar"
+---
+
+import Kit from "@site/src/components/Kit"
+
+<Kit ids="traffic_light_controller traffic_light"/>
+
+## Kontrolcü sırası
+
+Kontrolcü programında her yön satırı kavşaktan bir geçiş sırasıdır. Sırayı ayarlamak için satırları yukarı veya aşağı taşı. Yalnızca birlikte geçebilen karşılıklı yönlere aynı kimliği ver. Çakışan dönüşe ayrı bir satır aç.
+
+Otomatik mod kırmızı süreyi hesaplar. Elle modunda yeşil ve kırmızı süreleri pozitif olmalı, toplamları tüm satırlarda eşit kalmalıdır. Otomatik değerlerle başla. Yeşili iki saniye uzatırsan aynı satırdaki kırmızıyı iki saniye azalt ve diğer yönlerin sığdığını kontrol et. Doğrulama reddederse ortak çevrimi uzat.
+
+## Geçişler
+
+Sarı süresini belirle ve yeşil öncesi geçiş için kırmızı + sarı, sarı veya yok seç. Sonda yanıp sönme yeşil bitmeden uyarır. Yeşil sonunu ve sonraki yeşilin öncesini sürücü açısından ayrı ayrı izle.
+
+## Yerel fazlar
+
+Bağımsız lambada Kontrol’den kendi programını seç ve programı düzenle. Satır ekle, her renk ve süreyi belirle, sırayı kontrol et. 8 saniye kırmızı, 6 yeşil ve 2 sarı dene. Haricî tetikleyiciden önce tekrarlanan çevrimi sına. Bağımsız döngüler farklı anlarda başlayabilir. Eşzamanlama için tek [kontrolcü](./controller.mdx) kullan.

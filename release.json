@@ -1,0 +1,10 @@
+{
+  "version": "2.6",
+  "channel": "release",
+  "run": 48376099614,
+  "workflow": "80bdf1c16ce719e45bb5cf1020f56e5819138988",
+  "sources": {
+    "1.21.1": "9867d2d7bfe964adb08cc38c3658d8a208a60a48",
+    "1.20.1": "6e35d492324cd7a01534f38afa7a375782c3a2b6"
+  }
+}

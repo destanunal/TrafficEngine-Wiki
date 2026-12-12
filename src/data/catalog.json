@@ -1,0 +1,8520 @@
+{
+  "version": "2.6",
+  "entries": [
+    {
+      "id": "asphalt",
+      "block": true,
+      "helper": false,
+      "group": "roads",
+      "name": [
+        "Asphalt",
+        "Asfalt"
+      ],
+      "model": "trafficengine:block/asphalt",
+      "state": 1,
+      "color": false
+    },
+    {
+      "id": "cracked_asphalt",
+      "block": true,
+      "helper": false,
+      "group": "roads",
+      "name": [
+        "Damaged Asphalt",
+        "Hasarlı Asfalt"
+      ],
+      "model": "trafficengine:block/cracked_asphalt",
+      "state": 1,
+      "color": false
+    },
+    {
+      "id": "heavy_cracked_asphalt",
+      "block": true,
+      "helper": false,
+      "group": "roads",
+      "name": [
+        "Heavy Damaged Asphalt",
+        "Ağır Hasarlı Asfalt"
+      ],
+      "model": "trafficengine:block/heavy_cracked_asphalt",
+      "state": 1,
+      "color": false
+    },
+    {
+      "id": "light_asphalt",
+      "block": true,
+      "helper": false,
+      "group": "roads",
+      "name": [
+        "Light Asphalt",
+        "Açık Renk Asfalt"
+      ],
+      "model": "trafficengine:block/light_asphalt",
+      "state": 1,
+      "color": false
+    },
+    {
+      "id": "dark_asphalt",
+      "block": true,
+      "helper": false,
+      "group": "roads",
+      "name": [
+        "Dark Asphalt",
+        "Koyu Renk Asfalt"
+      ],
+      "model": "trafficengine:block/dark_asphalt",
+      "state": 1,
+      "color": false
+    },
+    {
+      "id": "dirty_asphalt",
+      "block": true,
+      "helper": false,
+      "group": "roads",
+      "name": [
+        "Dirty Asphalt",
+        "Kirli Asfalt"
+      ],
+      "model": "trafficengine:block/dirty_asphalt",
+      "state": 1,
+      "color": false
+    },
+    {
+      "id": "asphalt_slope",
+      "block": true,
+      "helper": false,
+      "group": "roads",
+      "name": [
+        "Asphalt Slope",
+        "Asfalt Eğimi"
+      ],
+      "model": "trafficengine:block/asphalt_slope_2",
+      "state": 8,
+      "color": false
+    },
+    {
+      "id": "cracked_asphalt_slope",
+      "block": true,
+      "helper": false,
+      "group": "roads",
+      "name": [
+        "Cracked Asphalt Slope",
+        "Çatlak Asfalt Eğimi"
+      ],
+      "model": "trafficengine:block/cracked_asphalt_slope_2",
+      "state": 8,
+      "color": false
+    },
+    {
+      "id": "heavy_cracked_asphalt_slope",
+      "block": true,
+      "helper": false,
+      "group": "roads",
+      "name": [
+        "Heavily Cracked Asphalt Slope",
+        "Ağır Çatlak Asfalt Eğimi"
+      ],
+      "model": "trafficengine:block/heavy_cracked_asphalt_slope_2",
+      "state": 8,
+      "color": false
+    },
+    {
+      "id": "light_asphalt_slope",
+      "block": true,
+      "helper": false,
+      "group": "roads",
+      "name": [
+        "Light Asphalt Slope",
+        "Açık Asfalt Eğimi"
+      ],
+      "model": "trafficengine:block/light_asphalt_slope_2",
+      "state": 8,
+      "color": false
+    },
+    {
+      "id": "dark_asphalt_slope",
+      "block": true,
+      "helper": false,
+      "group": "roads",
+      "name": [
+        "Dark Asphalt Slope",
+        "Koyu Asfalt Eğimi"
+      ],
+      "model": "trafficengine:block/dark_asphalt_slope_2",
+      "state": 8,
+      "color": false
+    },
+    {
+      "id": "dirty_asphalt_slope",
+      "block": true,
+      "helper": false,
+      "group": "roads",
+      "name": [
+        "Dirty Asphalt Slope",
+        "Kirli Asfalt Eğimi"
+      ],
+      "model": "trafficengine:block/dirty_asphalt_slope_2",
+      "state": 8,
+      "color": false
+    },
+    {
+      "id": "concrete",
+      "block": true,
+      "helper": false,
+      "group": "roads",
+      "name": [
+        "Concrete",
+        "Beton"
+      ],
+      "model": "trafficengine:block/concrete",
+      "state": 1,
+      "color": false
+    },
+    {
+      "id": "concrete_slope",
+      "block": true,
+      "helper": false,
+      "group": "roads",
+      "name": [
+        "Concrete Slope",
+        "Beton Eğimi"
+      ],
+      "model": "trafficengine:block/concrete_slope_2",
+      "state": 8,
+      "color": false
+    },
+    {
+      "id": "sidewalk",
+      "block": true,
+      "helper": false,
+      "group": "roads",
+      "name": [
+        "Paved Sidewalk",
+        "Kaldırım Taşı"
+      ],
+      "model": "trafficengine:block/sidewalk",
+      "state": 1,
+      "color": false
+    },
+    {
+      "id": "sidewalk_slope",
+      "block": true,
+      "helper": false,
+      "group": "roads",
+      "name": [
+        "Sidewalk Slope",
+        "Kaldırım Eğimi"
+      ],
+      "model": "trafficengine:block/sidewalk_slope_2",
+      "state": 8,
+      "color": false
+    },
+    {
+      "id": "bus_shelter_roof",
+      "block": true,
+      "helper": false,
+      "group": "shelter",
+      "name": [
+        "Bus Shelter Roof",
+        "Otobüs Durağı Çatısı"
+      ],
+      "model": "trafficengine:block/bus_shelter/roof",
+      "state": 4,
+      "color": false
+    },
+    {
+      "id": "bus_shelter_back",
+      "block": true,
+      "helper": false,
+      "group": "shelter",
+      "name": [
+        "Bus Shelter Glass Panel",
+        "Otobüs Durağı Cam Paneli"
+      ],
+      "model": "minecraft:block/block",
+      "state": 84,
+      "color": false
+    },
+    {
+      "id": "bus_shelter_left_end",
+      "block": true,
+      "helper": false,
+      "group": "shelter",
+      "name": [
+        "Bus Shelter Left End",
+        "Otobüs Durağı Sol Uç Paneli"
+      ],
+      "model": "minecraft:block/block",
+      "state": 84,
+      "color": false
+    },
+    {
+      "id": "bus_shelter_right_end",
+      "block": true,
+      "helper": false,
+      "group": "shelter",
+      "name": [
+        "Bus Shelter Right End",
+        "Otobüs Durağı Sağ Uç Paneli"
+      ],
+      "model": "minecraft:block/block",
+      "state": 84,
+      "color": false
+    },
+    {
+      "id": "bus_shelter_bench",
+      "block": true,
+      "helper": false,
+      "group": "shelter",
+      "name": [
+        "Bus Shelter Bench",
+        "Otobüs Durağı Bankı"
+      ],
+      "model": "trafficengine:block/bus_shelter/bench",
+      "state": 20,
+      "color": false
+    },
+    {
+      "id": "bus_shelter_door",
+      "block": true,
+      "helper": false,
+      "group": "shelter",
+      "name": [
+        "Bus Shelter Sliding Door",
+        "Otobüs Durağı Sürgülü Kapısı"
+      ],
+      "model": "minecraft:block/block",
+      "state": 48,
+      "color": false
+    },
+    {
+      "id": "speed_bump",
+      "block": true,
+      "helper": false,
+      "group": "roads",
+      "name": [
+        "Speed Bump",
+        "Hız Tümseği"
+      ],
+      "model": "trafficengine:block/speed_bump",
+      "state": 4,
+      "color": false
+    },
+    {
+      "id": "rubber_speed_bump",
+      "block": true,
+      "helper": false,
+      "group": "roads",
+      "name": [
+        "Asphalt Speed Bump",
+        "Asfalt Hız Tümseği"
+      ],
+      "model": "trafficengine:block/asphalt_speed_bump_00",
+      "state": 16,
+      "color": true
+    },
+    {
+      "id": "traffic_island_bollard",
+      "block": true,
+      "helper": false,
+      "group": "street",
+      "name": [
+        "Traffic Island Bollard",
+        "Refüj Başı Dubası"
+      ],
+      "model": "trafficengine:block/traffic_island_bollard_right_unlit",
+      "state": 16,
+      "color": false
+    },
+    {
+      "id": "wide_speed_bump",
+      "block": true,
+      "helper": false,
+      "group": "roads",
+      "name": [
+        "Wide Speed Bump",
+        "Geniş Hız Tümseği"
+      ],
+      "model": "trafficengine:block/wide_speed_bump",
+      "state": 4,
+      "color": false
+    },
+    {
+      "id": "bike_lane_separator",
+      "block": true,
+      "helper": false,
+      "group": "street",
+      "name": [
+        "Bike Lane Separator",
+        "Bisiklet Yolu Ayırıcı"
+      ],
+      "model": "trafficengine:block/bike_lane_separator",
+      "state": 8,
+      "color": true
+    },
+    {
+      "id": "concrete_barrier",
+      "block": true,
+      "helper": false,
+      "group": "street",
+      "name": [
+        "Concrete Barrier",
+        "Beton Bariyer"
+      ],
+      "model": "trafficengine:block/concrete_barrier",
+      "state": 7,
+      "color": true
+    },
+    {
+      "id": "asphalt_curb",
+      "block": true,
+      "helper": false,
+      "group": "roads",
+      "name": [
+        "Asphalt with Curb",
+        "Kaldırımlı Asfalt"
+      ],
+      "model": "trafficengine:block/asphalt/curb/asphalt_curb",
+      "state": 20,
+      "color": false
+    },
+    {
+      "id": "concrete_curb",
+      "block": true,
+      "helper": false,
+      "group": "roads",
+      "name": [
+        "Concrete with Curb",
+        "Kaldırımlı Beton"
+      ],
+      "model": "trafficengine:block/concrete/curb/concrete_curb",
+      "state": 20,
+      "color": false
+    },
+    {
+      "id": "concrete_curb_slope",
+      "block": true,
+      "helper": false,
+      "group": "roads",
+      "name": [
+        "Concrete with Curb Slope",
+        "Kaldırımlı Beton Eğimi"
+      ],
+      "model": "trafficengine:block/concrete/curb/concrete_curb_2",
+      "state": 160,
+      "color": false
+    },
+    {
+      "id": "asphalt_curb_slope",
+      "block": true,
+      "helper": false,
+      "group": "roads",
+      "name": [
+        "Asphalt with Curb Slope",
+        "Kaldırımlı Asfalt Eğimi"
+      ],
+      "model": "trafficengine:block/asphalt/curb/asphalt_curb_2",
+      "state": 160,
+      "color": false
+    },
+    {
+      "id": "traffic_sign_workbench",
+      "block": true,
+      "helper": false,
+      "group": "signs",
+      "name": [
+        "Traffic Sign Workbench",
+        "Trafik Levhası Çalışma Masası"
+      ],
+      "model": "trafficengine:block/traffic_sign_workbench",
+      "state": 4,
+      "color": false
+    },
+    {
+      "id": "road_salt",
+      "block": true,
+      "helper": false,
+      "group": "roads",
+      "name": [
+        "Road Salt",
+        "Yol Tuzu"
+      ],
+      "model": "trafficengine:item/road_salt",
+      "state": 3,
+      "color": false
+    },
+    {
+      "id": "hydraulic_bollard",
+      "block": true,
+      "helper": false,
+      "group": "access",
+      "name": [
+        "Hydraulic Bollard",
+        "Hidrolik Duba"
+      ],
+      "model": "trafficengine:block/hydraulic_bollard/8",
+      "state": 10,
+      "color": false
+    },
+    {
+      "id": "pedestrian_railing",
+      "block": true,
+      "helper": false,
+      "group": "street",
+      "name": [
+        "Pedestrian Railing",
+        "Yaya Korkuluğu"
+      ],
+      "model": "item/pedestrian_railing",
+      "state": 160,
+      "color": false
+    },
+    {
+      "id": "pedestrian_railing_gate",
+      "block": true,
+      "helper": false,
+      "group": "street",
+      "name": [
+        "Pedestrian Railing Gate",
+        "Yaya Korkuluğu Kapısı"
+      ],
+      "model": "trafficengine:block/pedestrian_railing_gate/gray_closed",
+      "state": 32,
+      "color": false
+    },
+    {
+      "id": "sloped_pedestrian_railing",
+      "block": true,
+      "helper": false,
+      "group": "street",
+      "name": [
+        "Sloped Pedestrian Railing",
+        "Eğimli Yaya Korkuluğu"
+      ],
+      "model": "item/sloped_pedestrian_railing",
+      "state": 1152,
+      "color": false
+    },
+    {
+      "id": "chevron_panel",
+      "block": true,
+      "helper": false,
+      "group": "direction",
+      "name": [
+        "Curve Direction Sign",
+        "Viraj Yön Levhası"
+      ],
+      "model": "item/chevron_panel",
+      "state": 128,
+      "color": false
+    },
+    {
+      "id": "temporary_pedestrian_fence",
+      "block": true,
+      "helper": false,
+      "group": "street",
+      "name": [
+        "Pedestrian Safety Barrier",
+        "Yaya Güvenlik Bariyeri"
+      ],
+      "model": "item/temporary_pedestrian_fence",
+      "state": 9,
+      "color": false
+    },
+    {
+      "id": "highway_direction_sign",
+      "block": true,
+      "helper": false,
+      "group": "direction",
+      "name": [
+        "Large Road Sign",
+        "Büyük Yol Tabelası"
+      ],
+      "model": "trafficengine:block/highway_direction_sign",
+      "state": 128,
+      "color": false
+    },
+    {
+      "id": "large_road_direction_sign",
+      "block": true,
+      "helper": false,
+      "group": "direction",
+      "name": [
+        "Highway Sign",
+        "Otoban Tabelası"
+      ],
+      "model": "trafficengine:block/large_road_direction_sign",
+      "state": 128,
+      "color": false
+    },
+    {
+      "id": "road_direction_sign",
+      "block": true,
+      "helper": false,
+      "group": "direction",
+      "name": [
+        "Road Sign",
+        "Yol Tabelası"
+      ],
+      "model": "trafficengine:block/road_direction_sign",
+      "state": 128,
+      "color": false
+    },
+    {
+      "id": "variable_speed_sign",
+      "block": true,
+      "helper": false,
+      "group": "displays",
+      "name": [
+        "Electronic Speed Limit",
+        "Elektronik Hız Limiti"
+      ],
+      "model": "trafficengine:block/variable_speed_sign",
+      "state": 128,
+      "color": false
+    },
+    {
+      "id": "traffic_pole_base",
+      "block": true,
+      "helper": false,
+      "group": "poles",
+      "name": [
+        "Traffic Pole Base",
+        "Trafik Direği Tabanı"
+      ],
+      "model": "trafficengine:block/traffic_pole_base_connected",
+      "state": 18,
+      "color": false
+    },
+    {
+      "id": "traffic_sign_post",
+      "block": true,
+      "helper": false,
+      "group": "poles",
+      "name": [
+        "Traffic Sign Post",
+        "Trafik Levhası Direği"
+      ],
+      "model": "trafficengine:block/traffic_sign_post",
+      "state": 15,
+      "color": false
+    },
+    {
+      "id": "curved_traffic_pole",
+      "block": true,
+      "helper": false,
+      "group": "poles",
+      "name": [
+        "Curved Traffic Pole",
+        "Kavisli Trafik Direği"
+      ],
+      "model": "item/curved_traffic_pole",
+      "state": 80,
+      "color": false
+    },
+    {
+      "id": "traffic_sign",
+      "block": true,
+      "helper": false,
+      "group": "signs",
+      "name": [
+        "Traffic Sign",
+        "Trafik Levhası"
+      ],
+      "model": "trafficengine:block/sign/circle",
+      "state": 344,
+      "color": false
+    },
+    {
+      "id": "double_traffic_sign",
+      "block": true,
+      "helper": false,
+      "group": "signs",
+      "name": [
+        "Double-Sided Traffic Sign",
+        "Çift Taraflı Trafik Levhası"
+      ],
+      "model": "item/double_traffic_sign",
+      "state": 192,
+      "color": false
+    },
+    {
+      "id": "town_sign",
+      "block": true,
+      "helper": false,
+      "group": "direction",
+      "name": [
+        "Town Sign",
+        "Şehir Tabelası"
+      ],
+      "model": "trafficengine:block/town_sign_front",
+      "state": 12,
+      "color": false
+    },
+    {
+      "id": "street_sign",
+      "block": true,
+      "helper": false,
+      "group": "direction",
+      "name": [
+        "Street Sign",
+        "Sokak Tabelası"
+      ],
+      "model": "trafficengine:block/street_sign",
+      "state": 8,
+      "color": true
+    },
+    {
+      "id": "house_number_sign",
+      "block": true,
+      "helper": false,
+      "group": "direction",
+      "name": [
+        "House Number Sign",
+        "Kapı Numarası Tabelası"
+      ],
+      "model": "trafficengine:block/house_number_sign",
+      "state": 4,
+      "color": true
+    },
+    {
+      "id": "traffic_light",
+      "block": true,
+      "helper": false,
+      "group": "signals",
+      "name": [
+        "Traffic Light",
+        "Trafik Lambası"
+      ],
+      "model": "trafficengine:block/traffic_light/preview",
+      "state": 32,
+      "color": true
+    },
+    {
+      "id": "double_traffic_light",
+      "block": true,
+      "helper": false,
+      "group": "signals",
+      "name": [
+        "Double-Sided Traffic Light",
+        "Çift Taraflı Trafik Lambası"
+      ],
+      "model": "item/double_traffic_light",
+      "state": 65,
+      "color": true
+    },
+    {
+      "id": "horizontal_traffic_light",
+      "block": true,
+      "helper": false,
+      "group": "signals",
+      "name": [
+        "Horizontal Traffic Light",
+        "Yatay Trafik Lambası"
+      ],
+      "model": "trafficengine:block/traffic_light/horizontal_preview",
+      "state": 28,
+      "color": true
+    },
+    {
+      "id": "traffic_light_controller",
+      "block": true,
+      "helper": false,
+      "group": "controller",
+      "name": [
+        "Traffic Light Controller",
+        "Trafik Lambası Kontrolcüsü"
+      ],
+      "model": "trafficengine:block/traffic_light_controller",
+      "state": 4,
+      "color": false
+    },
+    {
+      "id": "traffic_light_request_button",
+      "block": true,
+      "helper": false,
+      "group": "controller",
+      "name": [
+        "Traffic Light Request Button",
+        "Trafik Lambası Talep Butonu"
+      ],
+      "model": "trafficengine:block/traffic_light_request_button",
+      "state": 152,
+      "color": false
+    },
+    {
+      "id": "street_lamp",
+      "block": true,
+      "helper": false,
+      "group": "lamps",
+      "name": [
+        "Street Lamp",
+        "Sokak Lambası"
+      ],
+      "model": "trafficengine:block/street_lamp",
+      "state": 8,
+      "color": true
+    },
+    {
+      "id": "double_street_lamp",
+      "block": true,
+      "helper": false,
+      "group": "lamps",
+      "name": [
+        "Double Street Lamp",
+        "Çift Sokak Lambası"
+      ],
+      "model": "trafficengine:block/double_street_lamp",
+      "state": 8,
+      "color": true
+    },
+    {
+      "id": "small_double_street_lamp",
+      "block": true,
+      "helper": false,
+      "group": "lamps",
+      "name": [
+        "Small Double Street Lamp",
+        "Küçük Çift Sokak Lambası"
+      ],
+      "model": "trafficengine:block/small_double_street_lamp",
+      "state": 8,
+      "color": true
+    },
+    {
+      "id": "fluorescent_tube_lamp",
+      "block": true,
+      "helper": false,
+      "group": "lamps",
+      "name": [
+        "Fluorescent Tube Lamp",
+        "Floresan Lamba"
+      ],
+      "model": "trafficengine:block/fluorescent_tube_lamp",
+      "state": 21,
+      "color": true
+    },
+    {
+      "id": "white_delineator",
+      "block": true,
+      "helper": false,
+      "group": "street",
+      "name": [
+        "Delineator",
+        "Kenar Dikmesi"
+      ],
+      "model": "trafficengine:block/white_delineator",
+      "state": 4,
+      "color": false
+    },
+    {
+      "id": "yellow_delineator",
+      "block": true,
+      "helper": false,
+      "group": "street",
+      "name": [
+        "Yellow Delineator",
+        "Sarı Kenar Dikmesi"
+      ],
+      "model": "trafficengine:block/yellow_delineator",
+      "state": 4,
+      "color": false
+    },
+    {
+      "id": "red_delineator",
+      "block": true,
+      "helper": false,
+      "group": "street",
+      "name": [
+        "Red Delineator",
+        "Kırmızı Kenar Dikmesi"
+      ],
+      "model": "trafficengine:block/red_delineator",
+      "state": 4,
+      "color": false
+    },
+    {
+      "id": "small_white_delineator",
+      "block": true,
+      "helper": false,
+      "group": "street",
+      "name": [
+        "Small Delineator",
+        "Küçük Kenar Dikmesi"
+      ],
+      "model": "trafficengine:block/small_white_delineator",
+      "state": 4,
+      "color": false
+    },
+    {
+      "id": "small_yellow_delineator",
+      "block": true,
+      "helper": false,
+      "group": "street",
+      "name": [
+        "Small Yellow Delineator",
+        "Küçük Sarı Kenar Dikmesi"
+      ],
+      "model": "trafficengine:block/small_yellow_delineator",
+      "state": 4,
+      "color": false
+    },
+    {
+      "id": "guardrail",
+      "block": true,
+      "helper": false,
+      "group": "street",
+      "name": [
+        "Guardrail",
+        "Otokorkuluk"
+      ],
+      "model": "trafficengine:block/guardrail",
+      "state": 40,
+      "color": true
+    },
+    {
+      "id": "paint_bucket",
+      "block": true,
+      "helper": false,
+      "group": "brush",
+      "name": [
+        "Paint Bucket",
+        "Boya Kovası"
+      ],
+      "model": "trafficengine:block/paint_bucket/0",
+      "state": 36,
+      "color": true
+    },
+    {
+      "id": "traffic_cone",
+      "block": true,
+      "helper": false,
+      "group": "street",
+      "name": [
+        "Traffic Cone",
+        "Trafik Konisi"
+      ],
+      "model": "trafficengine:block/traffic_cone",
+      "state": 1,
+      "color": true
+    },
+    {
+      "id": "traffic_bollard",
+      "block": true,
+      "helper": false,
+      "group": "street",
+      "name": [
+        "Flexible Delineator",
+        "Esnek Delinatör"
+      ],
+      "model": "trafficengine:block/traffic_bollard",
+      "state": 1,
+      "color": true
+    },
+    {
+      "id": "traffic_barrel",
+      "block": true,
+      "helper": false,
+      "group": "street",
+      "name": [
+        "Traffic Barrel",
+        "Trafik Varili"
+      ],
+      "model": "trafficengine:block/traffic_barrel",
+      "state": 1,
+      "color": true
+    },
+    {
+      "id": "road_barrier_fence",
+      "block": true,
+      "helper": false,
+      "group": "street",
+      "name": [
+        "Road Barrier Fence",
+        "Yol Bariyeri Çiti"
+      ],
+      "model": "trafficengine:block/road_barrier_fence",
+      "state": 4,
+      "color": true
+    },
+    {
+      "id": "boom_barrier",
+      "block": true,
+      "helper": false,
+      "group": "access",
+      "name": [
+        "Boom Barrier",
+        "Kollu Bariyer"
+      ],
+      "model": "trafficengine:block/boom_barrier",
+      "state": 4,
+      "color": false
+    },
+    {
+      "id": "boom_barrier_part",
+      "block": true,
+      "helper": true,
+      "group": "access",
+      "name": [
+        "boom_barrier_part",
+        "boom_barrier_part"
+      ],
+      "model": null,
+      "state": 2,
+      "color": false
+    },
+    {
+      "id": "retractable_barrier",
+      "block": true,
+      "helper": false,
+      "group": "access",
+      "name": [
+        "Retractable Scissor Barrier",
+        "Katlanır Makas Bariyer"
+      ],
+      "model": "trafficengine:block/retractable_barrier",
+      "state": 14,
+      "color": false
+    },
+    {
+      "id": "led_device_part",
+      "block": true,
+      "helper": true,
+      "group": "displays",
+      "name": [
+        "led_device_part",
+        "led_device_part"
+      ],
+      "model": null,
+      "state": 1,
+      "color": false
+    },
+    {
+      "id": "traffic_display",
+      "block": true,
+      "helper": false,
+      "group": "displays",
+      "name": [
+        "Traffic Information Display",
+        "Trafik Bilgi Ekranı"
+      ],
+      "model": "trafficengine:block/traffic_display",
+      "state": 22,
+      "color": false
+    },
+    {
+      "id": "large_traffic_display",
+      "block": true,
+      "helper": false,
+      "group": "displays",
+      "name": [
+        "Large Traffic Information Display",
+        "Büyük Trafik Bilgi Ekranı"
+      ],
+      "model": "trafficengine:block/large_traffic_display",
+      "state": 22,
+      "color": false
+    },
+    {
+      "id": "warning_light",
+      "block": true,
+      "helper": false,
+      "group": "warning",
+      "name": [
+        "Warning Light",
+        "Uyarı Işığı"
+      ],
+      "model": "trafficengine:block/warning_light/single",
+      "state": 256,
+      "color": false
+    },
+    {
+      "id": "led_light",
+      "block": true,
+      "helper": false,
+      "group": "displays",
+      "name": [
+        "LED Display",
+        "LED Ekran"
+      ],
+      "model": "trafficengine:block/led_light",
+      "state": 26,
+      "color": false
+    },
+    {
+      "id": "reflector",
+      "block": true,
+      "helper": false,
+      "group": "street",
+      "name": [
+        "Reflector",
+        "Reflektör"
+      ],
+      "model": "trafficengine:block/reflector",
+      "state": 4,
+      "color": true
+    },
+    {
+      "id": "manhole",
+      "block": true,
+      "helper": false,
+      "group": "street",
+      "name": [
+        "Manhole",
+        "Rögar"
+      ],
+      "model": "trafficengine:block/manhole",
+      "state": 4,
+      "color": false
+    },
+    {
+      "id": "manhole_cover",
+      "block": true,
+      "helper": false,
+      "group": "street",
+      "name": [
+        "Manhole Cover",
+        "Rögar Kapağı"
+      ],
+      "model": "trafficengine:block/manhole_cover",
+      "state": 8,
+      "color": false
+    },
+    {
+      "id": "road_gully",
+      "block": true,
+      "helper": false,
+      "group": "street",
+      "name": [
+        "Road Gully",
+        "Yağmur Suyu Izgarası"
+      ],
+      "model": "trafficengine:block/road_gully",
+      "state": 8,
+      "color": false
+    },
+    {
+      "id": "boom_barrier_arm",
+      "block": false,
+      "helper": false,
+      "group": "access",
+      "name": [
+        "Boom Barrier Arm Section",
+        "Bariyer Kol Parçası"
+      ],
+      "model": "minecraft:block/block",
+      "state": 0,
+      "color": false
+    },
+    {
+      "id": "blueprint_tool",
+      "block": false,
+      "helper": false,
+      "group": "blueprint",
+      "name": [
+        "Structure Blueprint Tool",
+        "Yapı Planı Aracı"
+      ],
+      "model": "minecraft:block/block",
+      "state": 0,
+      "color": false
+    },
+    {
+      "id": "wrench",
+      "block": false,
+      "helper": false,
+      "group": "tools",
+      "name": [
+        "Wrench",
+        "İngiliz Anahtarı"
+      ],
+      "model": "trafficengine:item/wrench",
+      "state": 0,
+      "color": false
+    },
+    {
+      "id": "traffic_light_linker",
+      "block": false,
+      "helper": false,
+      "group": "controller",
+      "name": [
+        "Traffic Light Linker",
+        "Trafik Lambası Bağlayıcı"
+      ],
+      "model": "trafficengine:item/traffic_light_linker",
+      "state": 0,
+      "color": false
+    },
+    {
+      "id": "paint_brush",
+      "block": false,
+      "helper": false,
+      "group": "brush",
+      "name": [
+        "Paint Brush",
+        "Boya Fırçası"
+      ],
+      "model": "trafficengine:item/paint_brush",
+      "state": 0,
+      "color": false
+    },
+    {
+      "id": "netherite_road_construction_tool",
+      "block": false,
+      "helper": false,
+      "group": "construction",
+      "name": [
+        "Road Construction Tool",
+        "Yol Yapım Aracı"
+      ],
+      "model": "trafficengine:item/netherite_road_construction_tool",
+      "state": 0,
+      "color": false
+    },
+    {
+      "id": "hammer",
+      "block": false,
+      "helper": false,
+      "group": "tools",
+      "name": [
+        "Hammer",
+        "Çekiç"
+      ],
+      "model": "trafficengine:item/hammer",
+      "state": 0,
+      "color": false
+    },
+    {
+      "id": "street_lamp_config_card",
+      "block": false,
+      "helper": false,
+      "group": "lamps",
+      "name": [
+        "Street Lamp Configuration Card",
+        "Sokak Lambası Yapılandırma Kartı"
+      ],
+      "model": "trafficengine:item/street_lamp_config_card",
+      "state": 0,
+      "color": false
+    },
+    {
+      "id": "creative_pattern_catalogue",
+      "block": false,
+      "helper": false,
+      "group": "signs",
+      "name": [
+        "Pattern Catalogue",
+        "Desen Kataloğu"
+      ],
+      "model": "trafficengine:item/creative_pattern_catalogue",
+      "state": 0,
+      "color": false
+    }
+  ],
+  "recipes": [
+    {
+      "file": "asphalt_curb.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "trafficengine:asphalt"
+        ],
+        [
+          "trafficengine:asphalt"
+        ],
+        [
+          ""
+        ],
+        [
+          "trafficengine:asphalt"
+        ],
+        [
+          "trafficengine:asphalt"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "asphalt_curb",
+      "count": 4,
+      "loaders": [
+        "common"
+      ]
+    },
+    {
+      "file": "asphalt_curb_slope.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "trafficengine:asphalt_curb"
+        ],
+        [
+          "trafficengine:asphalt_curb"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "asphalt_curb_slope",
+      "count": 16,
+      "loaders": [
+        "common"
+      ]
+    },
+    {
+      "file": "bike_lane_separator.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          ""
+        ],
+        [
+          "minecraft:white_dye"
+        ],
+        [
+          ""
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "bike_lane_separator",
+      "count": 4,
+      "loaders": [
+        "common"
+      ]
+    },
+    {
+      "file": "blueprint_tool.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "minecraft:paper"
+        ],
+        [
+          "minecraft:paper"
+        ],
+        [
+          "minecraft:lapis_lazuli"
+        ],
+        [
+          "minecraft:paper"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "minecraft:redstone"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "blueprint_tool",
+      "count": 1,
+      "loaders": [
+        "common"
+      ]
+    },
+    {
+      "file": "boom_barrier.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "minecraft:redstone"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "minecraft:orange_concrete"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ]
+      ],
+      "result": "boom_barrier",
+      "count": 1,
+      "loaders": [
+        "common"
+      ]
+    },
+    {
+      "file": "boom_barrier_arm.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "minecraft:red_dye"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "boom_barrier_arm",
+      "count": 4,
+      "loaders": [
+        "common"
+      ]
+    },
+    {
+      "file": "bus_shelter_back.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "minecraft:iron_nugget"
+        ],
+        [
+          "minecraft:glass_pane"
+        ],
+        [
+          "minecraft:iron_nugget"
+        ],
+        [
+          "minecraft:iron_nugget"
+        ],
+        [
+          "minecraft:glass_pane"
+        ],
+        [
+          "minecraft:iron_nugget"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "bus_shelter_back",
+      "count": 4,
+      "loaders": [
+        "common"
+      ]
+    },
+    {
+      "file": "bus_shelter_bench.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "minecraft:spruce_slab"
+        ],
+        [
+          "minecraft:spruce_slab"
+        ],
+        [
+          "minecraft:spruce_slab"
+        ],
+        [
+          "minecraft:iron_nugget"
+        ],
+        [
+          ""
+        ],
+        [
+          "minecraft:iron_nugget"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "bus_shelter_bench",
+      "count": 2,
+      "loaders": [
+        "common"
+      ]
+    },
+    {
+      "file": "bus_shelter_door.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "minecraft:iron_nugget"
+        ],
+        [
+          "minecraft:glass_pane"
+        ],
+        [
+          "minecraft:iron_nugget"
+        ],
+        [
+          "minecraft:iron_nugget"
+        ],
+        [
+          "minecraft:glass_pane"
+        ],
+        [
+          "minecraft:iron_nugget"
+        ],
+        [
+          ""
+        ],
+        [
+          "minecraft:iron_nugget"
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "bus_shelter_door",
+      "count": 1,
+      "loaders": [
+        "common"
+      ]
+    },
+    {
+      "file": "bus_shelter_glass_from_left_end.json",
+      "type": "minecraft:crafting_shapeless",
+      "grid": [
+        [
+          "trafficengine:bus_shelter_left_end"
+        ]
+      ],
+      "result": "bus_shelter_back",
+      "count": 1,
+      "loaders": [
+        "common"
+      ]
+    },
+    {
+      "file": "bus_shelter_glass_from_right_end.json",
+      "type": "minecraft:crafting_shapeless",
+      "grid": [
+        [
+          "trafficengine:bus_shelter_right_end"
+        ]
+      ],
+      "result": "bus_shelter_back",
+      "count": 1,
+      "loaders": [
+        "common"
+      ]
+    },
+    {
+      "file": "bus_shelter_roof.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "minecraft:smooth_stone_slab"
+        ],
+        [
+          "minecraft:smooth_stone_slab"
+        ],
+        [
+          "minecraft:smooth_stone_slab"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "bus_shelter_roof",
+      "count": 4,
+      "loaders": [
+        "common"
+      ]
+    },
+    {
+      "file": "chevron_panel.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "minecraft:white_dye"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "minecraft:red_dye"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          ""
+        ],
+        [
+          "trafficengine:traffic_sign_post"
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "chevron_panel",
+      "count": 4,
+      "loaders": [
+        "common"
+      ]
+    },
+    {
+      "file": "concrete_curb.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "trafficengine:concrete"
+        ],
+        [
+          "trafficengine:concrete"
+        ],
+        [
+          "trafficengine:concrete"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "concrete_curb",
+      "count": 3,
+      "loaders": [
+        "common"
+      ]
+    },
+    {
+      "file": "concrete_curb_slope.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "trafficengine:concrete_curb"
+        ],
+        [
+          "trafficengine:concrete_curb"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "concrete_curb_slope",
+      "count": 16,
+      "loaders": [
+        "common"
+      ]
+    },
+    {
+      "file": "cracked_asphalt.json",
+      "type": "trafficengine:damageable_item_recipe",
+      "grid": [
+        [
+          "trafficengine:asphalt"
+        ],
+        [
+          "trafficengine:hammer"
+        ]
+      ],
+      "result": "cracked_asphalt",
+      "count": 1,
+      "loaders": [
+        "common"
+      ]
+    },
+    {
+      "file": "cracked_asphalt_slope.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "trafficengine:cracked_asphalt"
+        ],
+        [
+          "trafficengine:cracked_asphalt"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "cracked_asphalt_slope",
+      "count": 16,
+      "loaders": [
+        "common"
+      ]
+    },
+    {
+      "file": "creative_pattern_catalogue.json",
+      "type": "minecraft:crafting_shapeless",
+      "grid": [
+        [
+          "minecraft:book"
+        ],
+        [
+          "minecraft:paper"
+        ],
+        [
+          "minecraft:black_dye"
+        ]
+      ],
+      "result": "creative_pattern_catalogue",
+      "count": 1,
+      "loaders": [
+        "common"
+      ]
+    },
+    {
+      "file": "curved_traffic_pole.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          ""
+        ],
+        [
+          "trafficengine:traffic_sign_post"
+        ],
+        [
+          "trafficengine:traffic_sign_post"
+        ],
+        [
+          "trafficengine:traffic_sign_post"
+        ],
+        [
+          "trafficengine:traffic_sign_post"
+        ],
+        [
+          ""
+        ],
+        [
+          "trafficengine:traffic_sign_post"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "curved_traffic_pole",
+      "count": 1,
+      "loaders": [
+        "common"
+      ]
+    },
+    {
+      "file": "dark_asphalt.json",
+      "type": "minecraft:crafting_shapeless",
+      "grid": [
+        [
+          "trafficengine:asphalt"
+        ],
+        [
+          "trafficengine:asphalt"
+        ],
+        [
+          "trafficengine:asphalt"
+        ],
+        [
+          "trafficengine:asphalt"
+        ],
+        [
+          "trafficengine:asphalt"
+        ],
+        [
+          "trafficengine:asphalt"
+        ],
+        [
+          "trafficengine:asphalt"
+        ],
+        [
+          "trafficengine:asphalt"
+        ],
+        [
+          "minecraft:black_dye"
+        ]
+      ],
+      "result": "dark_asphalt",
+      "count": 8,
+      "loaders": [
+        "common"
+      ]
+    },
+    {
+      "file": "dark_asphalt_slope.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "trafficengine:dark_asphalt"
+        ],
+        [
+          "trafficengine:dark_asphalt"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "dark_asphalt_slope",
+      "count": 16,
+      "loaders": [
+        "common"
+      ]
+    },
+    {
+      "file": "dirty_asphalt.json",
+      "type": "minecraft:crafting_shapeless",
+      "grid": [
+        [
+          "trafficengine:asphalt"
+        ],
+        [
+          "trafficengine:asphalt"
+        ],
+        [
+          "trafficengine:asphalt"
+        ],
+        [
+          "trafficengine:asphalt"
+        ],
+        [
+          "trafficengine:asphalt"
+        ],
+        [
+          "trafficengine:asphalt"
+        ],
+        [
+          "trafficengine:asphalt"
+        ],
+        [
+          "trafficengine:asphalt"
+        ],
+        [
+          "minecraft:dirt"
+        ]
+      ],
+      "result": "dirty_asphalt",
+      "count": 8,
+      "loaders": [
+        "common"
+      ]
+    },
+    {
+      "file": "dirty_asphalt_slope.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "trafficengine:dirty_asphalt"
+        ],
+        [
+          "trafficengine:dirty_asphalt"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "dirty_asphalt_slope",
+      "count": 16,
+      "loaders": [
+        "common"
+      ]
+    },
+    {
+      "file": "double_traffic_light.json",
+      "type": "minecraft:crafting_shapeless",
+      "grid": [
+        [
+          "trafficengine:traffic_light"
+        ],
+        [
+          "trafficengine:traffic_light"
+        ]
+      ],
+      "result": "double_traffic_light",
+      "count": 1,
+      "loaders": [
+        "common"
+      ]
+    },
+    {
+      "file": "double_traffic_sign.json",
+      "type": "minecraft:crafting_shapeless",
+      "grid": [
+        [
+          "trafficengine:traffic_sign"
+        ],
+        [
+          "trafficengine:traffic_sign"
+        ]
+      ],
+      "result": "double_traffic_sign",
+      "count": 1,
+      "loaders": [
+        "common"
+      ]
+    },
+    {
+      "file": "heavy_cracked_asphalt.json",
+      "type": "trafficengine:damageable_item_recipe",
+      "grid": [
+        [
+          "trafficengine:cracked_asphalt"
+        ],
+        [
+          "trafficengine:hammer"
+        ]
+      ],
+      "result": "heavy_cracked_asphalt",
+      "count": 1,
+      "loaders": [
+        "common"
+      ]
+    },
+    {
+      "file": "heavy_cracked_asphalt_slope.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "trafficengine:heavy_cracked_asphalt"
+        ],
+        [
+          "trafficengine:heavy_cracked_asphalt"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "heavy_cracked_asphalt_slope",
+      "count": 16,
+      "loaders": [
+        "common"
+      ]
+    },
+    {
+      "file": "highway_direction_sign.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "minecraft:paper"
+        ],
+        [
+          "minecraft:paper"
+        ],
+        [
+          "minecraft:paper"
+        ],
+        [
+          ""
+        ],
+        [
+          "minecraft:green_dye"
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "highway_direction_sign",
+      "count": 1,
+      "loaders": [
+        "common"
+      ]
+    },
+    {
+      "file": "horizontal_traffic_light.json",
+      "type": "minecraft:crafting_shapeless",
+      "grid": [
+        [
+          "trafficengine:traffic_light"
+        ]
+      ],
+      "result": "horizontal_traffic_light",
+      "count": 1,
+      "loaders": [
+        "common"
+      ]
+    },
+    {
+      "file": "hydraulic_bollard.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          ""
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          ""
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "minecraft:piston"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "minecraft:redstone"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "minecraft:redstone"
+        ]
+      ],
+      "result": "hydraulic_bollard",
+      "count": 1,
+      "loaders": [
+        "common"
+      ]
+    },
+    {
+      "file": "large_road_direction_sign.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "trafficengine:highway_direction_sign"
+        ],
+        [
+          "trafficengine:highway_direction_sign"
+        ],
+        [
+          "trafficengine:highway_direction_sign"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ]
+      ],
+      "result": "large_road_direction_sign",
+      "count": 1,
+      "loaders": [
+        "common"
+      ]
+    },
+    {
+      "file": "large_traffic_display.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "trafficengine:traffic_display"
+        ],
+        [
+          "trafficengine:traffic_display"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "large_traffic_display",
+      "count": 1,
+      "loaders": [
+        "common"
+      ]
+    },
+    {
+      "file": "led_light.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "minecraft:glass_pane"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "minecraft:glass_pane"
+        ],
+        [
+          "minecraft:redstone_lamp"
+        ],
+        [
+          "minecraft:glass_pane"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "minecraft:redstone_lamp"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ]
+      ],
+      "result": "led_light",
+      "count": 1,
+      "loaders": [
+        "common"
+      ]
+    },
+    {
+      "file": "light_asphalt.json",
+      "type": "minecraft:crafting_shapeless",
+      "grid": [
+        [
+          "trafficengine:asphalt"
+        ],
+        [
+          "trafficengine:asphalt"
+        ],
+        [
+          "trafficengine:asphalt"
+        ],
+        [
+          "trafficengine:asphalt"
+        ],
+        [
+          "trafficengine:asphalt"
+        ],
+        [
+          "trafficengine:asphalt"
+        ],
+        [
+          "trafficengine:asphalt"
+        ],
+        [
+          "trafficengine:asphalt"
+        ],
+        [
+          "minecraft:white_dye"
+        ]
+      ],
+      "result": "light_asphalt",
+      "count": 8,
+      "loaders": [
+        "common"
+      ]
+    },
+    {
+      "file": "light_asphalt_slope.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "trafficengine:light_asphalt"
+        ],
+        [
+          "trafficengine:light_asphalt"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "light_asphalt_slope",
+      "count": 16,
+      "loaders": [
+        "common"
+      ]
+    },
+    {
+      "file": "netherite_road_construction_tool.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "minecraft:cobblestone"
+        ],
+        [
+          "minecraft:cobblestone"
+        ],
+        [
+          "minecraft:cobblestone"
+        ],
+        [
+          ""
+        ],
+        [
+          "minecraft:flint"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          "minecraft:stick"
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "netherite_road_construction_tool",
+      "count": 1,
+      "loaders": [
+        "common"
+      ]
+    },
+    {
+      "file": "pedestrian_railing.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "minecraft:iron_nugget"
+        ],
+        [
+          "minecraft:iron_nugget"
+        ],
+        [
+          "minecraft:iron_nugget"
+        ],
+        [
+          "minecraft:iron_bars"
+        ],
+        [
+          "minecraft:iron_bars"
+        ],
+        [
+          "minecraft:iron_bars"
+        ],
+        [
+          "minecraft:iron_nugget"
+        ],
+        [
+          "minecraft:iron_nugget"
+        ],
+        [
+          "minecraft:iron_nugget"
+        ]
+      ],
+      "result": "pedestrian_railing",
+      "count": 4,
+      "loaders": [
+        "common"
+      ]
+    },
+    {
+      "file": "pedestrian_railing_from_sloped.json",
+      "type": "minecraft:crafting_shapeless",
+      "grid": [
+        [
+          "trafficengine:sloped_pedestrian_railing"
+        ]
+      ],
+      "result": "pedestrian_railing",
+      "count": 1,
+      "loaders": [
+        "common"
+      ]
+    },
+    {
+      "file": "pedestrian_railing_gate.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "minecraft:iron_nugget"
+        ],
+        [
+          "trafficengine:pedestrian_railing"
+        ],
+        [
+          "minecraft:iron_nugget"
+        ],
+        [
+          "minecraft:iron_nugget"
+        ],
+        [
+          "trafficengine:pedestrian_railing"
+        ],
+        [
+          "minecraft:iron_nugget"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "pedestrian_railing_gate",
+      "count": 1,
+      "loaders": [
+        "common"
+      ]
+    },
+    {
+      "file": "retractable_barrier.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          ""
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          ""
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          ""
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          ""
+        ],
+        [
+          "minecraft:iron_ingot"
+        ]
+      ],
+      "result": "retractable_barrier",
+      "count": 2,
+      "loaders": [
+        "common"
+      ]
+    },
+    {
+      "file": "road_direction_sign.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "minecraft:paper"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          ""
+        ],
+        [
+          "minecraft:green_dye"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "road_direction_sign",
+      "count": 1,
+      "loaders": [
+        "common"
+      ]
+    },
+    {
+      "file": "road_salt.json",
+      "type": "minecraft:crafting_shapeless",
+      "grid": [
+        [
+          "minecraft:sand"
+        ],
+        [
+          "minecraft:bone_meal"
+        ]
+      ],
+      "result": "road_salt",
+      "count": 4,
+      "loaders": [
+        "common"
+      ]
+    },
+    {
+      "file": "rubber_speed_bump.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          ""
+        ],
+        [
+          "minecraft:white_dye"
+        ],
+        [
+          ""
+        ],
+        [
+          "trafficengine:asphalt"
+        ],
+        [
+          "trafficengine:asphalt"
+        ],
+        [
+          "trafficengine:asphalt"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "rubber_speed_bump",
+      "count": 6,
+      "loaders": [
+        "common"
+      ]
+    },
+    {
+      "file": "sidewalk.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "trafficengine:concrete"
+        ],
+        [
+          "trafficengine:concrete"
+        ],
+        [
+          ""
+        ],
+        [
+          "trafficengine:concrete"
+        ],
+        [
+          "trafficengine:concrete"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "sidewalk",
+      "count": 4,
+      "loaders": [
+        "common"
+      ]
+    },
+    {
+      "file": "sidewalk_slope.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "trafficengine:sidewalk"
+        ],
+        [
+          "trafficengine:sidewalk"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "sidewalk_slope",
+      "count": 16,
+      "loaders": [
+        "common"
+      ]
+    },
+    {
+      "file": "sloped_pedestrian_railing.json",
+      "type": "minecraft:crafting_shapeless",
+      "grid": [
+        [
+          "trafficengine:pedestrian_railing"
+        ]
+      ],
+      "result": "sloped_pedestrian_railing",
+      "count": 1,
+      "loaders": [
+        "common"
+      ]
+    },
+    {
+      "file": "speed_bump.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "minecraft:black_dye"
+        ],
+        [
+          "minecraft:yellow_dye"
+        ],
+        [
+          "minecraft:black_dye"
+        ],
+        [
+          "trafficengine:concrete"
+        ],
+        [
+          "trafficengine:concrete"
+        ],
+        [
+          "trafficengine:concrete"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "speed_bump",
+      "count": 6,
+      "loaders": [
+        "common"
+      ]
+    },
+    {
+      "file": "temporary_pedestrian_fence.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "minecraft:iron_bars"
+        ],
+        [
+          "minecraft:iron_bars"
+        ],
+        [
+          "minecraft:iron_bars"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "minecraft:orange_concrete"
+        ],
+        [
+          "minecraft:orange_concrete"
+        ],
+        [
+          "minecraft:orange_concrete"
+        ]
+      ],
+      "result": "temporary_pedestrian_fence",
+      "count": 6,
+      "loaders": [
+        "common"
+      ]
+    },
+    {
+      "file": "traffic_display.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "minecraft:glass_pane"
+        ],
+        [
+          "trafficengine:led_light"
+        ],
+        [
+          "minecraft:glass_pane"
+        ],
+        [
+          "minecraft:redstone"
+        ],
+        [
+          "minecraft:comparator"
+        ],
+        [
+          "minecraft:redstone"
+        ]
+      ],
+      "result": "traffic_display",
+      "count": 1,
+      "loaders": [
+        "common"
+      ]
+    },
+    {
+      "file": "traffic_pole_base.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          ""
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          ""
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "minecraft:smooth_stone"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          ""
+        ],
+        [
+          "minecraft:smooth_stone"
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "traffic_pole_base",
+      "count": 4,
+      "loaders": [
+        "common"
+      ]
+    },
+    {
+      "file": "variable_speed_sign.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "minecraft:glass_pane"
+        ],
+        [
+          "minecraft:comparator"
+        ],
+        [
+          "minecraft:glass_pane"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "minecraft:redstone"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ]
+      ],
+      "result": "variable_speed_sign",
+      "count": 1,
+      "loaders": [
+        "common"
+      ]
+    },
+    {
+      "file": "warning_light.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "minecraft:redstone"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "minecraft:glowstone_dust"
+        ],
+        [
+          "trafficengine:traffic_sign_post"
+        ],
+        [
+          "minecraft:glowstone_dust"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "minecraft:redstone"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ]
+      ],
+      "result": "warning_light",
+      "count": 1,
+      "loaders": [
+        "common"
+      ]
+    },
+    {
+      "file": "wide_speed_bump.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "trafficengine:speed_bump"
+        ],
+        [
+          "trafficengine:speed_bump"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "wide_speed_bump",
+      "count": 1,
+      "loaders": [
+        "common"
+      ]
+    },
+    {
+      "file": "asphalt.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "#minecraft:coals"
+        ],
+        [
+          "minecraft:gravel"
+        ],
+        [
+          "#minecraft:coals"
+        ],
+        [
+          "minecraft:gravel"
+        ],
+        [
+          "#minecraft:coals"
+        ],
+        [
+          "minecraft:gravel"
+        ],
+        [
+          "#minecraft:coals"
+        ],
+        [
+          "minecraft:gravel"
+        ],
+        [
+          "#minecraft:coals"
+        ]
+      ],
+      "result": "asphalt",
+      "count": 8,
+      "loaders": [
+        "fabric"
+      ]
+    },
+    {
+      "file": "asphalt_slope.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "trafficengine:asphalt"
+        ],
+        [
+          "trafficengine:asphalt"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "asphalt_slope",
+      "count": 8,
+      "loaders": [
+        "fabric",
+        "neoforge",
+        "forge"
+      ]
+    },
+    {
+      "file": "concrete.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "minecraft:gravel"
+        ],
+        [
+          "minecraft:sand"
+        ],
+        [
+          ""
+        ],
+        [
+          "minecraft:sand"
+        ],
+        [
+          "minecraft:gravel"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "concrete",
+      "count": 4,
+      "loaders": [
+        "fabric"
+      ]
+    },
+    {
+      "file": "concrete_barrier.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          ""
+        ],
+        [
+          "minecraft:smooth_stone_slab"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          "minecraft:smooth_stone_slab"
+        ],
+        [
+          ""
+        ],
+        [
+          "minecraft:smooth_stone_slab"
+        ],
+        [
+          "minecraft:smooth_stone"
+        ],
+        [
+          "minecraft:smooth_stone_slab"
+        ]
+      ],
+      "result": "concrete_barrier",
+      "count": 6,
+      "loaders": [
+        "fabric",
+        "neoforge",
+        "forge"
+      ]
+    },
+    {
+      "file": "concrete_slope.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "trafficengine:concrete"
+        ],
+        [
+          "trafficengine:concrete"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "concrete_slope",
+      "count": 8,
+      "loaders": [
+        "fabric",
+        "neoforge",
+        "forge"
+      ]
+    },
+    {
+      "file": "double_street_lamp.json",
+      "type": "minecraft:crafting_shapeless",
+      "grid": [
+        [
+          "trafficengine:street_lamp"
+        ],
+        [
+          "trafficengine:street_lamp"
+        ]
+      ],
+      "result": "double_street_lamp",
+      "count": 1,
+      "loaders": [
+        "fabric",
+        "neoforge",
+        "forge"
+      ]
+    },
+    {
+      "file": "fluorescent_tube_lamp.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "minecraft:iron_nugget"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "minecraft:iron_nugget"
+        ],
+        [
+          "minecraft:glowstone_dust"
+        ],
+        [
+          "minecraft:glowstone_dust"
+        ],
+        [
+          "minecraft:glowstone_dust"
+        ],
+        [
+          "minecraft:glass_pane"
+        ],
+        [
+          "minecraft:glass_pane"
+        ],
+        [
+          "minecraft:glass_pane"
+        ]
+      ],
+      "result": "fluorescent_tube_lamp",
+      "count": 3,
+      "loaders": [
+        "fabric"
+      ]
+    },
+    {
+      "file": "guardrail.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          ""
+        ],
+        [
+          "trafficengine:traffic_sign_post"
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "guardrail",
+      "count": 6,
+      "loaders": [
+        "fabric",
+        "neoforge",
+        "forge"
+      ]
+    },
+    {
+      "file": "house_number_sign.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          ""
+        ],
+        [
+          "minecraft:iron_nugget"
+        ],
+        [
+          ""
+        ],
+        [
+          "minecraft:iron_nugget"
+        ],
+        [
+          "minecraft:quartz"
+        ],
+        [
+          "minecraft:iron_nugget"
+        ],
+        [
+          ""
+        ],
+        [
+          "minecraft:iron_nugget"
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "house_number_sign",
+      "count": 1,
+      "loaders": [
+        "fabric"
+      ]
+    },
+    {
+      "file": "iron_hammer.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          ""
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "minecraft:iron_nugget"
+        ],
+        [
+          ""
+        ],
+        [
+          "minecraft:stick"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "minecraft:stick"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "hammer",
+      "count": 1,
+      "loaders": [
+        "fabric"
+      ]
+    },
+    {
+      "file": "manhole.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "minecraft:stone_brick_wall"
+        ],
+        [
+          "minecraft:ladder"
+        ],
+        [
+          "minecraft:stone_brick_wall"
+        ],
+        [
+          "minecraft:stone_brick_wall"
+        ],
+        [
+          "minecraft:ladder"
+        ],
+        [
+          "minecraft:stone_brick_wall"
+        ],
+        [
+          "minecraft:stone_brick_wall"
+        ],
+        [
+          "minecraft:ladder"
+        ],
+        [
+          "minecraft:stone_brick_wall"
+        ]
+      ],
+      "result": "manhole",
+      "count": 3,
+      "loaders": [
+        "fabric",
+        "neoforge",
+        "forge"
+      ]
+    },
+    {
+      "file": "manhole_cover.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "minecraft:iron_trapdoor"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          "trafficengine:manhole"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "manhole_cover",
+      "count": 1,
+      "loaders": [
+        "fabric",
+        "neoforge",
+        "forge"
+      ]
+    },
+    {
+      "file": "paint_brush.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "minecraft:feather"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          "minecraft:iron_nugget"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          "minecraft:stick"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "paint_brush",
+      "count": 1,
+      "loaders": [
+        "fabric"
+      ]
+    },
+    {
+      "file": "paint_bucket.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          ""
+        ],
+        [
+          "minecraft:iron_nugget"
+        ],
+        [
+          ""
+        ],
+        [
+          "minecraft:iron_nugget"
+        ],
+        [
+          "minecraft:bucket"
+        ],
+        [
+          "minecraft:iron_nugget"
+        ],
+        [
+          ""
+        ],
+        [
+          "minecraft:iron_nugget"
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "paint_bucket",
+      "count": 1,
+      "loaders": [
+        "fabric"
+      ]
+    },
+    {
+      "file": "reflector.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "minecraft:quartz"
+        ],
+        [
+          "minecraft:glow_ink_sac"
+        ],
+        [
+          "minecraft:quartz"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "reflector",
+      "count": 2,
+      "loaders": [
+        "fabric",
+        "neoforge",
+        "forge"
+      ]
+    },
+    {
+      "file": "road_barrier_fence.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "minecraft:red_dye"
+        ],
+        [
+          "minecraft:quartz"
+        ],
+        [
+          "minecraft:red_dye"
+        ],
+        [
+          "minecraft:red_dye"
+        ],
+        [
+          "minecraft:quartz"
+        ],
+        [
+          "minecraft:red_dye"
+        ],
+        [
+          "#minecraft:coals"
+        ],
+        [
+          "#minecraft:coals"
+        ],
+        [
+          "#minecraft:coals"
+        ]
+      ],
+      "result": "road_barrier_fence",
+      "count": 3,
+      "loaders": [
+        "fabric"
+      ]
+    },
+    {
+      "file": "road_gully.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "minecraft:iron_bars"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          "trafficengine:manhole"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "road_gully",
+      "count": 1,
+      "loaders": [
+        "fabric",
+        "neoforge",
+        "forge"
+      ]
+    },
+    {
+      "file": "small_double_street_lamp.json",
+      "type": "minecraft:crafting_shapeless",
+      "grid": [
+        [
+          "trafficengine:street_lamp"
+        ],
+        [
+          "minecraft:glowstone"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ]
+      ],
+      "result": "small_double_street_lamp",
+      "count": 1,
+      "loaders": [
+        "fabric",
+        "neoforge",
+        "forge"
+      ]
+    },
+    {
+      "file": "small_white_delineator.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "trafficengine:reflector"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          "minecraft:stick"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "small_white_delineator",
+      "count": 2,
+      "loaders": [
+        "fabric"
+      ]
+    },
+    {
+      "file": "stonecutter/asphalt_slope.json",
+      "type": "minecraft:stonecutting",
+      "grid": [
+        [
+          "trafficengine:asphalt"
+        ]
+      ],
+      "result": "asphalt_slope",
+      "count": 8,
+      "loaders": [
+        "fabric",
+        "neoforge",
+        "forge"
+      ]
+    },
+    {
+      "file": "stonecutter/concrete_barrier.json",
+      "type": "minecraft:stonecutting",
+      "grid": [
+        [
+          "minecraft:smooth_stone"
+        ]
+      ],
+      "result": "concrete_barrier",
+      "count": 2,
+      "loaders": [
+        "fabric",
+        "neoforge",
+        "forge"
+      ]
+    },
+    {
+      "file": "stonecutter/concrete_slope.json",
+      "type": "minecraft:stonecutting",
+      "grid": [
+        [
+          "trafficengine:concrete"
+        ]
+      ],
+      "result": "concrete_slope",
+      "count": 8,
+      "loaders": [
+        "fabric",
+        "neoforge",
+        "forge"
+      ]
+    },
+    {
+      "file": "stonecutter/town_sign.json",
+      "type": "minecraft:stonecutting",
+      "grid": [
+        [
+          "minecraft:iron_block"
+        ]
+      ],
+      "result": "town_sign",
+      "count": 6,
+      "loaders": [
+        "fabric",
+        "neoforge",
+        "forge"
+      ]
+    },
+    {
+      "file": "stonecutter/traffic_sign.json",
+      "type": "minecraft:stonecutting",
+      "grid": [
+        [
+          "minecraft:iron_block"
+        ]
+      ],
+      "result": "traffic_sign",
+      "count": 6,
+      "loaders": [
+        "fabric",
+        "neoforge",
+        "forge"
+      ]
+    },
+    {
+      "file": "stonecutter/traffic_sign_post.json",
+      "type": "minecraft:stonecutting",
+      "grid": [
+        [
+          "minecraft:iron_block"
+        ]
+      ],
+      "result": "traffic_sign_post",
+      "count": 32,
+      "loaders": [
+        "fabric",
+        "neoforge",
+        "forge"
+      ]
+    },
+    {
+      "file": "street_lamp.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          ""
+        ],
+        [
+          "minecraft:glowstone"
+        ],
+        [
+          "trafficengine:traffic_sign_post"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          "trafficengine:traffic_sign_post"
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "street_lamp",
+      "count": 3,
+      "loaders": [
+        "fabric"
+      ]
+    },
+    {
+      "file": "street_lamp_config_card.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "minecraft:copper_ingot"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          "minecraft:redstone"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "street_lamp_config_card",
+      "count": 1,
+      "loaders": [
+        "fabric"
+      ]
+    },
+    {
+      "file": "street_sign.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "minecraft:quartz"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "minecraft:quartz"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "street_sign",
+      "count": 4,
+      "loaders": [
+        "fabric",
+        "neoforge",
+        "forge"
+      ]
+    },
+    {
+      "file": "town_sign.json",
+      "type": "minecraft:crafting_shapeless",
+      "grid": [
+        [
+          "trafficengine:traffic_sign"
+        ]
+      ],
+      "result": "town_sign",
+      "count": 1,
+      "loaders": [
+        "fabric",
+        "neoforge",
+        "forge"
+      ]
+    },
+    {
+      "file": "traffic_barrel.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "minecraft:red_dye"
+        ],
+        [
+          "minecraft:red_dye"
+        ],
+        [
+          ""
+        ],
+        [
+          "minecraft:quartz"
+        ],
+        [
+          "minecraft:quartz"
+        ],
+        [
+          ""
+        ],
+        [
+          "#minecraft:coals"
+        ],
+        [
+          "#minecraft:coals"
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "traffic_barrel",
+      "count": 2,
+      "loaders": [
+        "fabric"
+      ]
+    },
+    {
+      "file": "traffic_bollard.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "minecraft:red_dye"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          "minecraft:quartz"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          "#minecraft:coals"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "traffic_bollard",
+      "count": 1,
+      "loaders": [
+        "fabric"
+      ]
+    },
+    {
+      "file": "traffic_cone.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          ""
+        ],
+        [
+          "minecraft:red_dye"
+        ],
+        [
+          ""
+        ],
+        [
+          "minecraft:red_dye"
+        ],
+        [
+          "minecraft:quartz"
+        ],
+        [
+          "minecraft:red_dye"
+        ],
+        [
+          "#minecraft:coals"
+        ],
+        [
+          "#minecraft:coals"
+        ],
+        [
+          "#minecraft:coals"
+        ]
+      ],
+      "result": "traffic_cone",
+      "count": 1,
+      "loaders": [
+        "fabric"
+      ]
+    },
+    {
+      "file": "traffic_light.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "minecraft:red_stained_glass_pane"
+        ],
+        [
+          "minecraft:redstone"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "minecraft:yellow_stained_glass_pane"
+        ],
+        [
+          "minecraft:redstone_lamp"
+        ],
+        [
+          "minecraft:comparator"
+        ],
+        [
+          "minecraft:green_stained_glass_pane"
+        ],
+        [
+          "minecraft:redstone"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ]
+      ],
+      "result": "traffic_light",
+      "count": 1,
+      "loaders": [
+        "fabric"
+      ]
+    },
+    {
+      "file": "traffic_light_controller.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "minecraft:redstone_torch"
+        ],
+        [
+          "minecraft:comparator"
+        ],
+        [
+          "minecraft:redstone_torch"
+        ],
+        [
+          "minecraft:redstone"
+        ],
+        [
+          "minecraft:gold_ingot"
+        ],
+        [
+          "minecraft:redstone"
+        ],
+        [
+          "minecraft:copper_ingot"
+        ],
+        [
+          "minecraft:iron_block"
+        ],
+        [
+          "minecraft:copper_ingot"
+        ]
+      ],
+      "result": "traffic_light_controller",
+      "count": 1,
+      "loaders": [
+        "fabric"
+      ]
+    },
+    {
+      "file": "traffic_light_linker.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "minecraft:redstone_torch"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          "minecraft:glass_pane"
+        ],
+        [
+          "minecraft:repeater"
+        ],
+        [
+          "minecraft:copper_ingot"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "minecraft:gold_nugget"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ]
+      ],
+      "result": "traffic_light_linker",
+      "count": 1,
+      "loaders": [
+        "fabric"
+      ]
+    },
+    {
+      "file": "traffic_light_request_button.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "minecraft:redstone_torch"
+        ],
+        [
+          "minecraft:light_weighted_pressure_plate"
+        ],
+        [
+          "minecraft:redstone_torch"
+        ],
+        [
+          "minecraft:redstone"
+        ],
+        [
+          "minecraft:copper_ingot"
+        ],
+        [
+          "minecraft:redstone"
+        ],
+        [
+          ""
+        ],
+        [
+          "trafficengine:traffic_sign_post"
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "traffic_light_request_button",
+      "count": 1,
+      "loaders": [
+        "fabric"
+      ]
+    },
+    {
+      "file": "traffic_sign.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          ""
+        ],
+        [
+          "trafficengine:traffic_sign_post"
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "traffic_sign",
+      "count": 3,
+      "loaders": [
+        "fabric",
+        "neoforge",
+        "forge"
+      ]
+    },
+    {
+      "file": "traffic_sign_post.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "traffic_sign_post",
+      "count": 6,
+      "loaders": [
+        "fabric",
+        "neoforge",
+        "forge"
+      ]
+    },
+    {
+      "file": "traffic_sign_workbench.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "trafficengine:paint_bucket"
+        ],
+        [
+          "trafficengine:paint_brush"
+        ],
+        [
+          "minecraft:flower_pot"
+        ],
+        [
+          "#minecraft:wooden_slabs"
+        ],
+        [
+          "#minecraft:wooden_slabs"
+        ],
+        [
+          "#minecraft:wooden_slabs"
+        ],
+        [
+          "#minecraft:logs"
+        ],
+        [
+          "minecraft:iron_nugget"
+        ],
+        [
+          "#minecraft:logs"
+        ]
+      ],
+      "result": "traffic_sign_workbench",
+      "count": 1,
+      "loaders": [
+        "fabric"
+      ]
+    },
+    {
+      "file": "white_delineator.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "trafficengine:reflector"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          "minecraft:stick"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          "minecraft:stick"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "white_delineator",
+      "count": 2,
+      "loaders": [
+        "fabric"
+      ]
+    },
+    {
+      "file": "wrench.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          ""
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          "minecraft:copper_ingot"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "wrench",
+      "count": 1,
+      "loaders": [
+        "fabric"
+      ]
+    },
+    {
+      "file": "asphalt.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "#minecraft:coals"
+        ],
+        [
+          "#c:gravels"
+        ],
+        [
+          "#minecraft:coals"
+        ],
+        [
+          "#c:gravels"
+        ],
+        [
+          "#minecraft:coals"
+        ],
+        [
+          "#c:gravels"
+        ],
+        [
+          "#minecraft:coals"
+        ],
+        [
+          "#c:gravels"
+        ],
+        [
+          "#minecraft:coals"
+        ]
+      ],
+      "result": "asphalt",
+      "count": 8,
+      "loaders": [
+        "neoforge"
+      ]
+    },
+    {
+      "file": "concrete.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "#c:gravels"
+        ],
+        [
+          "#c:sands"
+        ],
+        [
+          ""
+        ],
+        [
+          "#c:sands"
+        ],
+        [
+          "#c:gravels"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "concrete",
+      "count": 4,
+      "loaders": [
+        "neoforge"
+      ]
+    },
+    {
+      "file": "fluorescent_tube_lamp.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "#c:nuggets/iron"
+        ],
+        [
+          "#c:ingots/iron"
+        ],
+        [
+          "#c:nuggets/iron"
+        ],
+        [
+          "#c:dusts/glowstone"
+        ],
+        [
+          "#c:dusts/glowstone"
+        ],
+        [
+          "#c:dusts/glowstone"
+        ],
+        [
+          "#c:glass_panes/colorless"
+        ],
+        [
+          "#c:glass_panes/colorless"
+        ],
+        [
+          "#c:glass_panes/colorless"
+        ]
+      ],
+      "result": "fluorescent_tube_lamp",
+      "count": 3,
+      "loaders": [
+        "neoforge"
+      ]
+    },
+    {
+      "file": "house_number_sign.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          ""
+        ],
+        [
+          "#c:nuggets/iron"
+        ],
+        [
+          ""
+        ],
+        [
+          "#c:nuggets/iron"
+        ],
+        [
+          "minecraft:quartz"
+        ],
+        [
+          "#c:nuggets/iron"
+        ],
+        [
+          ""
+        ],
+        [
+          "#c:nuggets/iron"
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "house_number_sign",
+      "count": 1,
+      "loaders": [
+        "neoforge"
+      ]
+    },
+    {
+      "file": "iron_hammer.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          ""
+        ],
+        [
+          "#c:ingots/iron"
+        ],
+        [
+          "#c:nuggets/iron"
+        ],
+        [
+          ""
+        ],
+        [
+          "#c:rods/wooden"
+        ],
+        [
+          "#c:ingots/iron"
+        ],
+        [
+          "#c:rods/wooden"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "hammer",
+      "count": 1,
+      "loaders": [
+        "neoforge"
+      ]
+    },
+    {
+      "file": "paint_brush.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "#c:feathers"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          "#c:nuggets/iron"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          "#c:rods/wooden"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "paint_brush",
+      "count": 1,
+      "loaders": [
+        "neoforge"
+      ]
+    },
+    {
+      "file": "paint_bucket.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          ""
+        ],
+        [
+          "#c:nuggets/iron"
+        ],
+        [
+          ""
+        ],
+        [
+          "#c:nuggets/iron"
+        ],
+        [
+          "minecraft:bucket"
+        ],
+        [
+          "#c:nuggets/iron"
+        ],
+        [
+          ""
+        ],
+        [
+          "#c:nuggets/iron"
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "paint_bucket",
+      "count": 1,
+      "loaders": [
+        "neoforge"
+      ]
+    },
+    {
+      "file": "road_barrier_fence.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "#c:dyes/red"
+        ],
+        [
+          "minecraft:quartz"
+        ],
+        [
+          "#c:dyes/red"
+        ],
+        [
+          "#c:dyes/red"
+        ],
+        [
+          "minecraft:quartz"
+        ],
+        [
+          "#c:dyes/red"
+        ],
+        [
+          "#minecraft:coals"
+        ],
+        [
+          "#minecraft:coals"
+        ],
+        [
+          "#minecraft:coals"
+        ]
+      ],
+      "result": "road_barrier_fence",
+      "count": 3,
+      "loaders": [
+        "neoforge"
+      ]
+    },
+    {
+      "file": "small_white_delineator.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "trafficengine:reflector"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          "#c:rods/wooden"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "small_white_delineator",
+      "count": 2,
+      "loaders": [
+        "neoforge"
+      ]
+    },
+    {
+      "file": "street_lamp.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "#c:ingots/iron"
+        ],
+        [
+          "#c:ingots/iron"
+        ],
+        [
+          ""
+        ],
+        [
+          "minecraft:glowstone"
+        ],
+        [
+          "trafficengine:traffic_sign_post"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          "trafficengine:traffic_sign_post"
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "street_lamp",
+      "count": 3,
+      "loaders": [
+        "neoforge"
+      ]
+    },
+    {
+      "file": "street_lamp_config_card.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "#c:ingots/copper"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          "#c:dusts/redstone"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "street_lamp_config_card",
+      "count": 1,
+      "loaders": [
+        "neoforge"
+      ]
+    },
+    {
+      "file": "traffic_barrel.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "#c:dyes/red"
+        ],
+        [
+          "#c:dyes/red"
+        ],
+        [
+          ""
+        ],
+        [
+          "minecraft:quartz"
+        ],
+        [
+          "minecraft:quartz"
+        ],
+        [
+          ""
+        ],
+        [
+          "#minecraft:coals"
+        ],
+        [
+          "#minecraft:coals"
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "traffic_barrel",
+      "count": 2,
+      "loaders": [
+        "neoforge"
+      ]
+    },
+    {
+      "file": "traffic_bollard.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "#c:dyes/red"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          "minecraft:quartz"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          "#minecraft:coals"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "traffic_bollard",
+      "count": 1,
+      "loaders": [
+        "neoforge"
+      ]
+    },
+    {
+      "file": "traffic_cone.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          ""
+        ],
+        [
+          "#c:dyes/red"
+        ],
+        [
+          ""
+        ],
+        [
+          "#c:dyes/red"
+        ],
+        [
+          "minecraft:quartz"
+        ],
+        [
+          "#c:dyes/red"
+        ],
+        [
+          "#minecraft:coals"
+        ],
+        [
+          "#minecraft:coals"
+        ],
+        [
+          "#minecraft:coals"
+        ]
+      ],
+      "result": "traffic_cone",
+      "count": 1,
+      "loaders": [
+        "neoforge"
+      ]
+    },
+    {
+      "file": "traffic_light.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "#c:glass_panes/red"
+        ],
+        [
+          "#c:dusts/redstone"
+        ],
+        [
+          "#c:ingots/iron"
+        ],
+        [
+          "#c:glass_panes/yellow"
+        ],
+        [
+          "minecraft:redstone_lamp"
+        ],
+        [
+          "minecraft:comparator"
+        ],
+        [
+          "#c:glass_panes/green"
+        ],
+        [
+          "#c:dusts/redstone"
+        ],
+        [
+          "#c:ingots/iron"
+        ]
+      ],
+      "result": "traffic_light",
+      "count": 1,
+      "loaders": [
+        "neoforge"
+      ]
+    },
+    {
+      "file": "traffic_light_controller.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "minecraft:redstone_torch"
+        ],
+        [
+          "minecraft:comparator"
+        ],
+        [
+          "minecraft:redstone_torch"
+        ],
+        [
+          "#c:dusts/redstone"
+        ],
+        [
+          "#c:ingots/gold"
+        ],
+        [
+          "#c:dusts/redstone"
+        ],
+        [
+          "#c:ingots/copper"
+        ],
+        [
+          "minecraft:iron_block"
+        ],
+        [
+          "#c:ingots/copper"
+        ]
+      ],
+      "result": "traffic_light_controller",
+      "count": 1,
+      "loaders": [
+        "neoforge"
+      ]
+    },
+    {
+      "file": "traffic_light_linker.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "minecraft:redstone_torch"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          "#c:glass_panes/colorless"
+        ],
+        [
+          "minecraft:repeater"
+        ],
+        [
+          "#c:ingots/copper"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "#c:nuggets/gold"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ]
+      ],
+      "result": "traffic_light_linker",
+      "count": 1,
+      "loaders": [
+        "neoforge"
+      ]
+    },
+    {
+      "file": "traffic_light_request_button.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "minecraft:redstone_torch"
+        ],
+        [
+          "minecraft:light_weighted_pressure_plate"
+        ],
+        [
+          "minecraft:redstone_torch"
+        ],
+        [
+          "#c:dusts/redstone"
+        ],
+        [
+          "#c:ingots/copper"
+        ],
+        [
+          "#c:dusts/redstone"
+        ],
+        [
+          ""
+        ],
+        [
+          "trafficengine:traffic_sign_post"
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "traffic_light_request_button",
+      "count": 1,
+      "loaders": [
+        "neoforge"
+      ]
+    },
+    {
+      "file": "traffic_sign_workbench.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "trafficengine:paint_bucket"
+        ],
+        [
+          "trafficengine:paint_brush"
+        ],
+        [
+          "minecraft:flower_pot"
+        ],
+        [
+          "#minecraft:wooden_slabs"
+        ],
+        [
+          "#minecraft:wooden_slabs"
+        ],
+        [
+          "#minecraft:wooden_slabs"
+        ],
+        [
+          "#minecraft:logs"
+        ],
+        [
+          "#c:nuggets/iron"
+        ],
+        [
+          "#minecraft:logs"
+        ]
+      ],
+      "result": "traffic_sign_workbench",
+      "count": 1,
+      "loaders": [
+        "neoforge"
+      ]
+    },
+    {
+      "file": "white_delineator.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "trafficengine:reflector"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          "#c:rods/wooden"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          "#c:rods/wooden"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "white_delineator",
+      "count": 2,
+      "loaders": [
+        "neoforge"
+      ]
+    },
+    {
+      "file": "wrench.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          ""
+        ],
+        [
+          "#c:ingots/iron"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          "#c:ingots/copper"
+        ],
+        [
+          "#c:ingots/iron"
+        ],
+        [
+          "#c:ingots/iron"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "wrench",
+      "count": 1,
+      "loaders": [
+        "neoforge"
+      ]
+    },
+    {
+      "file": "asphalt.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "#minecraft:coals"
+        ],
+        [
+          "#forge:gravel"
+        ],
+        [
+          "#minecraft:coals"
+        ],
+        [
+          "#forge:gravel"
+        ],
+        [
+          "#minecraft:coals"
+        ],
+        [
+          "#forge:gravel"
+        ],
+        [
+          "#minecraft:coals"
+        ],
+        [
+          "#forge:gravel"
+        ],
+        [
+          "#minecraft:coals"
+        ]
+      ],
+      "result": "asphalt",
+      "count": 8,
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "file": "concrete.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "#forge:gravel"
+        ],
+        [
+          "#forge:sand"
+        ],
+        [
+          ""
+        ],
+        [
+          "#forge:sand"
+        ],
+        [
+          "#forge:gravel"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "concrete",
+      "count": 4,
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "file": "fluorescent_tube_lamp.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "#forge:nuggets/iron"
+        ],
+        [
+          "#forge:ingots/iron"
+        ],
+        [
+          "#forge:nuggets/iron"
+        ],
+        [
+          "#forge:dusts/glowstone"
+        ],
+        [
+          "#forge:dusts/glowstone"
+        ],
+        [
+          "#forge:dusts/glowstone"
+        ],
+        [
+          "#forge:glass_panes/colorless"
+        ],
+        [
+          "#forge:glass_panes/colorless"
+        ],
+        [
+          "#forge:glass_panes/colorless"
+        ]
+      ],
+      "result": "fluorescent_tube_lamp",
+      "count": 3,
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "file": "house_number_sign.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          ""
+        ],
+        [
+          "#forge:nuggets/iron"
+        ],
+        [
+          ""
+        ],
+        [
+          "#forge:nuggets/iron"
+        ],
+        [
+          "minecraft:quartz"
+        ],
+        [
+          "#forge:nuggets/iron"
+        ],
+        [
+          ""
+        ],
+        [
+          "#forge:nuggets/iron"
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "house_number_sign",
+      "count": 1,
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "file": "iron_hammer.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          ""
+        ],
+        [
+          "#forge:ingots/iron"
+        ],
+        [
+          "#forge:nuggets/iron"
+        ],
+        [
+          ""
+        ],
+        [
+          "#forge:rods/wooden"
+        ],
+        [
+          "#forge:ingots/iron"
+        ],
+        [
+          "#forge:rods/wooden"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "hammer",
+      "count": 1,
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "file": "paint_brush.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "#forge:feathers"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          "#forge:nuggets/iron"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          "#forge:rods/wooden"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "paint_brush",
+      "count": 1,
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "file": "paint_bucket.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          ""
+        ],
+        [
+          "#forge:nuggets/iron"
+        ],
+        [
+          ""
+        ],
+        [
+          "#forge:nuggets/iron"
+        ],
+        [
+          "minecraft:bucket"
+        ],
+        [
+          "#forge:nuggets/iron"
+        ],
+        [
+          ""
+        ],
+        [
+          "#forge:nuggets/iron"
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "paint_bucket",
+      "count": 1,
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "file": "road_barrier_fence.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "#forge:dyes/red"
+        ],
+        [
+          "minecraft:quartz"
+        ],
+        [
+          "#forge:dyes/red"
+        ],
+        [
+          "#forge:dyes/red"
+        ],
+        [
+          "minecraft:quartz"
+        ],
+        [
+          "#forge:dyes/red"
+        ],
+        [
+          "#minecraft:coals"
+        ],
+        [
+          "#minecraft:coals"
+        ],
+        [
+          "#minecraft:coals"
+        ]
+      ],
+      "result": "road_barrier_fence",
+      "count": 3,
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "file": "small_white_delineator.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "trafficengine:reflector"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          "#forge:rods/wooden"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "small_white_delineator",
+      "count": 2,
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "file": "street_lamp.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "#forge:ingots/iron"
+        ],
+        [
+          "#forge:ingots/iron"
+        ],
+        [
+          ""
+        ],
+        [
+          "minecraft:glowstone"
+        ],
+        [
+          "trafficengine:traffic_sign_post"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          "trafficengine:traffic_sign_post"
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "street_lamp",
+      "count": 3,
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "file": "street_lamp_config_card.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "#forge:ingots/copper"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          "#forge:dusts/redstone"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "street_lamp_config_card",
+      "count": 1,
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "file": "traffic_barrel.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "#forge:dyes/red"
+        ],
+        [
+          "#forge:dyes/red"
+        ],
+        [
+          ""
+        ],
+        [
+          "minecraft:quartz"
+        ],
+        [
+          "minecraft:quartz"
+        ],
+        [
+          ""
+        ],
+        [
+          "#minecraft:coals"
+        ],
+        [
+          "#minecraft:coals"
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "traffic_barrel",
+      "count": 2,
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "file": "traffic_bollard.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "#forge:dyes/red"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          "minecraft:quartz"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          "#minecraft:coals"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "traffic_bollard",
+      "count": 1,
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "file": "traffic_cone.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          ""
+        ],
+        [
+          "#forge:dyes/red"
+        ],
+        [
+          ""
+        ],
+        [
+          "#forge:dyes/red"
+        ],
+        [
+          "minecraft:quartz"
+        ],
+        [
+          "#forge:dyes/red"
+        ],
+        [
+          "#minecraft:coals"
+        ],
+        [
+          "#minecraft:coals"
+        ],
+        [
+          "#minecraft:coals"
+        ]
+      ],
+      "result": "traffic_cone",
+      "count": 1,
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "file": "traffic_light.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "#forge:glass_panes/red"
+        ],
+        [
+          "#forge:dusts/redstone"
+        ],
+        [
+          "#forge:ingots/iron"
+        ],
+        [
+          "#forge:glass_panes/yellow"
+        ],
+        [
+          "minecraft:redstone_lamp"
+        ],
+        [
+          "minecraft:comparator"
+        ],
+        [
+          "#forge:glass_panes/green"
+        ],
+        [
+          "#forge:dusts/redstone"
+        ],
+        [
+          "#forge:ingots/iron"
+        ]
+      ],
+      "result": "traffic_light",
+      "count": 1,
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "file": "traffic_light_controller.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "minecraft:redstone_torch"
+        ],
+        [
+          "minecraft:comparator"
+        ],
+        [
+          "minecraft:redstone_torch"
+        ],
+        [
+          "#forge:dusts/redstone"
+        ],
+        [
+          "#forge:ingots/gold"
+        ],
+        [
+          "#forge:dusts/redstone"
+        ],
+        [
+          "#forge:ingots/copper"
+        ],
+        [
+          "minecraft:iron_block"
+        ],
+        [
+          "#forge:ingots/copper"
+        ]
+      ],
+      "result": "traffic_light_controller",
+      "count": 1,
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "file": "traffic_light_linker.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "minecraft:redstone_torch"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          "#forge:glass_panes/colorless"
+        ],
+        [
+          "minecraft:repeater"
+        ],
+        [
+          "#forge:ingots/copper"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ],
+        [
+          "#forge:nuggets/gold"
+        ],
+        [
+          "minecraft:iron_ingot"
+        ]
+      ],
+      "result": "traffic_light_linker",
+      "count": 1,
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "file": "traffic_light_request_button.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "minecraft:redstone_torch"
+        ],
+        [
+          "minecraft:light_weighted_pressure_plate"
+        ],
+        [
+          "minecraft:redstone_torch"
+        ],
+        [
+          "#forge:dusts/redstone"
+        ],
+        [
+          "#forge:ingots/copper"
+        ],
+        [
+          "#forge:dusts/redstone"
+        ],
+        [
+          ""
+        ],
+        [
+          "trafficengine:traffic_sign_post"
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "traffic_light_request_button",
+      "count": 1,
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "file": "traffic_sign_workbench.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "trafficengine:paint_bucket"
+        ],
+        [
+          "trafficengine:paint_brush"
+        ],
+        [
+          "minecraft:flower_pot"
+        ],
+        [
+          "#minecraft:wooden_slabs"
+        ],
+        [
+          "#minecraft:wooden_slabs"
+        ],
+        [
+          "#minecraft:wooden_slabs"
+        ],
+        [
+          "#minecraft:logs"
+        ],
+        [
+          "#forge:nuggets/iron"
+        ],
+        [
+          "#minecraft:logs"
+        ]
+      ],
+      "result": "traffic_sign_workbench",
+      "count": 1,
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "file": "white_delineator.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          "trafficengine:reflector"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          "#forge:rods/wooden"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          "#forge:rods/wooden"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "white_delineator",
+      "count": 2,
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "file": "wrench.json",
+      "type": "minecraft:crafting_shaped",
+      "grid": [
+        [
+          ""
+        ],
+        [
+          "#forge:ingots/iron"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          "#forge:ingots/copper"
+        ],
+        [
+          "#forge:ingots/iron"
+        ],
+        [
+          "#forge:ingots/iron"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ]
+      ],
+      "result": "wrench",
+      "count": 1,
+      "loaders": [
+        "forge"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": 0,
+      "cat": "symbols",
+      "name": [
+        "Blank / erase",
+        "Boş / sil"
+      ]
+    },
+    {
+      "id": 1,
+      "cat": "lines",
+      "name": [
+        "Straight line",
+        "Düz Çizgi"
+      ]
+    },
+    {
+      "id": 316,
+      "cat": "lines",
+      "name": [
+        "Thin straight line",
+        "Düz ince çizgi"
+      ]
+    },
+    {
+      "id": 2,
+      "cat": "lines",
+      "name": [
+        "Diagonal line",
+        "Çapraz çizgi"
+      ]
+    },
+    {
+      "id": 3,
+      "cat": "lines",
+      "name": [
+        "Corner line",
+        "Köşe çizgisi"
+      ]
+    },
+    {
+      "id": 4,
+      "cat": "lines",
+      "name": [
+        "T-junction line",
+        "T kavşak çizgisi"
+      ]
+    },
+    {
+      "id": 5,
+      "cat": "lines",
+      "name": [
+        "Crossroads line",
+        "Dört yönlü kavşak çizgisi"
+      ]
+    },
+    {
+      "id": 6,
+      "cat": "lines",
+      "name": [
+        "Pattern #7",
+        "Desen #7"
+      ]
+    },
+    {
+      "id": 7,
+      "cat": "lines",
+      "name": [
+        "Pattern #8",
+        "Desen #8"
+      ]
+    },
+    {
+      "id": 8,
+      "cat": "lines",
+      "name": [
+        "Pattern #9",
+        "Desen #9"
+      ]
+    },
+    {
+      "id": 9,
+      "cat": "lines",
+      "name": [
+        "Side Diagonal Transition",
+        "Yan Çapraz Geçiş"
+      ]
+    },
+    {
+      "id": 10,
+      "cat": "lines",
+      "name": [
+        "Side Lane Transition",
+        "Yan Şerit Geçişi"
+      ]
+    },
+    {
+      "id": 11,
+      "cat": "lines",
+      "name": [
+        "Side Lane Transition",
+        "Yan Şerit Geçişi"
+      ]
+    },
+    {
+      "id": 12,
+      "cat": "lines",
+      "name": [
+        "Side Diagonal Transition",
+        "Yan Çapraz Geçiş"
+      ]
+    },
+    {
+      "id": 13,
+      "cat": "lines",
+      "name": [
+        "Pattern #14",
+        "Desen #14"
+      ]
+    },
+    {
+      "id": 14,
+      "cat": "lines",
+      "name": [
+        "Pattern #15",
+        "Desen #15"
+      ]
+    },
+    {
+      "id": 15,
+      "cat": "lines",
+      "name": [
+        "Pattern #16",
+        "Desen #16"
+      ]
+    },
+    {
+      "id": 16,
+      "cat": "lines",
+      "name": [
+        "Pattern #17",
+        "Desen #17"
+      ]
+    },
+    {
+      "id": 17,
+      "cat": "lines",
+      "name": [
+        "Y-junction line",
+        "Y kavşak çizgisi"
+      ]
+    },
+    {
+      "id": 18,
+      "cat": "lines",
+      "name": [
+        "Pattern #19",
+        "Desen #19"
+      ]
+    },
+    {
+      "id": 19,
+      "cat": "lines",
+      "name": [
+        "Pattern #20",
+        "Desen #20"
+      ]
+    },
+    {
+      "id": 20,
+      "cat": "lines",
+      "name": [
+        "Pattern #21",
+        "Desen #21"
+      ]
+    },
+    {
+      "id": 21,
+      "cat": "lines",
+      "name": [
+        "Pattern #22",
+        "Desen #22"
+      ]
+    },
+    {
+      "id": 22,
+      "cat": "lines",
+      "name": [
+        "Pattern #23",
+        "Desen #23"
+      ]
+    },
+    {
+      "id": 23,
+      "cat": "lines",
+      "name": [
+        "Side Lane Line",
+        "Yan Şerit Çizgisi"
+      ]
+    },
+    {
+      "id": 318,
+      "cat": "lines",
+      "name": [
+        "Side T Junction (Inward)",
+        "Yan T Bağlantısı (İçe)"
+      ]
+    },
+    {
+      "id": 319,
+      "cat": "lines",
+      "name": [
+        "Side T Junction (Outward)",
+        "Yan T Bağlantısı (Dışa)"
+      ]
+    },
+    {
+      "id": 24,
+      "cat": "lines",
+      "name": [
+        "Side Full Diagonal Line",
+        "Yan Tam Çapraz Çizgi"
+      ]
+    },
+    {
+      "id": 25,
+      "cat": "lines",
+      "name": [
+        "Side Short Diagonal Line",
+        "Yan Kısa Çapraz Çizgi"
+      ]
+    },
+    {
+      "id": 26,
+      "cat": "lines",
+      "name": [
+        "Half Straight Line",
+        "Yarım Düz Çizgi"
+      ]
+    },
+    {
+      "id": 27,
+      "cat": "lines",
+      "name": [
+        "Dashed Line",
+        "Kesikli Çizgi"
+      ]
+    },
+    {
+      "id": 28,
+      "cat": "lines",
+      "name": [
+        "Side Dashed Line",
+        "Yan Kesikli Çizgi"
+      ]
+    },
+    {
+      "id": 31,
+      "cat": "lines",
+      "name": [
+        "Pattern #32",
+        "Desen #32"
+      ]
+    },
+    {
+      "id": 32,
+      "cat": "lines",
+      "name": [
+        "Pattern #33",
+        "Desen #33"
+      ]
+    },
+    {
+      "id": 33,
+      "cat": "lines",
+      "name": [
+        "Double dashed line",
+        "Çift kesik çizgi"
+      ]
+    },
+    {
+      "id": 34,
+      "cat": "lines",
+      "name": [
+        "Pattern #35",
+        "Desen #35"
+      ]
+    },
+    {
+      "id": 35,
+      "cat": "lines",
+      "name": [
+        "Pattern #36",
+        "Desen #36"
+      ]
+    },
+    {
+      "id": 36,
+      "cat": "lines",
+      "name": [
+        "Pattern #37",
+        "Desen #37"
+      ]
+    },
+    {
+      "id": 37,
+      "cat": "lines",
+      "name": [
+        "Pattern #38",
+        "Desen #38"
+      ]
+    },
+    {
+      "id": 38,
+      "cat": "lines",
+      "name": [
+        "Pattern #39",
+        "Desen #39"
+      ]
+    },
+    {
+      "id": 39,
+      "cat": "lines",
+      "name": [
+        "Pattern #40",
+        "Desen #40"
+      ]
+    },
+    {
+      "id": 40,
+      "cat": "lines",
+      "name": [
+        "Pattern #41",
+        "Desen #41"
+      ]
+    },
+    {
+      "id": 41,
+      "cat": "lines",
+      "name": [
+        "Pattern #42",
+        "Desen #42"
+      ]
+    },
+    {
+      "id": 42,
+      "cat": "lines",
+      "name": [
+        "Pattern #43",
+        "Desen #43"
+      ]
+    },
+    {
+      "id": 43,
+      "cat": "lines",
+      "name": [
+        "Pattern #44",
+        "Desen #44"
+      ]
+    },
+    {
+      "id": 44,
+      "cat": "lines",
+      "name": [
+        "Side Diagonal Connection",
+        "Yan Çapraz Bağlantı"
+      ]
+    },
+    {
+      "id": 45,
+      "cat": "lines",
+      "name": [
+        "Side Diagonal Connection",
+        "Yan Çapraz Bağlantı"
+      ]
+    },
+    {
+      "id": 46,
+      "cat": "lines",
+      "name": [
+        "Side Double Lane Connection",
+        "Yan Çift Şerit Bağlantısı"
+      ]
+    },
+    {
+      "id": 47,
+      "cat": "lines",
+      "name": [
+        "Side Double Lane Connection",
+        "Yan Çift Şerit Bağlantısı"
+      ]
+    },
+    {
+      "id": 48,
+      "cat": "lines",
+      "name": [
+        "Side Double Lane Connection",
+        "Yan Çift Şerit Bağlantısı"
+      ]
+    },
+    {
+      "id": 49,
+      "cat": "lines",
+      "name": [
+        "Side Double Lane Connection",
+        "Yan Çift Şerit Bağlantısı"
+      ]
+    },
+    {
+      "id": 50,
+      "cat": "lines",
+      "name": [
+        "Side Diverging Line",
+        "Yan Ayrım Çizgisi"
+      ]
+    },
+    {
+      "id": 51,
+      "cat": "lines",
+      "name": [
+        "Side Diverging Line",
+        "Yan Ayrım Çizgisi"
+      ]
+    },
+    {
+      "id": 52,
+      "cat": "lines",
+      "name": [
+        "Side Double Lane Connection",
+        "Yan Çift Şerit Bağlantısı"
+      ]
+    },
+    {
+      "id": 53,
+      "cat": "lines",
+      "name": [
+        "Side Double Lane Connection",
+        "Yan Çift Şerit Bağlantısı"
+      ]
+    },
+    {
+      "id": 54,
+      "cat": "lines",
+      "name": [
+        "Double straight line",
+        "Çift düz çizgi"
+      ]
+    },
+    {
+      "id": 55,
+      "cat": "lines",
+      "name": [
+        "Pattern #56",
+        "Desen #56"
+      ]
+    },
+    {
+      "id": 56,
+      "cat": "lines",
+      "name": [
+        "Pattern #57",
+        "Desen #57"
+      ]
+    },
+    {
+      "id": 57,
+      "cat": "lines",
+      "name": [
+        "Pattern #58",
+        "Desen #58"
+      ]
+    },
+    {
+      "id": 58,
+      "cat": "lines",
+      "name": [
+        "Pattern #59",
+        "Desen #59"
+      ]
+    },
+    {
+      "id": 59,
+      "cat": "lines",
+      "name": [
+        "Pattern #60",
+        "Desen #60"
+      ]
+    },
+    {
+      "id": 60,
+      "cat": "lines",
+      "name": [
+        "Pattern #61",
+        "Desen #61"
+      ]
+    },
+    {
+      "id": 61,
+      "cat": "lines",
+      "name": [
+        "Pattern #62",
+        "Desen #62"
+      ]
+    },
+    {
+      "id": 62,
+      "cat": "lines",
+      "name": [
+        "Pattern #63",
+        "Desen #63"
+      ]
+    },
+    {
+      "id": 63,
+      "cat": "lines",
+      "name": [
+        "Pattern #64",
+        "Desen #64"
+      ]
+    },
+    {
+      "id": 64,
+      "cat": "lines",
+      "name": [
+        "Pattern #65",
+        "Desen #65"
+      ]
+    },
+    {
+      "id": 65,
+      "cat": "lines",
+      "name": [
+        "Pattern #66",
+        "Desen #66"
+      ]
+    },
+    {
+      "id": 66,
+      "cat": "lines",
+      "name": [
+        "Pattern #67",
+        "Desen #67"
+      ]
+    },
+    {
+      "id": 67,
+      "cat": "lines",
+      "name": [
+        "Pattern #68",
+        "Desen #68"
+      ]
+    },
+    {
+      "id": 68,
+      "cat": "lines",
+      "name": [
+        "Pattern #69",
+        "Desen #69"
+      ]
+    },
+    {
+      "id": 69,
+      "cat": "lines",
+      "name": [
+        "Pattern #70",
+        "Desen #70"
+      ]
+    },
+    {
+      "id": 70,
+      "cat": "lines",
+      "name": [
+        "Pattern #71",
+        "Desen #71"
+      ]
+    },
+    {
+      "id": 71,
+      "cat": "lines",
+      "name": [
+        "Pattern #72",
+        "Desen #72"
+      ]
+    },
+    {
+      "id": 72,
+      "cat": "lines",
+      "name": [
+        "Pattern #73",
+        "Desen #73"
+      ]
+    },
+    {
+      "id": 73,
+      "cat": "lines",
+      "name": [
+        "Pattern #74",
+        "Desen #74"
+      ]
+    },
+    {
+      "id": 74,
+      "cat": "lines",
+      "name": [
+        "Pattern #75",
+        "Desen #75"
+      ]
+    },
+    {
+      "id": 75,
+      "cat": "lines",
+      "name": [
+        "Pattern #76",
+        "Desen #76"
+      ]
+    },
+    {
+      "id": 76,
+      "cat": "lines",
+      "name": [
+        "Pattern #77",
+        "Desen #77"
+      ]
+    },
+    {
+      "id": 77,
+      "cat": "lines",
+      "name": [
+        "Pattern #78",
+        "Desen #78"
+      ]
+    },
+    {
+      "id": 78,
+      "cat": "lines",
+      "name": [
+        "Pattern #79",
+        "Desen #79"
+      ]
+    },
+    {
+      "id": 79,
+      "cat": "lines",
+      "name": [
+        "Side Parallel Lane Connection",
+        "Yan Paralel Şerit Bağlantısı"
+      ]
+    },
+    {
+      "id": 80,
+      "cat": "lines",
+      "name": [
+        "Pattern #81",
+        "Desen #81"
+      ]
+    },
+    {
+      "id": 81,
+      "cat": "lines",
+      "name": [
+        "Pattern #82",
+        "Desen #82"
+      ]
+    },
+    {
+      "id": 82,
+      "cat": "lines",
+      "name": [
+        "Pattern #83",
+        "Desen #83"
+      ]
+    },
+    {
+      "id": 83,
+      "cat": "lines",
+      "name": [
+        "Pattern #84",
+        "Desen #84"
+      ]
+    },
+    {
+      "id": 84,
+      "cat": "lines",
+      "name": [
+        "Pattern #85",
+        "Desen #85"
+      ]
+    },
+    {
+      "id": 85,
+      "cat": "lines",
+      "name": [
+        "Pattern #86",
+        "Desen #86"
+      ]
+    },
+    {
+      "id": 86,
+      "cat": "lines",
+      "name": [
+        "Pattern #87",
+        "Desen #87"
+      ]
+    },
+    {
+      "id": 87,
+      "cat": "lines",
+      "name": [
+        "Pattern #88",
+        "Desen #88"
+      ]
+    },
+    {
+      "id": 88,
+      "cat": "lines",
+      "name": [
+        "Pattern #89",
+        "Desen #89"
+      ]
+    },
+    {
+      "id": 89,
+      "cat": "lines",
+      "name": [
+        "Pattern #90",
+        "Desen #90"
+      ]
+    },
+    {
+      "id": 90,
+      "cat": "lines",
+      "name": [
+        "Pattern #91",
+        "Desen #91"
+      ]
+    },
+    {
+      "id": 91,
+      "cat": "lines",
+      "name": [
+        "Pattern #92",
+        "Desen #92"
+      ]
+    },
+    {
+      "id": 92,
+      "cat": "lines",
+      "name": [
+        "Side Parallel Lane Connection",
+        "Yan Paralel Şerit Bağlantısı"
+      ]
+    },
+    {
+      "id": 93,
+      "cat": "lines",
+      "name": [
+        "Side Parallel Lane Connection",
+        "Yan Paralel Şerit Bağlantısı"
+      ]
+    },
+    {
+      "id": 94,
+      "cat": "lines",
+      "name": [
+        "Side Parallel Lane Connection",
+        "Yan Paralel Şerit Bağlantısı"
+      ]
+    },
+    {
+      "id": 95,
+      "cat": "lines",
+      "name": [
+        "Side Parallel Lane Connection",
+        "Yan Paralel Şerit Bağlantısı"
+      ]
+    },
+    {
+      "id": 96,
+      "cat": "lines",
+      "name": [
+        "Side Parallel Lane Connection",
+        "Yan Paralel Şerit Bağlantısı"
+      ]
+    },
+    {
+      "id": 97,
+      "cat": "lines",
+      "name": [
+        "Side Parallel Lane Connection",
+        "Yan Paralel Şerit Bağlantısı"
+      ]
+    },
+    {
+      "id": 98,
+      "cat": "lines",
+      "name": [
+        "Pattern #99",
+        "Desen #99"
+      ]
+    },
+    {
+      "id": 99,
+      "cat": "lines",
+      "name": [
+        "Pattern #100",
+        "Desen #100"
+      ]
+    },
+    {
+      "id": 100,
+      "cat": "lines",
+      "name": [
+        "Pattern #101",
+        "Desen #101"
+      ]
+    },
+    {
+      "id": 101,
+      "cat": "lines",
+      "name": [
+        "Pattern #102",
+        "Desen #102"
+      ]
+    },
+    {
+      "id": 102,
+      "cat": "lines",
+      "name": [
+        "Pattern #103",
+        "Desen #103"
+      ]
+    },
+    {
+      "id": 103,
+      "cat": "lines",
+      "name": [
+        "Pattern #104",
+        "Desen #104"
+      ]
+    },
+    {
+      "id": 104,
+      "cat": "lines",
+      "name": [
+        "Pattern #105",
+        "Desen #105"
+      ]
+    },
+    {
+      "id": 105,
+      "cat": "lines",
+      "name": [
+        "Pattern #106",
+        "Desen #106"
+      ]
+    },
+    {
+      "id": 106,
+      "cat": "lines",
+      "name": [
+        "Side Diverging Line",
+        "Yan Ayrım Çizgisi"
+      ]
+    },
+    {
+      "id": 107,
+      "cat": "lines",
+      "name": [
+        "Side Diverging Line",
+        "Yan Ayrım Çizgisi"
+      ]
+    },
+    {
+      "id": 108,
+      "cat": "lines",
+      "name": [
+        "Pattern #109",
+        "Desen #109"
+      ]
+    },
+    {
+      "id": 109,
+      "cat": "lines",
+      "name": [
+        "Pattern #110",
+        "Desen #110"
+      ]
+    },
+    {
+      "id": 110,
+      "cat": "lines",
+      "name": [
+        "Pattern #111",
+        "Desen #111"
+      ]
+    },
+    {
+      "id": 111,
+      "cat": "lines",
+      "name": [
+        "Pattern #112",
+        "Desen #112"
+      ]
+    },
+    {
+      "id": 112,
+      "cat": "lines",
+      "name": [
+        "Pattern #113",
+        "Desen #113"
+      ]
+    },
+    {
+      "id": 113,
+      "cat": "lines",
+      "name": [
+        "Pattern #114",
+        "Desen #114"
+      ]
+    },
+    {
+      "id": 114,
+      "cat": "lines",
+      "name": [
+        "Pattern #115",
+        "Desen #115"
+      ]
+    },
+    {
+      "id": 115,
+      "cat": "lines",
+      "name": [
+        "Pattern #116",
+        "Desen #116"
+      ]
+    },
+    {
+      "id": 116,
+      "cat": "lines",
+      "name": [
+        "Pattern #117",
+        "Desen #117"
+      ]
+    },
+    {
+      "id": 117,
+      "cat": "lines",
+      "name": [
+        "Pattern #118",
+        "Desen #118"
+      ]
+    },
+    {
+      "id": 118,
+      "cat": "lines",
+      "name": [
+        "Pattern #119",
+        "Desen #119"
+      ]
+    },
+    {
+      "id": 119,
+      "cat": "lines",
+      "name": [
+        "Pattern #120",
+        "Desen #120"
+      ]
+    },
+    {
+      "id": 120,
+      "cat": "lines",
+      "name": [
+        "Pattern #121",
+        "Desen #121"
+      ]
+    },
+    {
+      "id": 121,
+      "cat": "lines",
+      "name": [
+        "Pattern #122",
+        "Desen #122"
+      ]
+    },
+    {
+      "id": 122,
+      "cat": "lines",
+      "name": [
+        "Pattern #123",
+        "Desen #123"
+      ]
+    },
+    {
+      "id": 123,
+      "cat": "lines",
+      "name": [
+        "Pattern #124",
+        "Desen #124"
+      ]
+    },
+    {
+      "id": 124,
+      "cat": "lines",
+      "name": [
+        "Pattern #125",
+        "Desen #125"
+      ]
+    },
+    {
+      "id": 125,
+      "cat": "lines",
+      "name": [
+        "Pattern #126",
+        "Desen #126"
+      ]
+    },
+    {
+      "id": 126,
+      "cat": "lines",
+      "name": [
+        "Pattern #127",
+        "Desen #127"
+      ]
+    },
+    {
+      "id": 127,
+      "cat": "lines",
+      "name": [
+        "Pattern #128",
+        "Desen #128"
+      ]
+    },
+    {
+      "id": 128,
+      "cat": "lines",
+      "name": [
+        "Pattern #129",
+        "Desen #129"
+      ]
+    },
+    {
+      "id": 129,
+      "cat": "lines",
+      "name": [
+        "Pattern #130",
+        "Desen #130"
+      ]
+    },
+    {
+      "id": 130,
+      "cat": "lines",
+      "name": [
+        "Pattern #131",
+        "Desen #131"
+      ]
+    },
+    {
+      "id": 131,
+      "cat": "lines",
+      "name": [
+        "Pattern #132",
+        "Desen #132"
+      ]
+    },
+    {
+      "id": 132,
+      "cat": "lines",
+      "name": [
+        "Pattern #133",
+        "Desen #133"
+      ]
+    },
+    {
+      "id": 133,
+      "cat": "lines",
+      "name": [
+        "Pattern #134",
+        "Desen #134"
+      ]
+    },
+    {
+      "id": 134,
+      "cat": "lines",
+      "name": [
+        "Side Wide T Junction",
+        "Yan Geniş T Bağlantısı"
+      ]
+    },
+    {
+      "id": 135,
+      "cat": "lines",
+      "name": [
+        "Pattern #136",
+        "Desen #136"
+      ]
+    },
+    {
+      "id": 136,
+      "cat": "lines",
+      "name": [
+        "Pattern #137",
+        "Desen #137"
+      ]
+    },
+    {
+      "id": 137,
+      "cat": "lines",
+      "name": [
+        "Pattern #138",
+        "Desen #138"
+      ]
+    },
+    {
+      "id": 138,
+      "cat": "lines",
+      "name": [
+        "Pattern #139",
+        "Desen #139"
+      ]
+    },
+    {
+      "id": 139,
+      "cat": "lines",
+      "name": [
+        "Pattern #140",
+        "Desen #140"
+      ]
+    },
+    {
+      "id": 140,
+      "cat": "lines",
+      "name": [
+        "Pattern #141",
+        "Desen #141"
+      ]
+    },
+    {
+      "id": 141,
+      "cat": "lines",
+      "name": [
+        "Pattern #142",
+        "Desen #142"
+      ]
+    },
+    {
+      "id": 142,
+      "cat": "lines",
+      "name": [
+        "Pattern #143",
+        "Desen #143"
+      ]
+    },
+    {
+      "id": 143,
+      "cat": "lines",
+      "name": [
+        "Pattern #144",
+        "Desen #144"
+      ]
+    },
+    {
+      "id": 144,
+      "cat": "lines",
+      "name": [
+        "Pattern #145",
+        "Desen #145"
+      ]
+    },
+    {
+      "id": 145,
+      "cat": "lines",
+      "name": [
+        "Pattern #146",
+        "Desen #146"
+      ]
+    },
+    {
+      "id": 146,
+      "cat": "lines",
+      "name": [
+        "Pattern #147",
+        "Desen #147"
+      ]
+    },
+    {
+      "id": 147,
+      "cat": "lines",
+      "name": [
+        "Pattern #148",
+        "Desen #148"
+      ]
+    },
+    {
+      "id": 148,
+      "cat": "lines",
+      "name": [
+        "Pattern #149",
+        "Desen #149"
+      ]
+    },
+    {
+      "id": 149,
+      "cat": "lines",
+      "name": [
+        "Pattern #150",
+        "Desen #150"
+      ]
+    },
+    {
+      "id": 150,
+      "cat": "lines",
+      "name": [
+        "Pattern #151",
+        "Desen #151"
+      ]
+    },
+    {
+      "id": 151,
+      "cat": "lines",
+      "name": [
+        "Pattern #152",
+        "Desen #152"
+      ]
+    },
+    {
+      "id": 152,
+      "cat": "lines",
+      "name": [
+        "Pattern #153",
+        "Desen #153"
+      ]
+    },
+    {
+      "id": 153,
+      "cat": "lines",
+      "name": [
+        "Pattern #154",
+        "Desen #154"
+      ]
+    },
+    {
+      "id": 154,
+      "cat": "lines",
+      "name": [
+        "Pattern #155",
+        "Desen #155"
+      ]
+    },
+    {
+      "id": 155,
+      "cat": "lines",
+      "name": [
+        "Pattern #156",
+        "Desen #156"
+      ]
+    },
+    {
+      "id": 156,
+      "cat": "lines",
+      "name": [
+        "Pattern #157",
+        "Desen #157"
+      ]
+    },
+    {
+      "id": 157,
+      "cat": "lines",
+      "name": [
+        "Side Multi-Lane Transition",
+        "Yan Çoklu Şerit Geçişi"
+      ]
+    },
+    {
+      "id": 158,
+      "cat": "lines",
+      "name": [
+        "Side Multi-Lane Transition",
+        "Yan Çoklu Şerit Geçişi"
+      ]
+    },
+    {
+      "id": 159,
+      "cat": "lines",
+      "name": [
+        "Side Multi-Lane Transition",
+        "Yan Çoklu Şerit Geçişi"
+      ]
+    },
+    {
+      "id": 160,
+      "cat": "lines",
+      "name": [
+        "Side Multi-Lane Transition",
+        "Yan Çoklu Şerit Geçişi"
+      ]
+    },
+    {
+      "id": 161,
+      "cat": "lines",
+      "name": [
+        "Pattern #162",
+        "Desen #162"
+      ]
+    },
+    {
+      "id": 162,
+      "cat": "lines",
+      "name": [
+        "Pattern #163",
+        "Desen #163"
+      ]
+    },
+    {
+      "id": 163,
+      "cat": "lines",
+      "name": [
+        "Pattern #164",
+        "Desen #164"
+      ]
+    },
+    {
+      "id": 164,
+      "cat": "lines",
+      "name": [
+        "Pattern #165",
+        "Desen #165"
+      ]
+    },
+    {
+      "id": 165,
+      "cat": "lines",
+      "name": [
+        "Pattern #166",
+        "Desen #166"
+      ]
+    },
+    {
+      "id": 166,
+      "cat": "lines",
+      "name": [
+        "Pattern #167",
+        "Desen #167"
+      ]
+    },
+    {
+      "id": 167,
+      "cat": "lines",
+      "name": [
+        "Pattern #168",
+        "Desen #168"
+      ]
+    },
+    {
+      "id": 168,
+      "cat": "lines",
+      "name": [
+        "Side Junction Segment",
+        "Yan Kavşak Parçası"
+      ]
+    },
+    {
+      "id": 169,
+      "cat": "lines",
+      "name": [
+        "Pattern #170",
+        "Desen #170"
+      ]
+    },
+    {
+      "id": 170,
+      "cat": "lines",
+      "name": [
+        "Side Junction Segment",
+        "Yan Kavşak Parçası"
+      ]
+    },
+    {
+      "id": 171,
+      "cat": "lines",
+      "name": [
+        "Pattern #172",
+        "Desen #172"
+      ]
+    },
+    {
+      "id": 172,
+      "cat": "lines",
+      "name": [
+        "Pattern #173",
+        "Desen #173"
+      ]
+    },
+    {
+      "id": 173,
+      "cat": "lines",
+      "name": [
+        "Pattern #174",
+        "Desen #174"
+      ]
+    },
+    {
+      "id": 174,
+      "cat": "lines",
+      "name": [
+        "Pattern #175",
+        "Desen #175"
+      ]
+    },
+    {
+      "id": 175,
+      "cat": "lines",
+      "name": [
+        "Side Junction Segment",
+        "Yan Kavşak Parçası"
+      ]
+    },
+    {
+      "id": 176,
+      "cat": "lines",
+      "name": [
+        "Side Junction Segment",
+        "Yan Kavşak Parçası"
+      ]
+    },
+    {
+      "id": 177,
+      "cat": "lines",
+      "name": [
+        "Side Junction Segment",
+        "Yan Kavşak Parçası"
+      ]
+    },
+    {
+      "id": 178,
+      "cat": "lines",
+      "name": [
+        "Side Junction Segment",
+        "Yan Kavşak Parçası"
+      ]
+    },
+    {
+      "id": 179,
+      "cat": "lines",
+      "name": [
+        "Pattern #180",
+        "Desen #180"
+      ]
+    },
+    {
+      "id": 180,
+      "cat": "lines",
+      "name": [
+        "Side Wide Diagonal Segment",
+        "Yan Geniş Çapraz Parça"
+      ]
+    },
+    {
+      "id": 181,
+      "cat": "lines",
+      "name": [
+        "Pattern #182",
+        "Desen #182"
+      ]
+    },
+    {
+      "id": 182,
+      "cat": "lines",
+      "name": [
+        "Side Wide Junction Segment",
+        "Yan Geniş Kavşak Parçası"
+      ]
+    },
+    {
+      "id": 183,
+      "cat": "lines",
+      "name": [
+        "Pattern #184",
+        "Desen #184"
+      ]
+    },
+    {
+      "id": 184,
+      "cat": "lines",
+      "name": [
+        "Pattern #185",
+        "Desen #185"
+      ]
+    },
+    {
+      "id": 185,
+      "cat": "lines",
+      "name": [
+        "Side Wide Junction Segment",
+        "Yan Geniş Kavşak Parçası"
+      ]
+    },
+    {
+      "id": 186,
+      "cat": "lines",
+      "name": [
+        "Pattern #187",
+        "Desen #187"
+      ]
+    },
+    {
+      "id": 187,
+      "cat": "lines",
+      "name": [
+        "Pattern #188",
+        "Desen #188"
+      ]
+    },
+    {
+      "id": 188,
+      "cat": "lines",
+      "name": [
+        "Pattern #189",
+        "Desen #189"
+      ]
+    },
+    {
+      "id": 189,
+      "cat": "lines",
+      "name": [
+        "Pattern #190",
+        "Desen #190"
+      ]
+    },
+    {
+      "id": 190,
+      "cat": "lines",
+      "name": [
+        "Side Wide Junction Segment",
+        "Yan Geniş Kavşak Parçası"
+      ]
+    },
+    {
+      "id": 191,
+      "cat": "lines",
+      "name": [
+        "Pattern #192",
+        "Desen #192"
+      ]
+    },
+    {
+      "id": 192,
+      "cat": "lines",
+      "name": [
+        "Side Wide Junction Segment",
+        "Yan Geniş Kavşak Parçası"
+      ]
+    },
+    {
+      "id": 193,
+      "cat": "lines",
+      "name": [
+        "Pattern #194",
+        "Desen #194"
+      ]
+    },
+    {
+      "id": 194,
+      "cat": "lines",
+      "name": [
+        "Side Wide Junction Segment",
+        "Yan Geniş Kavşak Parçası"
+      ]
+    },
+    {
+      "id": 195,
+      "cat": "lines",
+      "name": [
+        "Pattern #196",
+        "Desen #196"
+      ]
+    },
+    {
+      "id": 196,
+      "cat": "lines",
+      "name": [
+        "Pattern #197",
+        "Desen #197"
+      ]
+    },
+    {
+      "id": 197,
+      "cat": "lines",
+      "name": [
+        "Pattern #198",
+        "Desen #198"
+      ]
+    },
+    {
+      "id": 198,
+      "cat": "lines",
+      "name": [
+        "Pattern #199",
+        "Desen #199"
+      ]
+    },
+    {
+      "id": 199,
+      "cat": "lines",
+      "name": [
+        "Side Wide Junction Segment",
+        "Yan Geniş Kavşak Parçası"
+      ]
+    },
+    {
+      "id": 200,
+      "cat": "lines",
+      "name": [
+        "Pattern #201",
+        "Desen #201"
+      ]
+    },
+    {
+      "id": 201,
+      "cat": "lines",
+      "name": [
+        "Side Wide Junction Segment",
+        "Yan Geniş Kavşak Parçası"
+      ]
+    },
+    {
+      "id": 202,
+      "cat": "lines",
+      "name": [
+        "Pattern #203",
+        "Desen #203"
+      ]
+    },
+    {
+      "id": 203,
+      "cat": "lines",
+      "name": [
+        "Side Wide Junction Segment",
+        "Yan Geniş Kavşak Parçası"
+      ]
+    },
+    {
+      "id": 204,
+      "cat": "lines",
+      "name": [
+        "Side Wide Junction Segment",
+        "Yan Geniş Kavşak Parçası"
+      ]
+    },
+    {
+      "id": 205,
+      "cat": "lines",
+      "name": [
+        "Side Wide Junction Segment",
+        "Yan Geniş Kavşak Parçası"
+      ]
+    },
+    {
+      "id": 206,
+      "cat": "lines",
+      "name": [
+        "Pattern #207",
+        "Desen #207"
+      ]
+    },
+    {
+      "id": 207,
+      "cat": "lines",
+      "name": [
+        "Pattern #208",
+        "Desen #208"
+      ]
+    },
+    {
+      "id": 208,
+      "cat": "lines",
+      "name": [
+        "Pattern #209",
+        "Desen #209"
+      ]
+    },
+    {
+      "id": 209,
+      "cat": "lines",
+      "name": [
+        "Pattern #210",
+        "Desen #210"
+      ]
+    },
+    {
+      "id": 210,
+      "cat": "lines",
+      "name": [
+        "Pattern #211",
+        "Desen #211"
+      ]
+    },
+    {
+      "id": 211,
+      "cat": "lines",
+      "name": [
+        "Pattern #212",
+        "Desen #212"
+      ]
+    },
+    {
+      "id": 212,
+      "cat": "lines",
+      "name": [
+        "Pattern #213",
+        "Desen #213"
+      ]
+    },
+    {
+      "id": 213,
+      "cat": "lines",
+      "name": [
+        "Pattern #214",
+        "Desen #214"
+      ]
+    },
+    {
+      "id": 214,
+      "cat": "lines",
+      "name": [
+        "Pattern #215",
+        "Desen #215"
+      ]
+    },
+    {
+      "id": 215,
+      "cat": "lines",
+      "name": [
+        "Pattern #216",
+        "Desen #216"
+      ]
+    },
+    {
+      "id": 216,
+      "cat": "lines",
+      "name": [
+        "Pattern #217",
+        "Desen #217"
+      ]
+    },
+    {
+      "id": 217,
+      "cat": "lines",
+      "name": [
+        "Pattern #218",
+        "Desen #218"
+      ]
+    },
+    {
+      "id": 218,
+      "cat": "lines",
+      "name": [
+        "Pattern #219",
+        "Desen #219"
+      ]
+    },
+    {
+      "id": 219,
+      "cat": "lines",
+      "name": [
+        "Pattern #220",
+        "Desen #220"
+      ]
+    },
+    {
+      "id": 220,
+      "cat": "lines",
+      "name": [
+        "Pattern #221",
+        "Desen #221"
+      ]
+    },
+    {
+      "id": 221,
+      "cat": "lines",
+      "name": [
+        "Pattern #222",
+        "Desen #222"
+      ]
+    },
+    {
+      "id": 222,
+      "cat": "lines",
+      "name": [
+        "Pattern #223",
+        "Desen #223"
+      ]
+    },
+    {
+      "id": 223,
+      "cat": "lines",
+      "name": [
+        "Pattern #224",
+        "Desen #224"
+      ]
+    },
+    {
+      "id": 224,
+      "cat": "lines",
+      "name": [
+        "Pattern #225",
+        "Desen #225"
+      ]
+    },
+    {
+      "id": 225,
+      "cat": "lines",
+      "name": [
+        "Side Wide Diagonal Segment",
+        "Yan Geniş Çapraz Parça"
+      ]
+    },
+    {
+      "id": 226,
+      "cat": "lines",
+      "name": [
+        "Side Wide Diagonal Segment",
+        "Yan Geniş Çapraz Parça"
+      ]
+    },
+    {
+      "id": 227,
+      "cat": "lines",
+      "name": [
+        "Side Wide Diagonal Segment",
+        "Yan Geniş Çapraz Parça"
+      ]
+    },
+    {
+      "id": 228,
+      "cat": "lines",
+      "name": [
+        "Side Wide Diagonal Segment",
+        "Yan Geniş Çapraz Parça"
+      ]
+    },
+    {
+      "id": 229,
+      "cat": "lines",
+      "name": [
+        "Side Wide Diagonal Segment",
+        "Yan Geniş Çapraz Parça"
+      ]
+    },
+    {
+      "id": 230,
+      "cat": "lines",
+      "name": [
+        "Side Wide Diagonal Segment",
+        "Yan Geniş Çapraz Parça"
+      ]
+    },
+    {
+      "id": 231,
+      "cat": "lines",
+      "name": [
+        "Pattern #232",
+        "Desen #232"
+      ]
+    },
+    {
+      "id": 232,
+      "cat": "lines",
+      "name": [
+        "Pattern #233",
+        "Desen #233"
+      ]
+    },
+    {
+      "id": 233,
+      "cat": "lines",
+      "name": [
+        "Pattern #234",
+        "Desen #234"
+      ]
+    },
+    {
+      "id": 234,
+      "cat": "lines",
+      "name": [
+        "Side Wide Diagonal Segment",
+        "Yan Geniş Çapraz Parça"
+      ]
+    },
+    {
+      "id": 235,
+      "cat": "lines",
+      "name": [
+        "Side Wide Diagonal Segment",
+        "Yan Geniş Çapraz Parça"
+      ]
+    },
+    {
+      "id": 236,
+      "cat": "lines",
+      "name": [
+        "Pattern #237",
+        "Desen #237"
+      ]
+    },
+    {
+      "id": 237,
+      "cat": "lines",
+      "name": [
+        "Side Wide Diagonal Segment",
+        "Yan Geniş Çapraz Parça"
+      ]
+    },
+    {
+      "id": 238,
+      "cat": "lines",
+      "name": [
+        "Side Wide Diagonal Segment",
+        "Yan Geniş Çapraz Parça"
+      ]
+    },
+    {
+      "id": 239,
+      "cat": "lines",
+      "name": [
+        "Pattern #240",
+        "Desen #240"
+      ]
+    },
+    {
+      "id": 240,
+      "cat": "lines",
+      "name": [
+        "Side Wide Diagonal Segment",
+        "Yan Geniş Çapraz Parça"
+      ]
+    },
+    {
+      "id": 241,
+      "cat": "lines",
+      "name": [
+        "Side Wide Diagonal Segment",
+        "Yan Geniş Çapraz Parça"
+      ]
+    },
+    {
+      "id": 242,
+      "cat": "lines",
+      "name": [
+        "Pattern #243",
+        "Desen #243"
+      ]
+    },
+    {
+      "id": 243,
+      "cat": "arrows",
+      "name": [
+        "Pattern #244",
+        "Desen #244"
+      ]
+    },
+    {
+      "id": 244,
+      "cat": "arrows",
+      "name": [
+        "Pattern #245",
+        "Desen #245"
+      ]
+    },
+    {
+      "id": 245,
+      "cat": "arrows",
+      "name": [
+        "Pattern #246",
+        "Desen #246"
+      ]
+    },
+    {
+      "id": 246,
+      "cat": "arrows",
+      "name": [
+        "Chevron arrow",
+        "Şerit yön oku"
+      ]
+    },
+    {
+      "id": 317,
+      "cat": "arrows",
+      "name": [
+        "Chevron arrow (narrow)",
+        "Şerit yön oku (ince)"
+      ]
+    },
+    {
+      "id": 247,
+      "cat": "arrows",
+      "name": [
+        "Pattern #249",
+        "Desen #249"
+      ]
+    },
+    {
+      "id": 248,
+      "cat": "arrows",
+      "name": [
+        "Pattern #250",
+        "Desen #250"
+      ]
+    },
+    {
+      "id": 249,
+      "cat": "arrows",
+      "name": [
+        "Pattern #251",
+        "Desen #251"
+      ]
+    },
+    {
+      "id": 250,
+      "cat": "arrows",
+      "name": [
+        "Pattern #252",
+        "Desen #252"
+      ]
+    },
+    {
+      "id": 251,
+      "cat": "arrows",
+      "name": [
+        "Pattern #253",
+        "Desen #253"
+      ]
+    },
+    {
+      "id": 252,
+      "cat": "arrows",
+      "name": [
+        "Pattern #254",
+        "Desen #254"
+      ]
+    },
+    {
+      "id": 253,
+      "cat": "arrows",
+      "name": [
+        "Pattern #255",
+        "Desen #255"
+      ]
+    },
+    {
+      "id": 254,
+      "cat": "arrows",
+      "name": [
+        "Pattern #256",
+        "Desen #256"
+      ]
+    },
+    {
+      "id": 255,
+      "cat": "arrows",
+      "name": [
+        "Pattern #257",
+        "Desen #257"
+      ]
+    },
+    {
+      "id": 256,
+      "cat": "arrows",
+      "name": [
+        "Pattern #258",
+        "Desen #258"
+      ]
+    },
+    {
+      "id": 257,
+      "cat": "arrows",
+      "name": [
+        "Pattern #259",
+        "Desen #259"
+      ]
+    },
+    {
+      "id": 258,
+      "cat": "arrows",
+      "name": [
+        "Pattern #260",
+        "Desen #260"
+      ]
+    },
+    {
+      "id": 259,
+      "cat": "lines",
+      "name": [
+        "Pattern #261",
+        "Desen #261"
+      ]
+    },
+    {
+      "id": 260,
+      "cat": "lines",
+      "name": [
+        "Pattern #262",
+        "Desen #262"
+      ]
+    },
+    {
+      "id": 261,
+      "cat": "letters",
+      "name": [
+        "A",
+        "A"
+      ]
+    },
+    {
+      "id": 262,
+      "cat": "letters",
+      "name": [
+        "B",
+        "B"
+      ]
+    },
+    {
+      "id": 263,
+      "cat": "letters",
+      "name": [
+        "C",
+        "C"
+      ]
+    },
+    {
+      "id": 264,
+      "cat": "letters",
+      "name": [
+        "D",
+        "D"
+      ]
+    },
+    {
+      "id": 265,
+      "cat": "letters",
+      "name": [
+        "E",
+        "E"
+      ]
+    },
+    {
+      "id": 266,
+      "cat": "letters",
+      "name": [
+        "F",
+        "F"
+      ]
+    },
+    {
+      "id": 267,
+      "cat": "letters",
+      "name": [
+        "G",
+        "G"
+      ]
+    },
+    {
+      "id": 268,
+      "cat": "letters",
+      "name": [
+        "H",
+        "H"
+      ]
+    },
+    {
+      "id": 269,
+      "cat": "letters",
+      "name": [
+        "I",
+        "I"
+      ]
+    },
+    {
+      "id": 270,
+      "cat": "letters",
+      "name": [
+        "J",
+        "J"
+      ]
+    },
+    {
+      "id": 271,
+      "cat": "letters",
+      "name": [
+        "K",
+        "K"
+      ]
+    },
+    {
+      "id": 272,
+      "cat": "letters",
+      "name": [
+        "L",
+        "L"
+      ]
+    },
+    {
+      "id": 273,
+      "cat": "letters",
+      "name": [
+        "M",
+        "M"
+      ]
+    },
+    {
+      "id": 274,
+      "cat": "letters",
+      "name": [
+        "N",
+        "N"
+      ]
+    },
+    {
+      "id": 275,
+      "cat": "letters",
+      "name": [
+        "O",
+        "O"
+      ]
+    },
+    {
+      "id": 276,
+      "cat": "letters",
+      "name": [
+        "P",
+        "P"
+      ]
+    },
+    {
+      "id": 277,
+      "cat": "letters",
+      "name": [
+        "Q",
+        "Q"
+      ]
+    },
+    {
+      "id": 278,
+      "cat": "letters",
+      "name": [
+        "R",
+        "R"
+      ]
+    },
+    {
+      "id": 279,
+      "cat": "letters",
+      "name": [
+        "S",
+        "S"
+      ]
+    },
+    {
+      "id": 280,
+      "cat": "letters",
+      "name": [
+        "T",
+        "T"
+      ]
+    },
+    {
+      "id": 281,
+      "cat": "letters",
+      "name": [
+        "U",
+        "U"
+      ]
+    },
+    {
+      "id": 282,
+      "cat": "letters",
+      "name": [
+        "V",
+        "V"
+      ]
+    },
+    {
+      "id": 283,
+      "cat": "letters",
+      "name": [
+        "W",
+        "W"
+      ]
+    },
+    {
+      "id": 284,
+      "cat": "letters",
+      "name": [
+        "X",
+        "X"
+      ]
+    },
+    {
+      "id": 285,
+      "cat": "letters",
+      "name": [
+        "Y",
+        "Y"
+      ]
+    },
+    {
+      "id": 286,
+      "cat": "letters",
+      "name": [
+        "Z",
+        "Z"
+      ]
+    },
+    {
+      "id": 287,
+      "cat": "numbers",
+      "name": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": 288,
+      "cat": "numbers",
+      "name": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "id": 289,
+      "cat": "numbers",
+      "name": [
+        "2",
+        "2"
+      ]
+    },
+    {
+      "id": 290,
+      "cat": "numbers",
+      "name": [
+        "3",
+        "3"
+      ]
+    },
+    {
+      "id": 291,
+      "cat": "numbers",
+      "name": [
+        "4",
+        "4"
+      ]
+    },
+    {
+      "id": 292,
+      "cat": "numbers",
+      "name": [
+        "5",
+        "5"
+      ]
+    },
+    {
+      "id": 293,
+      "cat": "numbers",
+      "name": [
+        "6",
+        "6"
+      ]
+    },
+    {
+      "id": 294,
+      "cat": "numbers",
+      "name": [
+        "7",
+        "7"
+      ]
+    },
+    {
+      "id": 295,
+      "cat": "numbers",
+      "name": [
+        "8",
+        "8"
+      ]
+    },
+    {
+      "id": 296,
+      "cat": "numbers",
+      "name": [
+        "9",
+        "9"
+      ]
+    },
+    {
+      "id": 297,
+      "cat": "symbols",
+      "name": [
+        "Warning triangle",
+        "Uyarı üçgeni"
+      ]
+    },
+    {
+      "id": 298,
+      "cat": "symbols",
+      "name": [
+        "Wheelchair / accessible",
+        "Tekerlekli sandalye / erişilebilir"
+      ]
+    },
+    {
+      "id": 299,
+      "cat": "symbols",
+      "name": [
+        "Bicycle symbol",
+        "Bisiklet simgesi"
+      ]
+    },
+    {
+      "id": 315,
+      "cat": "symbols",
+      "name": [
+        "Motorcycle symbol",
+        "Motor simgesi"
+      ]
+    },
+    {
+      "id": 300,
+      "cat": "symbols",
+      "name": [
+        "Pedestrian symbol",
+        "Yaya simgesi"
+      ]
+    },
+    {
+      "id": 301,
+      "cat": "symbols",
+      "name": [
+        "Filled circle",
+        "Dolu daire"
+      ]
+    },
+    {
+      "id": 302,
+      "cat": "symbols",
+      "name": [
+        "Circle",
+        "Daire"
+      ]
+    },
+    {
+      "id": 303,
+      "cat": "symbols",
+      "name": [
+        "Diamond",
+        "Baklava"
+      ]
+    },
+    {
+      "id": 304,
+      "cat": "symbols",
+      "name": [
+        "Filled diamond",
+        "Dolu baklava"
+      ]
+    },
+    {
+      "id": 305,
+      "cat": "symbols",
+      "name": [
+        "Filled triangle",
+        "Dolu üçgen"
+      ]
+    },
+    {
+      "id": 306,
+      "cat": "symbols",
+      "name": [
+        "Give way triangle",
+        "Yol ver üçgeni"
+      ]
+    },
+    {
+      "id": 307,
+      "cat": "symbols",
+      "name": [
+        "Speed limit 30",
+        "Hız sınırı 30"
+      ]
+    },
+    {
+      "id": 308,
+      "cat": "symbols",
+      "name": [
+        "Speed limit 40",
+        "Hız sınırı 40"
+      ]
+    },
+    {
+      "id": 309,
+      "cat": "symbols",
+      "name": [
+        "Speed limit 50",
+        "Hız sınırı 50"
+      ]
+    },
+    {
+      "id": 310,
+      "cat": "symbols",
+      "name": [
+        "Speed limit 60",
+        "Hız sınırı 60"
+      ]
+    },
+    {
+      "id": 311,
+      "cat": "symbols",
+      "name": [
+        "Speed limit 70",
+        "Hız sınırı 70"
+      ]
+    },
+    {
+      "id": 312,
+      "cat": "symbols",
+      "name": [
+        "Speed limit 80",
+        "Hız sınırı 80"
+      ]
+    },
+    {
+      "id": 313,
+      "cat": "symbols",
+      "name": [
+        "Speed limit 90",
+        "Hız sınırı 90"
+      ]
+    },
+    {
+      "id": 314,
+      "cat": "symbols",
+      "name": [
+        "No entry",
+        "Girilmez"
+      ]
+    }
+  ]
+}

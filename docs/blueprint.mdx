@@ -1,0 +1,21 @@
+---
+title: "Structure Blueprint Tool"
+---
+
+import Kit from "@site/src/components/Kit"
+
+<Kit ids="blueprint_tool"/>
+
+## Capture one plan
+
+Right-click opposite corner blocks of a box up to 16 × 16 × 16. The second click captures up to 512 non-air blocks automatically. Each tool stores one plan. Shift + right-click clears it. Include whole doors, curved poles and display cells. Exclude containers, fluids and unsupported block entities.
+
+## Preview and place
+
+Right-click air to review the thumbnail and materials. Set rotation, repeat direction, gap and copies. Gap and copies each range from 1 to 32. Gap counts empty blocks after rotation. Try two copies with gap 4. The total cannot exceed 4096 target blocks.
+
+Right-click a block face to place into air. Keep the tool in hand. Internal links travel with the copy. Check links to devices outside the selection again because they detach.
+
+## Undo
+
+Undo can restore the last retained operation for up to ten minutes. Changed or protected copies are preserved. Large plans can exceed the undo cache. Keep a backup before large runs.

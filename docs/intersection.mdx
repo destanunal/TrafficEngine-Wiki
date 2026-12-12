@@ -1,0 +1,27 @@
+---
+title: "Build a working intersection"
+---
+
+import Kit, {Figure} from "@site/src/components/Kit"
+
+<Kit ids="traffic_light traffic_sign_post traffic_light_controller traffic_light_linker wrench traffic_light_request_button"/>
+
+<Figure file="junction" alt="Build a working intersection"/>
+
+## Lay out two movements
+
+1. Cross two roads on level ground. Put one signal at each approach, facing the arriving driver. Place the controller within reach. Start with an unobstructed view of all four lamps.
+
+2. Open the controller with the wrench. Edit its schedule. Select Automatic. Put north–south on ID 1 for 12 seconds of green and east–west on ID 2 for 8. Leave the trigger at None for this test. Confirm.
+
+## Synchronize the four heads
+
+3. Wrench each light. Choose three lamps, set Control to Traffic Light Controller and enter the direction ID. Both north and south take 1. East and west take 2. Enable Timer on one test head.
+
+4. Clear an old Linker source with Shift + right-click air. Sneak + scroll to Link. Right-click the controller, then each head. Verify the connection message after each click.
+
+## Test a full cycle
+
+5. Watch both axes turn green in order. Opposite approaches should agree. If the cross street also goes green, compare IDs and [timing](./timing.mdx). If one head ignores the sequence, verify its mode and linked face.
+
+6. Add the [crossing](./crossing.mdx) last. Test with every vehicle movement, including any separately timed turn, before adding a request trigger.

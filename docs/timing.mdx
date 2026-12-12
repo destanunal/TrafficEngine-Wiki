@@ -1,0 +1,21 @@
+---
+title: "Phases & sequential schedules"
+---
+
+import Kit from "@site/src/components/Kit"
+
+<Kit ids="traffic_light_controller traffic_light"/>
+
+## Controller sequence
+
+In the controller schedule, one direction row is one turn through the junction. Move entries up or down to set the order. Assign opposing approaches the same ID only if they may proceed together. Use a separate row for a conflicting turn.
+
+Automatic derives red time. Manual requires positive green and red durations and the same green + red total for every row. Start from the automatic values. If you extend green by two seconds, reduce that row’s red by two and check that every other direction still fits. If validation rejects it, increase the common cycle.
+
+## Transitions
+
+Set Yellow duration and choose Red + yellow, Yellow or None for the transition before green. Blink at end warns before green finishes. Verify what the driver sees at the end of green and before the next green separately.
+
+## Local phases
+
+For a standalone head select Own Schedule in Control and edit its schedule. Add entries, set each color and duration, then check the order. Try red for 8 seconds, green for 6 and yellow for 2. Test a repeating cycle before adding an external trigger. Independent local loops can start at different times. Use one [controller](./controller.mdx) for synchronization.

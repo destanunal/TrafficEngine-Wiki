@@ -1,0 +1,23 @@
+---
+title: "Controller & Linker"
+---
+
+import Kit from "@site/src/components/Kit"
+
+<Kit ids="traffic_light_controller traffic_light_linker wrench traffic_light"/>
+
+## Create directions
+
+Right-click the controller with a wrench without sneaking. Open Edit Traffic Light Schedule. In Automatic timing add a direction for each conflicting movement. Try ID 1 with 12 seconds green and ID 2 with 8. Use distinct IDs from 1 to 100 and confirm the editor.
+
+## Pair the Linker
+
+1. Wrench each vehicle head. In Control select Traffic Light Controller, enter the matching direction ID and confirm.
+
+2. Hold the Linker. Sneak + scroll changes Link / Unlink. With Link selected, Shift + right-click air to clear an old stored source.
+
+3. Right-click the controller first, then right-click the target face. Check the success message and repeat for each face. Keep both ends loaded in the same dimension.
+
+## Diagnose a stale link
+
+Clearing the tool’s source frees it for another controller. To remove an actual connection, select Unlink and use the paired source on the target. Return to Link before adding replacements. Check [phase timing](./timing.mdx) across two complete cycles.

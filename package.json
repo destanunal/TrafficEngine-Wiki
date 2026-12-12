@@ -1,0 +1,33 @@
+{
+  "dependencies": {
+    "@docusaurus/core": "^3.10.2",
+    "@docusaurus/preset-classic": "^3.10.2",
+    "@docusaurus/theme-translations": "^3.10.2",
+    "@docusaurus/tsconfig": "^3.10.2",
+    "@mdx-js/react": "^3.1.1",
+    "@types/react": "^19.3.3",
+    "playwright": "^1.66.0",
+    "pngjs": "^7.0.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^5.9.3"
+  },
+  "name": "traffic-engine-wiki",
+  "private": true,
+  "scripts": {
+    "start": "docusaurus start",
+    "generate": "node scripts/generate.mjs",
+    "check": "node scripts/check.mjs && tsc --noEmit",
+    "build": "docusaurus build",
+    "serve": "docusaurus serve",
+    "test": "node scripts/test.mjs",
+    "discover": "node scripts/discover.mjs",
+    "sync": "node scripts/check.mjs --sync",
+    "prebuild": "node scripts/check.mjs && tsc --noEmit"
+  },
+  "devDependencies": {
+    "@docusaurus/module-type-aliases": "^3.10.2",
+    "@docusaurus/types": "^3.10.2",
+    "prettier": "^3.10.2"
+  }
+}

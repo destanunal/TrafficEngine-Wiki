@@ -1,0 +1,17 @@
+---
+title: "Add a pedestrian crossing"
+---
+
+import Kit from "@site/src/components/Kit"
+
+<Kit ids="paint_brush traffic_light traffic_light_linker traffic_light_request_button"/>
+
+## Protect the crossing
+
+Paint a crossing across the north–south road in the [example junction](./intersection.mdx). Put a pedestrian head facing each sidewalk. With the wrench choose the pedestrian symbol and remote control. Enter ID 1 because this movement crosses the walking path. Link both heads to the controller.
+
+When any listed conflicting vehicle ID is green the pedestrian light should be red. Add IDs for other conflicting turns. Check the cycle from both sidewalks. For a cycle path repeat with the bike symbol and its own list of conflicts.
+
+## Request a cycle
+
+Set the schedule trigger to On Request. Place a request button within reach. Clear the Linker source, select Link and right-click the schedule owner, then the button. Use the controller for the shared example or the traffic light for its own schedule. Press the button and watch the sequence. A request starts the configured sequence, so check the first phase before expecting green.

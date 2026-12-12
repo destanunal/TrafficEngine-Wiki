@@ -1,0 +1,29 @@
+{
+  "sidebar.wiki.category.Getting Started": {
+    "message": "Başlarken"
+  },
+  "sidebar.wiki.category.Roads & Markings": {
+    "message": "Yollar ve çizgiler"
+  },
+  "sidebar.wiki.category.Traffic Lights": {
+    "message": "Trafik ışıkları"
+  },
+  "sidebar.wiki.category.Traffic Signs & Displays": {
+    "message": "Tabelalar ve ekranlar"
+  },
+  "sidebar.wiki.category.Street Infrastructure": {
+    "message": "Sokak donanımları"
+  },
+  "sidebar.wiki.category.Tools & Building": {
+    "message": "Aletler ve inşaat"
+  },
+  "sidebar.wiki.category.Block & Item Catalogue": {
+    "message": "Blok ve eşya kataloğu"
+  },
+  "sidebar.wiki.category.Tutorials": {
+    "message": "Uygulamalı rehberler"
+  },
+  "sidebar.wiki.category.Help & Community": {
+    "message": "Yardım ve topluluk"
+  }
+}

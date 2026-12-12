@@ -1,0 +1,156 @@
+import { chromium } from "playwright";
+import http from "node:http";
+import fs from "node:fs";
+import path from "node:path";
+import assert from "node:assert/strict";
+const base = process.env.WIKI_BASE || "/TrafficEngine-Wiki/";
+const server = http.createServer((req, res) => {
+  let p = decodeURIComponent(new URL(req.url, "http://localhost").pathname);
+  const file = path.resolve(
+    "build",
+    p.slice(base.length) + (p.endsWith("/") ? "index.html" : ""),
+  );
+  if (
+    !p.startsWith(base) ||
+    !file.startsWith(path.resolve("build") + path.sep) ||
+    !fs.existsSync(file) ||
+    !fs.statSync(file).isFile()
+  ) {
+    res.writeHead(404);
+    res.end();
+    return;
+  }
+  res.setHeader(
+    "Content-Type",
+    {
+      ".html": "text/html; charset=utf-8",
+      ".css": "text/css",
+      ".js": "text/javascript",
+      ".json": "application/json",
+      ".png": "image/png",
+      ".svg": "image/svg+xml",
+    }[path.extname(file)] || "application/octet-stream",
+  );
+  fs.createReadStream(file).pipe(res);
+});
+await new Promise((ok) => server.listen(0, "127.0.0.1", ok));
+let browser;
+try {
+  browser = await chromium.launch(process.env.CI ? {} : { channel: "chrome" });
+  const root = "http://127.0.0.1:" + server.address().port + base;
+  const page = await browser.newPage({
+    viewport: { width: 1430, height: 950 },
+    colorScheme: "light",
+  });
+  page.setDefaultTimeout(5000);
+  const errors = [];
+  page.on("console", (m) => {
+    if (m.type() === "error")
+      errors.push(page.url() + " " + m.text().slice(0, 180));
+  });
+  page.on("pageerror", (e) => errors.push(e.message));
+  page.on("response", (r) => {
+    if (r.status() >= 400) errors.push(r.url());
+  });
+  const el = (s) => page.locator(s).first();
+  const go = async (route) => {
+    await page.goto(root + route, { waitUntil: "networkidle" });
+    await el("main").waitFor();
+  };
+  const snap = async (name) =>
+    page.screenshot({ path: "test-results/" + name + ".png" });
+  for (const lang of ["", "tr/"]) {
+    const tr = !!lang;
+    await go(lang);
+    await snap(tr ? "turkish" : "home");
+    assert.equal(await page.locator("html").getAttribute("data-theme"), "dark");
+    const search = el(".big input");
+    await search.fill(tr ? "İngiliz anahtarı" : "wrench");
+    await el(".big .results a").waitFor();
+    await search.press("ArrowDown");
+    await page.keyboard.press("Enter");
+    await el(".record").waitFor();
+    assert.match(await el(".record").innerText(), /trafficengine:wrench/);
+    await go(lang + "docs/brush/");
+    await page.keyboard.press("Control+k");
+    assert(
+      await el(".navbar .finder input").evaluate(
+        (n) => document.activeElement === n,
+      ),
+    );
+    await page.keyboard.press("Escape");
+    await el(".spot").click();
+    await el(".picture .enlarge").click();
+    await el("dialog[open]").waitFor();
+    await page.keyboard.press("Escape");
+    await snap(tr ? "firca" : "brush");
+    await go(lang + "docs/recipes/?id=asphalt");
+    assert.equal(await page.locator(".grid9").count(), 3);
+    assert.equal(
+      await page.locator(".grid9").first().locator(".slot").count(),
+      9,
+    );
+    await el(".slot button").focus();
+    assert.match(await el(".readout").innerText(), /#minecraft:coals/);
+    await snap(tr ? "tarif" : "recipe");
+    await go(lang + "docs/blocks/?id=bus_shelter_back");
+    assert((await page.locator(".craft").count()) >= 3);
+    await go(lang + "docs/items/?id=paint_brush");
+    assert((await page.locator(".grid9").count()) > 0);
+    await go(lang + "docs/blocks/?id=cracked_asphalt");
+    assert.match(await el(".craft").innerText(), /hammer|çeki/i);
+    await el('.grid9 a[href*="hammer"]').click();
+    await el(".record code")
+      .getByText("trafficengine:hammer")
+      .or(page.locator(".record code", { hasText: "trafficengine:hammer" }))
+      .first()
+      .waitFor();
+    await go(lang + "docs/blocks/?id=asphalt_slope");
+    assert((await page.locator(".grid9.one").count()) > 0);
+    await el(".filters input").fill(tr ? "durak" : "shelter");
+    assert.equal(await page.locator(".tiles a").count(), 6);
+    await go(lang + "docs/patterns/");
+    await el(".filters input").fill("#2");
+    assert.equal(await page.locator(".tiles>div").count(), 1);
+    await el(".filters input").fill("");
+    await el(".filters select").selectOption("letters");
+    assert.equal(await page.locator(".tiles>div").count(), 26);
+    const theme = el('.navbar button[class*="toggleButton"]');
+    await theme.click();
+    await snap(tr ? "acik" : "light");
+    assert.equal(
+      await page.locator("html").getAttribute("data-theme"),
+      "light",
+    );
+    await theme.click();
+    for (const width of [820, 390, 320]) {
+      await page.setViewportSize({ width, height: 820 });
+      for (const path of [
+        "",
+        "docs/recipes/?id=traffic_light",
+        "docs/signals/",
+      ]) {
+        await go(lang + path);
+        const size = await page.evaluate(() => [
+          document.documentElement.scrollWidth,
+          window.innerWidth,
+        ]);
+        assert(size[0] <= size[1], lang + path + " overflow " + size);
+        if (width === 390)
+          await snap(
+            (tr ? "tr" : "en") + "-mobile-" + (path.split("/")[1] || "home"),
+          );
+      }
+      await el(".navbar__toggle").click();
+      await el(".navbar-sidebar .menu__link").waitFor();
+      await page.keyboard.press("Escape");
+    }
+    await page.setViewportSize({ width: 1430, height: 950 });
+    console.log(lang || "en", "flows OK");
+  }
+  assert.deepEqual(errors, []);
+  console.log("No console or HTTP errors");
+} finally {
+  await browser?.close();
+  server.close();
+}

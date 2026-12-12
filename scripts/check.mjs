@@ -1,0 +1,106 @@
+import fs from "node:fs";
+import assert from "node:assert/strict";
+import { createHash } from "node:crypto";
+const read = (p) => fs.readFileSync(p, "utf8").replaceAll("\r", "");
+const data = JSON.parse(read("src/data/catalog.json")),
+  groups = JSON.parse(read("navigation.json"));
+const titles = Object.assign({}, ...groups.map((g) => g.pages));
+assert.equal(data.version, JSON.parse(read("release.json")).version);
+assert.equal(new Set(data.entries.map((e) => e.id)).size, data.entries.length);
+const indexes = [[], []],
+  hashes = {};
+for (const [id, names] of Object.entries(titles)) {
+  const texts = ["docs", "i18n/tr/docusaurus-plugin-content-docs/current"].map(
+    (dir) => read(dir + "/" + id + ".mdx"),
+  );
+  assert.equal(
+    texts[0].match(/^## /gm)?.length,
+    texts[1].match(/^## /gm)?.length,
+    id,
+  );
+  texts.forEach((s, l) => {
+    assert(
+      s.includes('title: "' + names[l] + '"') && s.trim().length > 100,
+      id,
+    );
+    indexes[l].push([
+      names[l],
+      "/docs/" + id + "/",
+      names[l] + " " + s.replace(/---[^]*?---|<.*?>|^import .*/gm, ""),
+    ]);
+  });
+  hashes[id] = texts.map((s) => createHash("sha256").update(s).digest("hex"));
+}
+for (const e of data.entries) {
+  assert(titles[e.group] && e.name.every(Boolean));
+  if (!e.helper) assert(fs.existsSync("static/icons/" + e.id + ".png"), e.id);
+  indexes.forEach((idx, l) =>
+    idx.push([
+      e.name[l],
+      "/docs/" + (e.block ? "blocks" : "items") + "/?id=" + e.id,
+      e.name.join(" ") + " trafficengine:" + e.id,
+    ]),
+  );
+}
+for (const r of data.recipes) {
+  assert(
+    data.entries.some((e) => e.id === r.result) &&
+      r.count > 0 &&
+      r.grid.length <= 9,
+  );
+  assert(
+    [
+      "minecraft:crafting_shaped",
+      "minecraft:crafting_shapeless",
+      "minecraft:stonecutting",
+      "trafficengine:damageable_item_recipe",
+    ].includes(r.type),
+  );
+  for (const i of r.grid.flat())
+    if (i.startsWith("trafficengine:"))
+      assert(
+        data.entries.some((e) => e.id === i.slice(14)),
+        i,
+      );
+}
+for (const p of data.patterns)
+  assert(fs.existsSync("static/patterns/" + p.id + ".png"));
+for (const [l, idx] of indexes.entries())
+  fs.writeFileSync(
+    "static/search-" + l + ".json",
+    JSON.stringify(
+      idx.map(([n, url, s]) => [
+        n,
+        url,
+        s
+          .toLowerCase()
+          .normalize("NFD")
+          .replace(/[\u0300-\u036f]/g, "")
+          .replaceAll("ı", "i")
+          .replaceAll("_", " ")
+          .replaceAll("duragi", "duragi durak"),
+      ]),
+    ),
+  );
+if (process.argv.includes("--sync"))
+  fs.writeFileSync("translations.json", JSON.stringify(hashes, null, 2) + "\n");
+assert.deepEqual(
+  hashes,
+  JSON.parse(read("translations.json")),
+  "Review translation changes, then node scripts/check.mjs --sync",
+);
+console.log(
+  Object.keys(titles).length,
+  "paired guides,",
+  data.entries.length,
+  "entries,",
+  data.recipes.length,
+  "recipes",
+);
+
+fs.writeFileSync(
+  "src/data/kit.json",
+  JSON.stringify(
+    Object.fromEntries(data.entries.map((e) => [e.id, [e.block, ...e.name]])),
+  ),
+);
