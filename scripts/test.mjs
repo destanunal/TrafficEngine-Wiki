@@ -102,6 +102,18 @@ try {
       "https://discord.gg/sTH8jFeQMW",
     );
     assert.equal(await page.locator('article a[href*="/issues"]').count(), 0);
+    await el("article .communityInvite img").evaluate((img) => img.decode());
+    await snap(tr ? "discord-tr" : "discord-en");
+    await go(lang + "docs/recipes/?id=house_number_sign");
+    assert.match(
+      await el(".tagNote").innerText(),
+      tr ? /aynı etikete/ : /same tag/,
+    );
+    await el(".grid9 button[title*='nuggets/iron']").click();
+    assert.match(
+      await page.locator(".readout").nth(1).innerText(),
+      /#c:nuggets\/iron/,
+    );
     await go(lang + "docs/blocks/");
     assert.equal(await page.locator(".tiles a img").count(), 84);
     for (const part of ["boom_barrier_part", "led_device_part"]) {

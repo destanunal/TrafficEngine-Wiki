@@ -39,7 +39,13 @@ function RecipeGrid({ r }: { r: Recipe }) {
       <div className="slot" key={index}>
         {ids.filter(Boolean).map((id) => {
           const e = db.get(id.replace("trafficengine:", ""));
-          const label = (e ? e.name[l] : name(id, l)) + " · " + id;
+          const label = id.startsWith("#")
+            ? (l ? "Malzeme grubu" : "Ingredient group") +
+              " · " +
+              name(id, l).slice(2) +
+              " · " +
+              id
+            : (e ? e.name[l] : name(id, l)) + " · " + id;
           const props = {
             title: label,
             "aria-label": label,
@@ -163,6 +169,16 @@ function RecordView({ e }: { e: Entry }) {
         <p>
           {l ? "Kaynakta tarif bulunamadı." : "No recipe found in the source."}
         </p>
+      )}
+      {all.some((r) =>
+        r.grid.some((slot) => slot.some((id) => id.startsWith("#"))),
+      ) && (
+        <small className="tagNote">
+          <b>#</b>{" "}
+          {l
+            ? "Bu yuvada aynı etikete sahip herhangi bir malzemeyi kullanabilirsin. Görsel bir örnektir."
+            : "Any item with the same tag fits this slot. The icon shows one example."}
+        </small>
       )}
       {related.length > 0 && (
         <details>
