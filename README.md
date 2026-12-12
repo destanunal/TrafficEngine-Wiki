@@ -4,6 +4,14 @@
 
 Official player documentation for Destan’s [Traffic Engine](https://github.com/destanunal/TrafficEngine). Traffic Engine builds on [TrafficCraft by MrJulsen](https://github.com/MisterJulsen/TrafficCraft). See [LICENSE](LICENSE) for GPL v3. The wiki is independent of Mojang and Microsoft.
 
+## Tarayıcıdan düzenleme
+
+1. Wiki sayfasının sonundaki kalem bağlantısıyla GitHub düzenleyicisini aç. Türkçe ve İngilizce sayfaların dosyaları ayrıdır.
+2. Paragrafı düzenle. Üstteki `title` satırını, `import` satırlarını ve bileşenleri koru. Yeni bir `##` bölümü eklerken iki dili birlikte düzenlemek için GitHub’da nokta tuşuyla web editörünü aç.
+3. **Commit changes** ile değişikliği main dalına kaydet. [Actions](https://github.com/destanunal/TrafficEngine-Wiki/actions) ekranında derleme ve yayını takip et. Bir başkasının önerisi ancak depoya yazma izni olan biri onaylayıp main dalına eklediğinde yayımlanır.
+
+[İngilizce rehberler](docs) · [Türkçe rehberler](i18n/tr/docusaurus-plugin-content-docs/current) · [Ana sayfa](src/pages/index.tsx) · [Renkler ve boyutlar](src/css/site.css) · [Blok açıklamaları](src/components/notes.json)
+
 ## Develop
 
 Install Node.js 24 with npm and use the lockfile. The reviewed catalogue and mod images are checked in. No mod checkout, tokens, database or game installation is needed for the site build.
@@ -23,7 +31,7 @@ Run each development server separately. The production build includes both langu
 ## Edit documentation
 
 - Keep paired MDX files in docs and i18n/tr/docusaurus-plugin-content-docs/current. Use relative MDX links. Match titles with navigation.json. Category labels live in i18n/tr/docusaurus-plugin-content-docs/current.json and navbar translations in i18n/tr/docusaurus-theme-classic.
-- Edit the two languages together. Run npm run sync after reviewing the pair, then npm run check. The translation manifest catches even a one-sided paragraph edit. Matching hashes and heading counts cannot judge translation quality.
+- Edit the two languages together. Run npm run sync after reviewing the pair, then npm run check. The build warns on unreviewed changes and regenerates search automatically. npm run check still enforces the translation manifest. Missing pages, mismatched titles and section counts block publication. Matching hashes and heading counts cannot judge translation quality.
 - Edit per-item notes in src/components/notes.json. The Kit component links item IDs. [SCREENSHOTS.md](SCREENSHOTS.md) lists capture steps, sources and hotspot authoring. Never use simulated GUI screenshots.
 - The build writes local search indexes from MDX and names. Each language downloads its index when the search field receives focus. Ctrl/Cmd + K focuses the navbar search. Arrow keys move through results. Escape closes the list.
 

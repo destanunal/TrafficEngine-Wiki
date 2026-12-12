@@ -27,7 +27,13 @@ const config: Config = {
       "classic",
       {
         blog: false,
-        docs: { sidebarPath: "./sidebars.ts", showLastUpdateTime: false },
+        docs: {
+          sidebarPath: "./sidebars.ts",
+          showLastUpdateTime: false,
+          editUrl:
+            "https://github.com/destanunal/TrafficEngine-Wiki/edit/main/",
+          editLocalizedFiles: true,
+        },
         theme: { customCss: "./src/css/site.css" },
         sitemap: { changefreq: "weekly" },
       },

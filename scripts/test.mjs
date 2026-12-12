@@ -103,6 +103,25 @@ try {
     );
     assert.equal(await page.locator('article a[href*="/issues"]').count(), 0);
     await el("article .communityInvite img").evaluate((img) => img.decode());
+    const pathToDoc = tr
+      ? "i18n/tr/docusaurus-plugin-content-docs/current"
+      : "docs";
+    await el(
+      'a[href="https://github.com/destanunal/TrafficEngine-Wiki/edit/main/' +
+        pathToDoc +
+        '/community.mdx"]',
+    ).waitFor();
+    for (const width of [320, 1430]) {
+      await page.setViewportSize({ width, height: 950 });
+      const card = await el(".communityInvite img").boundingBox();
+      const list = await page.locator("article ol").last().boundingBox();
+      assert(
+        card.width <= 240 &&
+          card.width >= 200 &&
+          card.y >= list.y + list.height - 1 &&
+          card.x + card.width <= width,
+      );
+    }
     await snap(tr ? "discord-tr" : "discord-en");
     await go(lang + "docs/recipes/?id=house_number_sign");
     assert.match(

@@ -89,11 +89,30 @@ for (const [l, idx] of indexes.entries())
   );
 if (process.argv.includes("--sync"))
   fs.writeFileSync("translations.json", JSON.stringify(hashes, null, 2) + "\n");
-assert.deepEqual(
-  hashes,
-  JSON.parse(read("translations.json")),
-  "Review translation changes, then node scripts/check.mjs --sync",
-);
+const reviewed = JSON.parse(read("translations.json"));
+if (process.argv.includes("--web-edit")) {
+  for (const [id, pair] of Object.entries(hashes)) {
+    const changed = ["en", "tr"].filter(
+      (_, i) => pair[i] !== reviewed[id]?.[i],
+    );
+    if (changed.length)
+      console.warn(
+        "::warning file=docs/" +
+          id +
+          ".mdx::Review translations for " +
+          id +
+          " (" +
+          changed.join(", ") +
+          " changed) and run npm run sync after review.",
+      );
+  }
+} else {
+  assert.deepEqual(
+    hashes,
+    reviewed,
+    "Review translation changes, then node scripts/check.mjs --sync",
+  );
+}
 console.log(
   Object.keys(titles).length,
   "paired guides,",

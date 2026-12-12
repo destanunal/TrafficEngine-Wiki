@@ -23,7 +23,7 @@
     "test": "node scripts/test.mjs",
     "discover": "node scripts/discover.mjs",
     "sync": "node scripts/check.mjs --sync",
-    "prebuild": "node scripts/check.mjs && tsc --noEmit",
+    "prebuild": "node scripts/check.mjs --web-edit && tsc --noEmit",
     "postbuild": "node scripts/verify-site.mjs"
   },
   "devDependencies": {
