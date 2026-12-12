@@ -956,10 +956,10 @@
       "helper": true,
       "group": "access",
       "name": [
-        "boom_barrier_part",
-        "boom_barrier_part"
+        "Boom Barrier Arm Section",
+        "Kollu Bariyer Kol Parçası"
       ],
-      "model": null,
+      "model": "block/boom_barrier_arm",
       "state": 2,
       "color": false
     },
@@ -982,10 +982,10 @@
       "helper": true,
       "group": "displays",
       "name": [
-        "led_device_part",
-        "led_device_part"
+        "LED Display Section",
+        "LED Ekran Parçası"
       ],
-      "model": null,
+      "model": "trafficengine:block/traffic_display",
       "state": 1,
       "color": false
     },

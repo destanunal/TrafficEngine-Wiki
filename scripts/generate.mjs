@@ -119,6 +119,10 @@ const names = (key, def) => lang.map((l) => l[key] || def);
 for (const p of ["static/icons", "static/patterns", "src/data"])
   fs.mkdirSync(p, { recursive: true });
 fs.copyFileSync(dir + "/mod_icon.png", "static/logo.png");
+const helperNames = {
+  boom_barrier_part: ["Boom Barrier Arm Section", "Kollu Bariyer Kol Parçası"],
+  led_device_part: ["LED Display Section", "LED Ekran Parçası"],
+};
 const entries = [];
 for (const file of ["Blocks", "Items"]) {
   const src = read(java + "registry/Mod" + file + ".java");
@@ -175,7 +179,9 @@ for (const file of ["Blocks", "Items"]) {
       block,
       helper,
       group,
-      name: names((block ? "block" : "item") + ".trafficengine." + id, id),
+      name:
+        helperNames[id] ??
+        names((block ? "block" : "item") + ".trafficengine." + id, id),
       model,
       state: state
         ? Object.keys(state.variants || {}).length || state.multipart?.length

@@ -1,4 +1,12 @@
 {
+  "boom_barrier_part": [
+    "The arm section shown belongs to a boom barrier. The motor renders it. Its collision cell has no separate inventory item.",
+    "Görseldeki kol parçasını bariyer motoru gösterir. Çarpışma alanını belirleyen bu parça envanterde ayrı bir eşya değildir."
+  ],
+  "led_device_part": [
+    "This invisible cell makes part of a multi-block LED display selectable. The picture shows the complete display. There is no separate item.",
+    "Bu görünmez parça, birden çok blok kaplayan LED ekranın ilgili bölümünü seçmeni sağlar. Görselde ekranın tamamı var. Parçanın ayrı bir eşyası yok."
+  ],
   "asphalt": [
     "Lay a flat road, load a brush from a paint bucket and mark lanes on top.",
     "Düz yol döşe, fırçayı boya kovasından doldur ve üstüne şerit çiz."

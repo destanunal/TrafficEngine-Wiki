@@ -598,8 +598,10 @@ dialog img {
 .slot button:hover {
   background: #ffffff44;
 }
-.slot img,
-.slot svg {
+.slot img {
+  aspect-ratio: 1;
+  object-fit: contain;
+  image-rendering: pixelated;
   display: block;
   width: 100%;
 }

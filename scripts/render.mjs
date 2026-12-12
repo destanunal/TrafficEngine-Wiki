@@ -8,6 +8,46 @@ const sides = {
   up: [3, 7, 6, 2],
   down: [4, 0, 1, 5],
 };
+// Representative material colours for vanilla references, without baking game textures into the site.
+const materials = {
+  gray_concrete: 0x373a3e,
+  white_concrete: 0xcfd5d6,
+  black_concrete: 0x080a0f,
+  red_concrete: 0x8e2020,
+  blue_concrete: 0x2c2e8f,
+  light_blue_concrete: 0x2389c6,
+  yellow_concrete: 0xf1af15,
+  orange_concrete: 0xe06101,
+  light_gray_concrete: 0x7d7d73,
+  stone_bricks: 0x7a797a,
+  ladder: 0x997442,
+  polished_deepslate: 0x48484a,
+  iron_block: 0xdcdcdc,
+  smooth_stone: 0x9e9e9e,
+  dark_oak_log: 0x3e2f1c,
+  stripped_dark_oak_log: 0x604c31,
+  stripped_oak_log: 0xb19157,
+  stripped_spruce_log: 0x735433,
+  terracotta: 0x985e44,
+  lapis_block: 0x1e4394,
+  white_wool: 0xe9ecec,
+};
+const rgb = (n) => [(n >> 16) & 255, (n >> 8) & 255, n & 255];
+// Defaults from Constants, ConcreteBarrierBlock, WarningLightSettings,
+// RoadSignGraphics and the two writable sign blocks in the reviewed release.
+function tintFor(id, t, index) {
+  if (index === 110 && t.endsWith("/road_sign_white")) return rgb(0x176b48);
+  if (index !== 0) return null;
+  if (t.includes("marker_plastic")) return rgb(0xff630e);
+  const color = {
+    guardrail: 0x828282,
+    concrete_barrier: 0xababab,
+    warning_light: 0xffaa00,
+    street_sign: 0x194f74,
+    house_number_sign: 0xfff4db,
+  }[id];
+  return color ? rgb(color) : null;
+}
 const tex = new Map();
 function rotate(p, { origin, axis, angle }) {
   const i = ("xyz".indexOf(axis) + 1) % 3,
@@ -21,9 +61,16 @@ function rotate(p, { origin, axis, angle }) {
 export function render(root, id, out) {
   const read = (name) =>
     JSON.parse(fs.readFileSync(root + "/models/" + name + ".json"));
-  if (!fs.existsSync(root + "/models/item/" + id + ".json")) return null;
-  let m = read("item/" + id),
-    names = [m.parent || "item/" + id];
+  // Selection cells have no inventory model. Show the arm or owning display.
+  const source =
+    id === "boom_barrier_part"
+      ? "block/boom_barrier_arm"
+      : id === "led_device_part"
+        ? "item/traffic_display"
+        : "item/" + id;
+  if (!fs.existsSync(root + "/models/" + source + ".json")) return null;
+  let m = read(source),
+    names = [m.parent || source];
   while (m.parent?.startsWith("trafficengine:")) {
     const parent = read(m.parent.slice(14));
     m = {
@@ -59,6 +106,21 @@ export function render(root, id, out) {
         ),
       },
     ];
+  // Sample catalogue designs on the dynamic, otherwise blank circular sign faces.
+  if (id === "traffic_sign" || id === "double_traffic_sign") {
+    const z = Math.min(...m.elements.map((e) => e.from[2])) - 0.01;
+    m.elements.push({
+      from: [0, 0, z],
+      to: [16, 16, z],
+      faces: {
+        north: {
+          texture:
+            "trafficengine:block/sign/circle/" +
+            (id === "traffic_sign" ? "circle1" : "circle2"),
+        },
+      },
+    });
+  }
   const faces = [];
   for (const e of m.elements || []) {
     const p = [0, 1, 3, 2, 4, 5, 7, 6].map((n) => {
@@ -102,7 +164,7 @@ export function render(root, id, out) {
         faces.push({
           quad: tri.map((i) => quad[i]),
           reverse: tri[0] === 2,
-          tint: f.tintindex === 0 && t.includes("marker_plastic"),
+          tint: tintFor(id, t, f.tintindex),
           uv: f.uv || [0, 0, 16, 16],
           img: tex.get(t),
           shade: { up: 1, north: 0.88, east: 0.7 }[side] || 0.65,
@@ -136,11 +198,7 @@ export function render(root, id, out) {
       det = B[0] * D[1] - B[1] * D[0];
     if (Math.abs(det) < 0.01) continue;
     const [xs, ys] = [0, 1].map((i) => quad.map((p) => p[i]));
-    const fallback = t.includes("white")
-      ? [226, 226, 220]
-      : t.includes("glass")
-        ? [141, 180, 190]
-        : [84, 88, 91];
+    const fallback = rgb(materials[t.split("/").pop()] ?? 0x54585b);
     for (let y = Math.floor(Math.min(...ys)); y <= Math.max(...ys); y++)
       for (let x = Math.floor(Math.min(...xs)); x <= Math.max(...xs); x++) {
         let s = ((x + 0.5 - a[0]) * D[1] - (y + 0.5 - a[1]) * D[0]) / det,
@@ -159,15 +217,26 @@ export function render(root, id, out) {
             (sample(u + (U - u) * h, img.width) +
               sample(V + (v - V) * s, img.height) * img.width)
           : 0;
-        if (img && img.data[j + 3] < 40) continue;
+        if (img && img.data[j + 3] === 0) continue;
         depth[i] = z;
         for (let k = 0; k < 3; k++)
           png.data[4 * i + k] =
             shade *
-            (tint ? [1, 0.39, 0.055][k] : 1) *
+            (tint ? tint[k] / 255 : 1) *
             (img ? img.data[j + k] : fallback[k]);
-        png.data[4 * i + 3] = 255;
+        png.data[4 * i + 3] = img ? img.data[j + 3] : 255;
       }
+  }
+  // The edge is rendered dynamically by RoadSignSurface in game.
+  if (id.endsWith("direction_sign")) {
+    const covered = (i) => png.data[4 * i + 3] > 0;
+    for (let i = 0; i < size * size; i++) {
+      if (
+        covered(i) &&
+        [2, -2, size * 2, -size * 2].some((d) => !covered(i + d))
+      )
+        png.data.set([168, 180, 188], 4 * i);
+    }
   }
   fs.writeFileSync(out, PNG.sync.write(png));
   return names[0];

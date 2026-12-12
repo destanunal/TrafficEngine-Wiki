@@ -33,7 +33,12 @@ for (const [id, names] of Object.entries(titles)) {
 }
 for (const e of data.entries) {
   assert(titles[e.group] && e.name.every(Boolean));
-  if (!e.helper) assert(fs.existsSync("static/icons/" + e.id + ".png"), e.id);
+  assert(
+    e.model &&
+      !e.name.includes(e.id) &&
+      fs.existsSync("static/icons/" + e.id + ".png"),
+    e.id,
+  );
   indexes.forEach((idx, l) =>
     idx.push([
       e.name[l],

@@ -206,12 +206,12 @@
         "Sorun giderme ve bilinen sınırlar"
       ],
       "migration": [
-        "TrafficCraft migration",
-        "TrafficCraft geçişi"
+        "Back up a world",
+        "Dünyanı yedekle"
       ],
       "community": [
-        "Bug reports & suggestions",
-        "Hata bildirimi ve öneriler"
+        "Suggestions & bug reports",
+        "Öneriler ve hata bildirimleri"
       ],
       "credits": [
         "Credits & license",

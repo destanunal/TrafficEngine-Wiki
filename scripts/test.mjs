@@ -96,6 +96,29 @@ try {
     await sign.locator(":scope > .picture .enlarge").click();
     await sign.locator("dialog[open] img").evaluate((img) => img.decode());
     await page.keyboard.press("Escape");
+    await go(lang + "docs/community/");
+    assert.equal(
+      await el('article a[href*="discord.gg"]').getAttribute("href"),
+      "https://discord.gg/sTH8jFeQMW",
+    );
+    assert.equal(await page.locator('article a[href*="/issues"]').count(), 0);
+    await go(lang + "docs/blocks/");
+    assert.equal(await page.locator(".tiles a img").count(), 84);
+    for (const part of ["boom_barrier_part", "led_device_part"]) {
+      const card = el('.tiles a[href$="=' + part + '"]');
+      assert.doesNotMatch(await card.innerText(), /_/);
+      await card.locator("img").evaluate((img) => {
+        img.loading = "eager";
+        return img.decode();
+      });
+    }
+    await go(lang + "docs/recipes/?id=bus_shelter_bench");
+    for (const id of ["spruce_slab", "iron_nugget"]) {
+      await el('.grid9 img[src$="/' + id + '.png"]').evaluate((img) =>
+        img.decode(),
+      );
+    }
+    await snap(tr ? "bank" : "bench");
     await go(lang + "docs/recipes/?id=asphalt");
     assert.equal(await page.locator(".grid9").count(), 3);
     assert.equal(

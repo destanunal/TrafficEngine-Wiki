@@ -5,7 +5,7 @@ import { useLocation } from "@docusaurus/router";
 import useBaseUrl from "@docusaurus/useBaseUrl";
 import { titles, url, norm, useLang } from "./shared";
 
-import SymbolIcon, { name } from "./Materials";
+import MaterialIcon, { name } from "./Materials";
 import notes from "./notes.json";
 import catalog from "../data/catalog.json";
 const { entries, recipes, patterns } = catalog;
@@ -52,7 +52,7 @@ function RecipeGrid({ r }: { r: Recipe }) {
             </Link>
           ) : (
             <button {...props} key={id} onClick={() => set(label)}>
-              <SymbolIcon id={id} />
+              <MaterialIcon id={id} />
               {id.startsWith("#") && <small>#</small>}
             </button>
           );
@@ -147,12 +147,11 @@ function RecordView({ e }: { e: Entry }) {
           " · " + (l ? "Renkli blok kaydı" : "Color-enabled registry")}
       </p>
       <p>
-        {e.helper
-          ? l
-            ? "Çok bloklu yapının yardımcı hücresi. Ayrı eşya kaydı yok."
-            : "A helper cell in a multi-block structure with no item registration."
-          : ((notes as Record<string, string[]>)[e.id] ||
-              descriptions[e.group])[l]}
+        {
+          ((notes as Record<string, string[]>)[e.id] || descriptions[e.group])[
+            l
+          ]
+        }
       </p>
       {all.length ? (
         <div className="crafts">
