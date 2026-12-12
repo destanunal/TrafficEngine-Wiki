@@ -4,7 +4,7 @@ import Link from "@docusaurus/Link";
 import { useLocation } from "@docusaurus/router";
 import useBaseUrl from "@docusaurus/useBaseUrl";
 import { titles, url, norm, useLang } from "./shared";
-import { Figure } from "./Kit";
+
 import SymbolIcon, { name } from "./Materials";
 import notes from "./notes.json";
 import catalog from "../data/catalog.json";
@@ -244,23 +244,35 @@ const descriptions: Record<string, string[]> = {
     "Bölümü tekrarlamadan şerit kenarındaki hizayı kontrol et.",
   ],
 };
+const recipeIds = new Set(recipes.map((r) => r.result));
+const indexedPatterns = patterns.map((p, i) => ({
+  ...p,
+  i,
+  search: norm(p.name.join(" ") + " " + cats[p.cat].join(" ")),
+}));
 export default function Catalogue({ mode }: { mode: string }) {
   const l = useLang(),
     root = useBaseUrl("/icons/"),
     location = useLocation();
   const [q, set] = useState(""),
     [group, choose] = useState("");
+  const modal = useRef<HTMLDialogElement>(null),
+    preview = useRef<HTMLImageElement>(null),
+    patternRoot = useBaseUrl("/patterns/");
   const gallery = mode === "patterns",
     id = useIsBrowser() && new URLSearchParams(location.search).get("id"),
     selected = id && db.get(id);
-  const list = entries.filter((e) =>
-    mode === "blocks"
-      ? e.block
-      : mode === "items"
-        ? !e.helper
-        : recipes.some((r) => r.result === e.id),
-  );
-  const match = (s: string) => norm(s).includes(norm(q.trim()));
+  const list = gallery
+    ? []
+    : entries.filter((e) =>
+        mode === "blocks"
+          ? e.block
+          : mode === "items"
+            ? !e.helper
+            : recipeIds.has(e.id),
+      );
+  const needle = norm(q.trim());
+  const match = (s: string) => norm(s).includes(needle);
   const found = list.filter(
     (e) =>
       (!group || group === e.group) &&
@@ -268,15 +280,13 @@ export default function Catalogue({ mode }: { mode: string }) {
   );
   const rows = !gallery
     ? []
-    : patterns
-        .map((p, i) => ({ ...p, i }))
-        .filter(
-          (p) =>
-            (!group || group === p.cat) &&
-            (/^#?\d+$/.test(q)
-              ? p.i === Number(q.replace("#", ""))
-              : match(p.name.join(" ") + " " + cats[p.cat].join(" "))),
-        );
+    : indexedPatterns.filter(
+        (p) =>
+          (!group || group === p.cat) &&
+          (/^#?\d+$/.test(q)
+            ? p.i === Number(q.replace("#", ""))
+            : p.search.includes(needle)),
+      );
   const label = l ? "Ad veya kimlik ara" : "Search by name or ID";
   return (
     <div>
@@ -311,11 +321,35 @@ export default function Catalogue({ mode }: { mode: string }) {
         </select>
         <output>{gallery ? rows.length : found.length}</output>
       </div>
+      {gallery && (
+        <dialog className="patternZoom" ref={modal}>
+          <button className="closeZoom" onClick={() => modal.current?.close()}>
+            {l ? "Kapat" : "Close"} ×
+          </button>
+          <img ref={preview} alt="" />
+        </dialog>
+      )}
       <div className={"tiles " + (gallery ? "patterns" : "")}>
         {gallery
           ? rows.map((p) => (
               <div key={p.id}>
-                <Figure file={"patterns/" + p.id} alt={p.name[l]} />
+                <button
+                  className="enlarge"
+                  onClick={() => {
+                    if (!preview.current) return;
+                    preview.current.src = patternRoot + p.id + ".png";
+                    preview.current.alt = p.name[l];
+                    modal.current?.showModal();
+                  }}
+                >
+                  <img
+                    loading="lazy"
+                    width="76"
+                    height="76"
+                    src={patternRoot + p.id + ".png"}
+                    alt={p.name[l]}
+                  />
+                </button>
                 <b>#{p.i}</b> {p.name[l]}
               </div>
             ))

@@ -112,6 +112,9 @@ try {
     await go(lang + "docs/patterns/");
     await el(".filters input").fill("#2");
     assert.equal(await page.locator(".tiles>div").count(), 1);
+    await el(".patterns button").click();
+    await el(".patternZoom[open] img").waitFor();
+    await page.keyboard.press("Escape");
     await el(".filters input").fill("");
     await el(".filters select").selectOption("letters");
     assert.equal(await page.locator(".tiles>div").count(), 26);
