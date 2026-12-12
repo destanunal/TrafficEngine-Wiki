@@ -84,6 +84,18 @@ try {
     await el("dialog[open]").waitFor();
     await page.keyboard.press("Escape");
     await snap(tr ? "firca" : "brush");
+    await go(lang + "docs/custom-sign/");
+    const sign = page
+      .locator("figure")
+      .filter({ has: page.locator('img[src$="/parking.png"]') });
+    await sign.locator(":scope > .picture .spot").nth(2).click();
+    assert.match(
+      await sign.locator(":scope > .caption").innerText(),
+      tr ? /dört piksel/ : /four pixels/,
+    );
+    await sign.locator(":scope > .picture .enlarge").click();
+    await sign.locator("dialog[open] img").evaluate((img) => img.decode());
+    await page.keyboard.press("Escape");
     await go(lang + "docs/recipes/?id=asphalt");
     assert.equal(await page.locator(".grid9").count(), 3);
     assert.equal(
@@ -132,6 +144,7 @@ try {
         "",
         "docs/recipes/?id=traffic_light",
         "docs/signals/",
+        "docs/custom-sign/",
       ]) {
         await go(lang + path);
         const size = await page.evaluate(() => [
