@@ -114,6 +114,8 @@ try {
     for (const width of [320, 1430]) {
       await page.setViewportSize({ width, height: 950 });
       const card = await el(".communityInvite img").boundingBox();
+      const editLink = await el(".theme-doc-footer a").boundingBox();
+      assert(editLink.height < 40 && editLink.x + editLink.width <= width);
       const list = await page.locator("article ol").last().boundingBox();
       assert(
         card.width <= 240 &&

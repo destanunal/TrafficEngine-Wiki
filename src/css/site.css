@@ -208,7 +208,7 @@ html[lang="tr"] .mast h1 {
 .kit,
 .filters,
 .identity,
-footer,
+footer:not(.theme-doc-footer),
 .explore {
   display: flex;
   align-items: center;
@@ -863,4 +863,11 @@ dialog img {
 .tagNote b {
   color: var(--ifm-color-primary);
   margin-right: 4px;
+}
+
+.theme-doc-footer a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
 }
