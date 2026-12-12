@@ -1,0 +1,11 @@
+node_modules/
+package/
+npm.tgz
+banner.png
+.docusaurus/
+build/
+.cache/
+test-results/
+*.log
+.env
+.DS_Store
