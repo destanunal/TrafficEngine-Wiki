@@ -6,9 +6,9 @@ Official player documentation for Destan’s [Traffic Engine](https://github.com
 
 ## Tarayıcıdan düzenleme
 
-1. [Wiki yönetimi](https://destanunal.github.io/TrafficEngine-Wiki/tr/admin/) sayfasından GitHub düzenleyicisini aç. Yayınlama yetkisi GitHub deposundaki yazma iznine bağlıdır. Her dilin rehber dosyaları ayrı klasördedir.
-2. Paragrafı düzenle. Üstteki `title` satırını, `import` satırlarını ve bileşenleri koru. Yeni bir `##` bölümü eklerken üç dili birlikte düzenlemek için GitHub’da nokta tuşuyla web editörünü aç.
-3. **Commit changes** ile değişikliği main dalına kaydet. [Actions](https://github.com/destanunal/TrafficEngine-Wiki/actions) ekranında derleme ve yayını takip et. Bir başkasının önerisi ancak depoya yazma izni olan biri onaylayıp main dalına eklediğinde yayımlanır.
+1. [Wiki yönetimini](https://destanunal.github.io/TrafficEngine-Wiki/tr/admin/) aç. GitHub’da yalnızca TrafficEngine-Wiki deposuna erişen bir fine-grained token oluştur ve Contents için Read and write ver.
+2. Anahtarla bağlandıktan sonra dili ve rehberi seç. Metni düzenle ve önizle.
+3. Değişikliği panelden onaylayarak main dalına gönder. [Actions](https://github.com/destanunal/TrafficEngine-Wiki/actions) üzerinden yayın durumunu takip et.
 
 [İngilizce rehberler](docs) · [Türkçe rehberler](i18n/tr/docusaurus-plugin-content-docs/current) · [Almanca rehberler](i18n/de/docusaurus-plugin-content-docs/current) · [Ana sayfa](src/pages/index.tsx) · [Renkler ve boyutlar](src/css/site.css) · [Blok açıklamaları](src/components/notes.json)
 

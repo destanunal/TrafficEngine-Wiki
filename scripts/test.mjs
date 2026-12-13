@@ -251,10 +251,78 @@ try {
     await el('meta[name="robots"]').getAttribute("content"),
     "noindex, nofollow",
   );
-  assert.equal(
-    await el('.wikiAdmin a[href^="https://github.dev/"]').getAttribute("href"),
-    "https://github.dev/destanunal/TrafficEngine-Wiki",
-  );
+  const api = "https://api.github.com";
+  await page.route(api + "/**", async (route) => {
+    const request = route.request();
+    const path = new URL(request.url()).pathname;
+    const repo = "/repos/destanunal/TrafficEngine-Wiki";
+    const contents =
+      repo +
+      "/contents/i18n/tr/docusaurus-plugin-content-docs/current/intro.mdx";
+    const body =
+      '---\ntitle: "Başlangıç"\n---\n\nimport Kit from "@site/src/components/Kit"\n\n<Kit ids="asphalt"/>\n\n## İlk adım\n\nBir yol çiz.\n';
+    if (request.method() === "OPTIONS") {
+      await route.fulfill({
+        status: 204,
+        headers: {
+          "access-control-allow-origin": "*",
+          "access-control-allow-methods": "GET, PUT, OPTIONS",
+          "access-control-allow-headers":
+            "authorization, x-github-api-version, content-type",
+        },
+      });
+      return;
+    }
+    let json;
+    if (path === "/user") json = { login: "wiki-test-editor" };
+    else if (path === repo) json = { permissions: { push: true } };
+    else if (path === contents && request.method() === "PUT") {
+      const payload = request.postDataJSON();
+      assert.equal(payload.sha, "original");
+      assert.equal(payload.branch, "main");
+      assert.equal(
+        Buffer.from(payload.content, "base64").toString("utf8"),
+        body.replace("Bir yol çiz.", "İlk asfalt yolunu çiz."),
+      );
+      json = {
+        content: { sha: "saved" },
+        commit: {
+          html_url:
+            "https://github.com/destanunal/TrafficEngine-Wiki/commit/test",
+        },
+      };
+    } else if (path === contents)
+      json = {
+        sha: "original",
+        encoding: "base64",
+        content: Buffer.from(body).toString("base64"),
+      };
+    assert(json, path);
+    await route.fulfill({
+      json,
+      headers: { "access-control-allow-origin": "*" },
+    });
+  });
+  await page.getByLabel("GitHub erişim anahtarı").fill("mock-editor-token");
+  await page.getByRole("button", { name: "Bağlan", exact: true }).click();
+  await page.getByRole("button", { name: "Rehberi Aç" }).click();
+  await page.locator(".adminFields textarea").fill("İlk asfalt yolunu çiz.\n");
+  await page.getByRole("button", { name: "Önizle" }).click();
+  assert.match(await el(".adminPreview").innerText(), /İlk asfalt yolunu çiz/);
+  await page.getByRole("button", { name: "Değişiklikleri Yayımla" }).click();
+  await page.getByRole("button", { name: "Yayını Onayla" }).click();
+  await page.getByRole("link", { name: "GitHub kaydını gör" }).waitFor();
+  await page.unroute(api + "/**");
+  await go("tr/docs/faq/");
+  await el('article a[href="https://discord.gg/sTH8jFeQMW"]').waitFor();
+  assert.equal(await page.locator("article .hash-link:visible").count(), 0);
+  await go("tr/docs/items/");
+  assert.equal(await page.locator(".tiles > a").count(), 9);
+  await go("tr/docs/recipes/?id=traffic_display");
+  const compact = await el(".record .craft").boundingBox();
+  assert(compact.width <= 341);
+  assert.equal(await page.locator(".navbar .brandLink svg:visible").count(), 0);
+
   assert.deepEqual(errors, []);
   console.log("No console or HTTP errors");
 } finally {

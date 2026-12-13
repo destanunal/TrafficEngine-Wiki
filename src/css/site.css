@@ -951,3 +951,119 @@ dialog img {
 .news .highlight p:last-child {
   margin-bottom: 0;
 }
+
+.navbar .brandLink > svg,
+.markdown .hash-link {
+  display: none;
+}
+.crafts:has(> .craft:only-child) {
+  grid-template-columns: minmax(0, 340px);
+}
+
+.wikiAdmin {
+  max-width: 960px;
+}
+.adminHeader,
+.adminAccount,
+.adminPublish {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.adminHeader h1,
+.adminHeader h2 {
+  margin: 0;
+}
+.adminHeader p {
+  margin: 6px 0 0;
+  color: var(--muted);
+}
+.adminCard {
+  background: var(--ifm-background-surface-color);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  margin: 18px 0;
+  padding: clamp(14px, 3vw, 24px);
+}
+.adminCard label {
+  display: grid;
+  gap: 6px;
+  font-weight: 650;
+}
+.adminCard input,
+.adminCard select,
+.adminCard textarea {
+  width: 100%;
+  min-width: 0;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: var(--ifm-background-color);
+  color: var(--ink);
+  font: inherit;
+  font-weight: 400;
+  padding: 9px 11px;
+}
+.adminCard textarea {
+  resize: vertical;
+  line-height: 1.6;
+}
+.adminCard :is(input, textarea, select):focus-visible {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 2px;
+}
+.adminCard form,
+.adminCard label[for="wiki-token"] {
+  margin-top: 1rem;
+}
+.adminPicker {
+  display: grid;
+  grid-template-columns: minmax(7rem, 0.5fr) minmax(10rem, 2fr) auto;
+  gap: 12px;
+  align-items: end;
+}
+.adminTabs {
+  display: flex;
+  gap: 6px;
+}
+.adminTabs [aria-pressed="true"] {
+  border-color: var(--ifm-color-primary);
+}
+.adminFields,
+.adminPreview {
+  display: grid;
+  gap: 15px;
+  padding: 18px 0;
+}
+.adminPreview p {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  margin: 0;
+}
+.adminPreview h2 {
+  font-size: 1.25rem;
+  margin: 10px 0 0;
+}
+.adminLinkPreview {
+  color: var(--ifm-color-primary);
+  text-decoration: underline;
+}
+.adminPublish {
+  border-top: 1px solid var(--line);
+  padding-top: 16px;
+}
+.adminPublish > p,
+.adminHint {
+  color: var(--muted);
+  margin: 8px 0;
+}
+.adminError {
+  color: var(--ifm-color-danger);
+  overflow-wrap: anywhere;
+}
+@media (max-width: 650px) {
+  .adminPicker {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

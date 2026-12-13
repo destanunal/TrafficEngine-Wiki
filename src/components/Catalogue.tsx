@@ -384,7 +384,7 @@ export default function Catalogue({ mode }: { mode: string }) {
         mode === "blocks"
           ? e.block
           : mode === "items"
-            ? !e.helper
+            ? !e.block
             : recipeIds.has(e.id),
       );
   const needle = norm(q.trim());

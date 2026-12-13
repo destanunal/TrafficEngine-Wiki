@@ -8,56 +8,51 @@
     "pages": {
       "intro": [
         "Introduction & quick start",
-        "Giriş ve hızlı başlangıç",
+        "Başlangıç",
         "Einführung und Schnellstart"
       ],
       "installation": [
         "Installation & dependencies",
-        "Kurulum ve bağımlılıklar",
+        "Kurulum ve Bağımlılıklar",
         "Installation und Abhängigkeiten"
-      ],
-      "faq": [
-        "Frequently asked questions",
-        "Sık sorulan sorular",
-        "Häufige Fragen"
       ]
     }
   },
   {
     "label": [
       "Roads & Markings",
-      "Yollar ve çizgiler",
+      "Yollar ve Çizgiler",
       "Straßen und Markierungen"
     ],
     "pages": {
       "roads": [
         "Road surfaces, slopes & curbs",
-        "Yol yüzeyleri, eğimler ve bordürler",
+        "Yol Yüzeyleri, Eğimler ve Bordürler",
         "Straßenbeläge, Schrägen und Bordsteine"
       ],
       "construction": [
         "Road Construction Tool",
-        "Yol yapım aracı",
+        "Yol Yapım Aracı",
         "Straßenbauwerkzeug"
       ],
       "brush": [
         "Paint Brush & favorites",
-        "Boya fırçası ve favoriler",
+        "Boya Fırçası ve Favoriler",
         "Pinsel und Favoriten"
       ],
       "lines": [
         "Automatic lines & lanes",
-        "Otomatik çizgiler ve şeritler",
+        "Otomatik Çizgiler ve Şeritler",
         "Automatische Linien und Fahrstreifen"
       ],
       "area": [
         "Area painting & custom patterns",
-        "Alan boyama ve özel desenler",
+        "Alan Boyama ve Özel Desenler",
         "Flächen bemalen und eigene Muster"
       ],
       "patterns": [
         "Pattern gallery",
-        "Desen galerisi",
+        "Desen Galerisi",
         "Mustergalerie"
       ]
     }
@@ -65,28 +60,28 @@
   {
     "label": [
       "Traffic Lights",
-      "Trafik ışıkları",
+      "Trafik Işıkları",
       "Ampeln"
     ],
     "pages": {
       "signals": [
         "Signal heads & symbols",
-        "Lambalar ve semboller",
+        "Lambalar ve Semboller",
         "Ampeln und Signalsymbole"
       ],
       "controller": [
         "Controller & Linker",
-        "Kontrolcü ve bağlayıcı",
+        "Kontrolcü ve Bağlayıcı",
         "Ampelsteuerung und Verbindungswerkzeug"
       ],
       "timing": [
         "Phases & sequential schedules",
-        "Fazlar ve sıralı programlar",
+        "Fazlar ve Sıralı Programlar",
         "Ampelphasen und Zeitpläne"
       ],
       "warning": [
         "Warning lights & redstone",
-        "Uyarı ışıkları ve kızıltaş",
+        "Uyarı Işıkları ve Kızıltaş",
         "Warnleuchten und Redstone"
       ]
     }
@@ -94,23 +89,23 @@
   {
     "label": [
       "Traffic Signs & Displays",
-      "Tabelalar ve ekranlar",
+      "Tabelalar ve Ekranlar",
       "Schilder und Anzeigen"
     ],
     "pages": {
       "signs": [
         "Signs, workbench & catalogue",
-        "Levhalar, tezgâh ve katalog",
+        "Levhalar, Tezgâh ve Katalog",
         "Schilder, Werkbank und Musterkatalog"
       ],
       "direction": [
         "Direction signs & chevrons",
-        "Yön tabelaları ve viraj levhaları",
+        "Yön Tabelaları ve Viraj Levhaları",
         "Wegweiser und Richtungstafeln"
       ],
       "displays": [
         "LED, information & speed displays",
-        "LED, bilgi ve hız ekranları",
+        "LED, Bilgi ve Hız Ekranları",
         "LED-, Info- und Tempoanzeigen"
       ]
     }
@@ -118,33 +113,33 @@
   {
     "label": [
       "Street Infrastructure",
-      "Sokak donanımları",
+      "Sokak Donanımları",
       "Straßenausstattung"
     ],
     "pages": {
       "shelter": [
         "Modular bus shelters",
-        "Modüler otobüs durakları",
+        "Modüler Otobüs Durakları",
         "Modulare Wartehäuschen"
       ],
       "poles": [
         "Straight & curved poles",
-        "Düz ve kavisli direkler",
+        "Düz ve Kavisli Direkler",
         "Gerade und gebogene Masten"
       ],
       "lamps": [
         "Street lamps & schedules",
-        "Sokak lambaları ve zamanlama",
+        "Sokak Lambaları ve Zamanlama",
         "Straßenlampen und Schaltzeiten"
       ],
       "street": [
         "Railings, barriers & drainage",
-        "Korkuluklar, bariyerler ve drenaj",
+        "Korkuluklar, Bariyerler ve Drenaj",
         "Geländer, Absperrungen und Entwässerung"
       ],
       "access": [
         "Boom barriers & bollards",
-        "Kollu bariyerler ve dubalar",
+        "Kollu Bariyerler ve Dubalar",
         "Schranken und Poller"
       ]
     }
@@ -152,18 +147,18 @@
   {
     "label": [
       "Tools & Building",
-      "Aletler ve inşaat",
+      "Aletler ve İnşaat",
       "Werkzeuge und Bau"
     ],
     "pages": {
       "tools": [
         "Essential tools",
-        "Temel aletler",
+        "Temel Aletler",
         "Wichtige Werkzeuge"
       ],
       "blueprint": [
         "Structure Blueprint Tool",
-        "Yapı planı aracı",
+        "Yapı Planı Aracı",
         "Werkzeug für Baupläne"
       ]
     }
@@ -171,23 +166,23 @@
   {
     "label": [
       "Block & Item Catalogue",
-      "Blok ve eşya kataloğu",
+      "Blok ve Eşya Kataloğu",
       "Block- und Gegenstandskatalog"
     ],
     "pages": {
       "blocks": [
-        "All blocks",
-        "Tüm bloklar",
-        "Alle Blöcke"
+        "Blocks",
+        "Bloklar",
+        "Blöcke"
       ],
       "items": [
-        "All items",
-        "Tüm eşyalar",
-        "Alle Gegenstände"
+        "Items & tools",
+        "Eşyalar ve Aletler",
+        "Gegenstände und Werkzeuge"
       ],
       "recipes": [
         "Crafting recipes",
-        "Üretim tarifleri",
+        "Üretim Tarifleri",
         "Herstellungsrezepte"
       ]
     }
@@ -195,43 +190,43 @@
   {
     "label": [
       "Tutorials",
-      "Uygulamalı rehberler",
+      "Uygulamalı Rehberler",
       "Anleitungen"
     ],
     "pages": {
       "first-road": [
         "Build your first road",
-        "İlk yolunu yap",
+        "İlk Yolunu Yap",
         "Deine erste Straße bauen"
       ],
       "intersection": [
         "Build a working intersection",
-        "Çalışan bir kavşak kur",
+        "Çalışan Bir Kavşak Kur",
         "Eine funktionierende Kreuzung bauen"
       ],
       "crossing": [
         "Add a pedestrian crossing",
-        "Yaya geçidi ekle",
+        "Yaya Geçidi Ekle",
         "Einen Fußgängerüberweg bauen"
       ],
       "roundabout": [
         "Paint a roundabout or curve",
-        "Dönel kavşak veya viraj boya",
+        "Dönel Kavşak veya Viraj Boya",
         "Einen Kreisverkehr oder eine Kurve markieren"
       ],
       "custom-sign": [
         "Make a custom sign",
-        "Özel levha tasarla",
+        "Özel Levha Tasarla",
         "Ein eigenes Schild gestalten"
       ],
       "bus-stop": [
         "Build a bus stop",
-        "Otobüs durağı kur",
+        "Otobüs Durağı Kur",
         "Eine Bushaltestelle bauen"
       ],
       "repeat": [
         "Repeat a blueprint",
-        "Yapı planını tekrarla",
+        "Yapı Planını Tekrarla",
         "Einen Bauplan wiederholen"
       ]
     }
@@ -239,28 +234,23 @@
   {
     "label": [
       "Help & Community",
-      "Yardım ve topluluk",
+      "Yardım ve Topluluk",
       "Hilfe und Community"
     ],
     "pages": {
-      "help": [
-        "Troubleshooting & known limits",
-        "Sorun giderme ve bilinen sınırlar",
-        "Fehlersuche und bekannte Grenzen"
-      ],
-      "migration": [
-        "Back up a world",
-        "Dünyanı yedekle",
-        "Eine Welt sichern"
+      "faq": [
+        "Frequently asked questions",
+        "Sıkça Sorulan Sorular",
+        "Häufige Fragen"
       ],
       "community": [
         "Suggestions & bug reports",
-        "Öneriler ve hata bildirimleri",
+        "Öneriler ve Hata Bildirimleri",
         "Vorschläge und Fehlermeldungen"
       ],
       "credits": [
         "Credits & license",
-        "Emeği geçenler ve lisans",
+        "Emeği Geçenler ve Lisans",
         "Mitwirkende und Lizenz"
       ]
     }
