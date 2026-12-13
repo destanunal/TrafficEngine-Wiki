@@ -11,7 +11,7 @@ const site = fs
       !x.replaceAll("\\", "/").endsWith("404/index.html"),
   );
 let links = 0;
-for (const prefix of ["", "tr/"]) {
+for (const prefix of ["", "tr/", "de/"]) {
   // The locale dropdown uses /404/ while Pages serves 404.html.
   const file = prefix + "404.html";
   const html = read(file).replaceAll("/404.html/", "/404.html");
@@ -49,5 +49,5 @@ console.log(
   site.length,
   "HTML files,",
   links,
-  "local references, both sitemaps OK",
+  "local references, all sitemaps OK",
 );

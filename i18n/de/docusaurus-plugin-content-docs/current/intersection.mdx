@@ -1,0 +1,21 @@
+---
+title: "Eine funktionierende Kreuzung bauen"
+---
+
+import Kit, {Figure} from "@site/src/components/Kit"
+
+<Kit ids="traffic_light traffic_sign_post traffic_light_controller traffic_light_linker wrench traffic_light_request_button"/>
+
+<Figure file="junction" alt="Beispiel einer funktionierenden Kreuzung"/>
+
+## Zwei Fahrtrichtungen vorbereiten
+1. Kreuze zwei Straßen auf ebenem Boden. Platziere an jeder Zufahrt eine Ampel in Blickrichtung der Fahrer. Setze die Steuerung in Reichweite.
+2. Öffne mit dem Schraubenschlüssel die Steuerung und bearbeite den Zeitplan. Wähle automatische Zeitberechnung. Weise Nord–Süd die ID 1 mit 12 Sekunden Grün und Ost–West die ID 2 mit 8 Sekunden zu. Lass den Auslöser für den Test auf „Keiner“ und bestätige.
+
+## Vier Ampeln synchronisieren
+3. Öffne jede Ampel mit dem Schraubenschlüssel. Wähle drei Lampen und unter „Steuerung“ die Ampelsteuerung. Trage für Nord und Süd ID 1 und für Ost und West ID 2 ein. Aktiviere testweise den Timer einer Ampel.
+4. Setze die Quelle des Verbindungswerkzeugs mit Umschalt + Rechtsklick in die Luft zurück. Wähle mit Schleichen + Mausrad „Verbinden“. Rechtsklicke die Steuerung und dann jede Ampel. Prüfe nach jedem Klick die Bestätigung.
+
+## Einen vollständigen Zyklus testen
+5. Beobachte, ob beide Achsen nacheinander Grün bekommen. Gegenüberliegende Zufahrten müssen übereinstimmen. Bei gleichzeitigem Grün der Querstraße prüfe IDs und [Zeitplan](./timing.mdx). Reagiert eine Ampel nicht, prüfe ihren Modus und die verknüpfte Seite.
+6. Ergänze zuletzt den [Fußgängerüberweg](./crossing.mdx). Prüfe jede Fahrbewegung einschließlich eigener Abbiegephasen, bevor du eine Anforderungstaste einbaust.

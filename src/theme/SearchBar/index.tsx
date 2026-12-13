@@ -12,9 +12,11 @@ export default function Search({ large = false }: { large?: boolean }) {
     [rows, load] = useState<Row[]>([]),
     [show, toggle] = useState(false),
     [failed, fail] = useState(false);
-  const label = l
-    ? "Rehber, blok veya eşya ara"
-    : "Search guides, blocks and items";
+  const label = [
+    "Search guides, blocks and items",
+    "Rehber, blok veya eşya ara",
+    "Anleitungen, Blöcke und Gegenstände suchen",
+  ][l];
   useEffect(() => {
     if (large) return;
     function focus(e: KeyboardEvent) {
@@ -76,7 +78,7 @@ export default function Search({ large = false }: { large?: boolean }) {
         ref={box}
         aria-label={label}
         type="search"
-        placeholder={large ? label : l ? "Ara" : "Search"}
+        placeholder={large ? label : ["Search", "Ara", "Suchen"][l]}
         value={q}
         onChange={(e) => {
           set(e.target.value);
@@ -118,9 +120,7 @@ export default function Search({ large = false }: { large?: boolean }) {
               ? "⚠"
               : !rows.length
                 ? "…"
-                : l
-                  ? "Sonuç yok"
-                  : "No matches")}
+                : ["No matches", "Sonuç yok", "Keine Treffer"][l])}
         </div>
       )}
     </div>

@@ -871,3 +871,40 @@ dialog img {
   justify-content: center;
   gap: 0.25rem;
 }
+
+.brandLink {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+}
+.brandLink::before {
+  content: "";
+  width: 1.1em;
+  height: 1.1em;
+  flex: 0 0 1.1em;
+  background: currentColor;
+  mask: var(--brand-icon) center / contain no-repeat;
+}
+.brandGitHub {
+  --brand-icon: url("../../static/github.svg");
+}
+.brandDiscord {
+  --brand-icon: url("../../static/discord.svg");
+}
+.navbar-sidebar .brandLink {
+  justify-content: flex-start;
+}
+.wikiAdmin {
+  max-width: 740px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+.wikiAdmin .actions {
+  flex-wrap: wrap;
+}
+.wikiAdmin .actions a {
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}

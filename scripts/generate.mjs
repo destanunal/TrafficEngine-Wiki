@@ -114,14 +114,30 @@ assert(workflow.includes("RELEASE_VERSION: " + release.version + "\n"));
     "Traffic Engine " + release.version + " - publish (curseforge)",
   );
 }
-const lang = ["en_us", "tr_tr"].map((l) => json(a + "/lang/" + l + ".json"));
-const names = (key, def) => lang.map((l) => l[key] || def);
+const lang = ["en_us", "tr_tr", "de_de"].map((l) =>
+  json(a + "/lang/" + l + ".json"),
+);
+const names = (key, def) => lang.map((l) => l[key] || lang[0][key] || def);
 for (const p of ["static/icons", "static/patterns", "src/data"])
   fs.mkdirSync(p, { recursive: true });
 fs.copyFileSync(dir + "/mod_icon.png", "static/logo.png");
 const helperNames = {
-  boom_barrier_part: ["Boom Barrier Arm Section", "Kollu Bariyer Kol Parçası"],
-  led_device_part: ["LED Display Section", "LED Ekran Parçası"],
+  boom_barrier_part: [
+    "Boom Barrier Arm Section",
+    "Kollu Bariyer Kol Parçası",
+    "Schrankenarmsegment (Hilfsblock)",
+  ],
+  led_device_part: [
+    "LED Display Section",
+    "LED Ekran Parçası",
+    "LED-Anzeigesegment (Hilfsblock)",
+  ],
+};
+const germanFallback = {
+  variable_speed_sign: "Elektronische Tempoanzeige",
+  boom_barrier: "Schranke",
+  boom_barrier_arm: "Schrankenarm",
+  blueprint_tool: "Bauplanwerkzeug",
 };
 const entries = [];
 for (const file of ["Blocks", "Items"]) {
@@ -188,6 +204,7 @@ for (const file of ["Blocks", "Items"]) {
         : 0,
       color: method === "registerColoredBlock",
     });
+    if (germanFallback[id]) entries.at(-1).name[2] = germanFallback[id];
   }
 }
 const patterns = [];
@@ -219,7 +236,7 @@ for (let n = 0; n < 315; n++) {
           ? String.fromCharCode(id - 261 + 65)
           : cat === "numbers"
             ? String(id - 287)
-            : l["gui.trafficengine.patterns.number"].replace(
+            : (l["gui.trafficengine.patterns.number"] || "Muster #%s").replace(
                 "%s",
                 patterns.length,
               )),
@@ -262,7 +279,7 @@ const removed = old.entries
   .filter((e) => !entries.some((x) => x.id === e.id))
   .map((x) => x.id);
 console.log(
-  "Review guides in both languages",
+  "Review guides in all languages",
   changed.join(" "),
   "Removed",
   removed,

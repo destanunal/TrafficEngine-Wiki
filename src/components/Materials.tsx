@@ -4,6 +4,58 @@ const tr: Record<string, string> = Object.fromEntries(
     .split(",")
     .map((x) => x.split(":")),
 );
+const de: Record<string, string> = {
+  white_dye: "Weißer Farbstoff",
+  iron_ingot: "Eisenbarren",
+  paper: "Papier",
+  lapis_lazuli: "Lapislazuli",
+  redstone: "Redstone-Staub",
+  orange_concrete: "Oranger Beton",
+  red_dye: "Roter Farbstoff",
+  iron_nugget: "Eisenklumpen",
+  glass_pane: "Glasscheibe",
+  spruce_slab: "Fichtenholzstufe",
+  smooth_stone_slab: "Glatte Steinstufe",
+  book: "Buch",
+  black_dye: "Schwarzer Farbstoff",
+  dirt: "Erde",
+  green_dye: "Grüner Farbstoff",
+  piston: "Kolben",
+  redstone_lamp: "Redstone-Lampe",
+  cobblestone: "Bruchstein",
+  flint: "Feuerstein",
+  stick: "Stock",
+  iron_bars: "Eisengitter",
+  sand: "Sand",
+  bone_meal: "Knochenmehl",
+  yellow_dye: "Gelber Farbstoff",
+  comparator: "Redstone-Komparator",
+  smooth_stone: "Glatter Stein",
+  glowstone_dust: "Glowstonestaub",
+  gravel: "Kies",
+  quartz: "Netherquarz",
+  stone_brick_wall: "Steinziegelmauer",
+  ladder: "Leiter",
+  iron_trapdoor: "Eisenfalltür",
+  feather: "Feder",
+  bucket: "Eimer",
+  glow_ink_sac: "Leuchttintenbeutel",
+  glowstone: "Glowstone",
+  iron_block: "Eisenblock",
+  copper_ingot: "Kupferbarren",
+  red_stained_glass_pane: "Rote Glasscheibe",
+  yellow_stained_glass_pane: "Gelbe Glasscheibe",
+  green_stained_glass_pane: "Grüne Glasscheibe",
+  redstone_torch: "Redstone-Fackel",
+  gold_ingot: "Goldbarren",
+  repeater: "Redstone-Verstärker",
+  gold_nugget: "Goldklumpen",
+  light_weighted_pressure_plate: "Feinwägeplatte",
+  flower_pot: "Blumentopf",
+  coals: "Kohle",
+  logs: "Stämme",
+  wooden_slabs: "Holzstufen",
+};
 const tags: Record<string, string> = {
   gravels: "gravel",
   sands: "sand",
@@ -27,7 +79,8 @@ export function material(id: string) {
 export function name(id: string, l: number) {
   const m = material(id);
   return (
-    (id.startsWith("#") ? "# " : "") + ((l && tr[m]) || m.replaceAll("_", " "))
+    (id.startsWith("#") ? "# " : "") +
+    ((l === 2 ? de[m] : l === 1 ? tr[m] : undefined) || m.replaceAll("_", " "))
   );
 }
 const examples: Record<string, string> = {

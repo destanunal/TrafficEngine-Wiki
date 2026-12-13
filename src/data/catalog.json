@@ -8,7 +8,8 @@
       "group": "roads",
       "name": [
         "Asphalt",
-        "Asfalt"
+        "Asfalt",
+        "Asphalt"
       ],
       "model": "trafficengine:block/asphalt",
       "state": 1,
@@ -21,7 +22,8 @@
       "group": "roads",
       "name": [
         "Damaged Asphalt",
-        "Hasarlı Asfalt"
+        "Hasarlı Asfalt",
+        "Rissiger Asphalt"
       ],
       "model": "trafficengine:block/cracked_asphalt",
       "state": 1,
@@ -34,7 +36,8 @@
       "group": "roads",
       "name": [
         "Heavy Damaged Asphalt",
-        "Ağır Hasarlı Asfalt"
+        "Ağır Hasarlı Asfalt",
+        "Stark Rissiger Asphalt"
       ],
       "model": "trafficengine:block/heavy_cracked_asphalt",
       "state": 1,
@@ -47,7 +50,8 @@
       "group": "roads",
       "name": [
         "Light Asphalt",
-        "Açık Renk Asfalt"
+        "Açık Renk Asfalt",
+        "Heller Asphalt"
       ],
       "model": "trafficengine:block/light_asphalt",
       "state": 1,
@@ -60,7 +64,8 @@
       "group": "roads",
       "name": [
         "Dark Asphalt",
-        "Koyu Renk Asfalt"
+        "Koyu Renk Asfalt",
+        "Dunkler Asphalt"
       ],
       "model": "trafficengine:block/dark_asphalt",
       "state": 1,
@@ -73,7 +78,8 @@
       "group": "roads",
       "name": [
         "Dirty Asphalt",
-        "Kirli Asfalt"
+        "Kirli Asfalt",
+        "Dreckiger Asphalt"
       ],
       "model": "trafficengine:block/dirty_asphalt",
       "state": 1,
@@ -86,7 +92,8 @@
       "group": "roads",
       "name": [
         "Asphalt Slope",
-        "Asfalt Eğimi"
+        "Asfalt Eğimi",
+        "Asphaltschicht"
       ],
       "model": "trafficengine:block/asphalt_slope_2",
       "state": 8,
@@ -99,7 +106,8 @@
       "group": "roads",
       "name": [
         "Cracked Asphalt Slope",
-        "Çatlak Asfalt Eğimi"
+        "Çatlak Asfalt Eğimi",
+        "Rissige Asphaltschicht"
       ],
       "model": "trafficengine:block/cracked_asphalt_slope_2",
       "state": 8,
@@ -112,7 +120,8 @@
       "group": "roads",
       "name": [
         "Heavily Cracked Asphalt Slope",
-        "Ağır Çatlak Asfalt Eğimi"
+        "Ağır Çatlak Asfalt Eğimi",
+        "Stark rissige Asphaltschicht"
       ],
       "model": "trafficengine:block/heavy_cracked_asphalt_slope_2",
       "state": 8,
@@ -125,7 +134,8 @@
       "group": "roads",
       "name": [
         "Light Asphalt Slope",
-        "Açık Asfalt Eğimi"
+        "Açık Asfalt Eğimi",
+        "Helle Asphaltschicht"
       ],
       "model": "trafficengine:block/light_asphalt_slope_2",
       "state": 8,
@@ -138,7 +148,8 @@
       "group": "roads",
       "name": [
         "Dark Asphalt Slope",
-        "Koyu Asfalt Eğimi"
+        "Koyu Asfalt Eğimi",
+        "Dunkle Asphaltschicht"
       ],
       "model": "trafficengine:block/dark_asphalt_slope_2",
       "state": 8,
@@ -151,7 +162,8 @@
       "group": "roads",
       "name": [
         "Dirty Asphalt Slope",
-        "Kirli Asfalt Eğimi"
+        "Kirli Asfalt Eğimi",
+        "Schmutzige Asphaltschicht"
       ],
       "model": "trafficengine:block/dirty_asphalt_slope_2",
       "state": 8,
@@ -164,6 +176,7 @@
       "group": "roads",
       "name": [
         "Concrete",
+        "Beton",
         "Beton"
       ],
       "model": "trafficengine:block/concrete",
@@ -177,7 +190,8 @@
       "group": "roads",
       "name": [
         "Concrete Slope",
-        "Beton Eğimi"
+        "Beton Eğimi",
+        "Betonschicht"
       ],
       "model": "trafficengine:block/concrete_slope_2",
       "state": 8,
@@ -190,7 +204,8 @@
       "group": "roads",
       "name": [
         "Paved Sidewalk",
-        "Kaldırım Taşı"
+        "Kaldırım Taşı",
+        "Gehwegplatten"
       ],
       "model": "trafficengine:block/sidewalk",
       "state": 1,
@@ -203,7 +218,8 @@
       "group": "roads",
       "name": [
         "Sidewalk Slope",
-        "Kaldırım Eğimi"
+        "Kaldırım Eğimi",
+        "Gehwegschicht"
       ],
       "model": "trafficengine:block/sidewalk_slope_2",
       "state": 8,
@@ -216,7 +232,8 @@
       "group": "shelter",
       "name": [
         "Bus Shelter Roof",
-        "Otobüs Durağı Çatısı"
+        "Otobüs Durağı Çatısı",
+        "Haltestellendach"
       ],
       "model": "trafficengine:block/bus_shelter/roof",
       "state": 4,
@@ -229,7 +246,8 @@
       "group": "shelter",
       "name": [
         "Bus Shelter Glass Panel",
-        "Otobüs Durağı Cam Paneli"
+        "Otobüs Durağı Cam Paneli",
+        "Haltestellen-Glaspanel"
       ],
       "model": "minecraft:block/block",
       "state": 84,
@@ -242,7 +260,8 @@
       "group": "shelter",
       "name": [
         "Bus Shelter Left End",
-        "Otobüs Durağı Sol Uç Paneli"
+        "Otobüs Durağı Sol Uç Paneli",
+        "Linkes Haltestellen-Endteil"
       ],
       "model": "minecraft:block/block",
       "state": 84,
@@ -255,7 +274,8 @@
       "group": "shelter",
       "name": [
         "Bus Shelter Right End",
-        "Otobüs Durağı Sağ Uç Paneli"
+        "Otobüs Durağı Sağ Uç Paneli",
+        "Rechtes Haltestellen-Endteil"
       ],
       "model": "minecraft:block/block",
       "state": 84,
@@ -268,7 +288,8 @@
       "group": "shelter",
       "name": [
         "Bus Shelter Bench",
-        "Otobüs Durağı Bankı"
+        "Otobüs Durağı Bankı",
+        "Haltestellenbank"
       ],
       "model": "trafficengine:block/bus_shelter/bench",
       "state": 20,
@@ -281,7 +302,8 @@
       "group": "shelter",
       "name": [
         "Bus Shelter Sliding Door",
-        "Otobüs Durağı Sürgülü Kapısı"
+        "Otobüs Durağı Sürgülü Kapısı",
+        "Haltestellen-Schiebetür"
       ],
       "model": "minecraft:block/block",
       "state": 48,
@@ -294,7 +316,8 @@
       "group": "roads",
       "name": [
         "Speed Bump",
-        "Hız Tümseği"
+        "Hız Tümseği",
+        "Fahrbahnschwelle"
       ],
       "model": "trafficengine:block/speed_bump",
       "state": 4,
@@ -307,7 +330,8 @@
       "group": "roads",
       "name": [
         "Asphalt Speed Bump",
-        "Asfalt Hız Tümseği"
+        "Asfalt Hız Tümseği",
+        "Asphalt-Bodenschwelle"
       ],
       "model": "trafficengine:block/asphalt_speed_bump_00",
       "state": 16,
@@ -320,7 +344,8 @@
       "group": "street",
       "name": [
         "Traffic Island Bollard",
-        "Refüj Başı Dubası"
+        "Refüj Başı Dubası",
+        "Verkehrsinselpoller"
       ],
       "model": "trafficengine:block/traffic_island_bollard_right_unlit",
       "state": 16,
@@ -333,7 +358,8 @@
       "group": "roads",
       "name": [
         "Wide Speed Bump",
-        "Geniş Hız Tümseği"
+        "Geniş Hız Tümseği",
+        "Breite Fahrbahnschwelle"
       ],
       "model": "trafficengine:block/wide_speed_bump",
       "state": 4,
@@ -346,7 +372,8 @@
       "group": "street",
       "name": [
         "Bike Lane Separator",
-        "Bisiklet Yolu Ayırıcı"
+        "Bisiklet Yolu Ayırıcı",
+        "Radwegtrenner"
       ],
       "model": "trafficengine:block/bike_lane_separator",
       "state": 8,
@@ -359,7 +386,8 @@
       "group": "street",
       "name": [
         "Concrete Barrier",
-        "Beton Bariyer"
+        "Beton Bariyer",
+        "Betonbarriere"
       ],
       "model": "trafficengine:block/concrete_barrier",
       "state": 7,
@@ -372,7 +400,8 @@
       "group": "roads",
       "name": [
         "Asphalt with Curb",
-        "Kaldırımlı Asfalt"
+        "Kaldırımlı Asfalt",
+        "Asphalt mit Bordstein"
       ],
       "model": "trafficengine:block/asphalt/curb/asphalt_curb",
       "state": 20,
@@ -385,7 +414,8 @@
       "group": "roads",
       "name": [
         "Concrete with Curb",
-        "Kaldırımlı Beton"
+        "Kaldırımlı Beton",
+        "Beton mit Bordstein"
       ],
       "model": "trafficengine:block/concrete/curb/concrete_curb",
       "state": 20,
@@ -398,7 +428,8 @@
       "group": "roads",
       "name": [
         "Concrete with Curb Slope",
-        "Kaldırımlı Beton Eğimi"
+        "Kaldırımlı Beton Eğimi",
+        "Schicht von Beton mit Bordstein"
       ],
       "model": "trafficengine:block/concrete/curb/concrete_curb_2",
       "state": 160,
@@ -411,7 +442,8 @@
       "group": "roads",
       "name": [
         "Asphalt with Curb Slope",
-        "Kaldırımlı Asfalt Eğimi"
+        "Kaldırımlı Asfalt Eğimi",
+        "Schicht von Asphalt mit Bordstein"
       ],
       "model": "trafficengine:block/asphalt/curb/asphalt_curb_2",
       "state": 160,
@@ -424,7 +456,8 @@
       "group": "signs",
       "name": [
         "Traffic Sign Workbench",
-        "Trafik Levhası Çalışma Masası"
+        "Trafik Levhası Çalışma Masası",
+        "Verkehrszeichen-Werkbank"
       ],
       "model": "trafficengine:block/traffic_sign_workbench",
       "state": 4,
@@ -437,7 +470,8 @@
       "group": "roads",
       "name": [
         "Road Salt",
-        "Yol Tuzu"
+        "Yol Tuzu",
+        "Streusalz"
       ],
       "model": "trafficengine:item/road_salt",
       "state": 3,
@@ -450,7 +484,8 @@
       "group": "access",
       "name": [
         "Hydraulic Bollard",
-        "Hidrolik Duba"
+        "Hidrolik Duba",
+        "Hydraulischer Poller"
       ],
       "model": "trafficengine:block/hydraulic_bollard/8",
       "state": 10,
@@ -463,7 +498,8 @@
       "group": "street",
       "name": [
         "Pedestrian Railing",
-        "Yaya Korkuluğu"
+        "Yaya Korkuluğu",
+        "Fußgängergeländer"
       ],
       "model": "item/pedestrian_railing",
       "state": 160,
@@ -476,7 +512,8 @@
       "group": "street",
       "name": [
         "Pedestrian Railing Gate",
-        "Yaya Korkuluğu Kapısı"
+        "Yaya Korkuluğu Kapısı",
+        "Fußgängergeländertor"
       ],
       "model": "trafficengine:block/pedestrian_railing_gate/gray_closed",
       "state": 32,
@@ -489,7 +526,8 @@
       "group": "street",
       "name": [
         "Sloped Pedestrian Railing",
-        "Eğimli Yaya Korkuluğu"
+        "Eğimli Yaya Korkuluğu",
+        "Geneigtes Fußgängergeländer"
       ],
       "model": "item/sloped_pedestrian_railing",
       "state": 1152,
@@ -502,7 +540,8 @@
       "group": "direction",
       "name": [
         "Curve Direction Sign",
-        "Viraj Yön Levhası"
+        "Viraj Yön Levhası",
+        "Kurvenleittafel"
       ],
       "model": "item/chevron_panel",
       "state": 128,
@@ -515,7 +554,8 @@
       "group": "street",
       "name": [
         "Pedestrian Safety Barrier",
-        "Yaya Güvenlik Bariyeri"
+        "Yaya Güvenlik Bariyeri",
+        "Fußgänger-Absperrgitter"
       ],
       "model": "item/temporary_pedestrian_fence",
       "state": 9,
@@ -528,7 +568,8 @@
       "group": "direction",
       "name": [
         "Large Road Sign",
-        "Büyük Yol Tabelası"
+        "Büyük Yol Tabelası",
+        "Große Wegweisertafel"
       ],
       "model": "trafficengine:block/highway_direction_sign",
       "state": 128,
@@ -541,7 +582,8 @@
       "group": "direction",
       "name": [
         "Highway Sign",
-        "Otoban Tabelası"
+        "Otoban Tabelası",
+        "Autobahntafel"
       ],
       "model": "trafficengine:block/large_road_direction_sign",
       "state": 128,
@@ -554,7 +596,8 @@
       "group": "direction",
       "name": [
         "Road Sign",
-        "Yol Tabelası"
+        "Yol Tabelası",
+        "Wegweisertafel"
       ],
       "model": "trafficengine:block/road_direction_sign",
       "state": 128,
@@ -567,7 +610,8 @@
       "group": "displays",
       "name": [
         "Electronic Speed Limit",
-        "Elektronik Hız Limiti"
+        "Elektronik Hız Limiti",
+        "Elektronische Tempoanzeige"
       ],
       "model": "trafficengine:block/variable_speed_sign",
       "state": 128,
@@ -580,7 +624,8 @@
       "group": "poles",
       "name": [
         "Traffic Pole Base",
-        "Trafik Direği Tabanı"
+        "Trafik Direği Tabanı",
+        "Verkehrsmast-Sockel"
       ],
       "model": "trafficengine:block/traffic_pole_base_connected",
       "state": 18,
@@ -593,7 +638,8 @@
       "group": "poles",
       "name": [
         "Traffic Sign Post",
-        "Trafik Levhası Direği"
+        "Trafik Levhası Direği",
+        "Verkehrszeichenmast"
       ],
       "model": "trafficengine:block/traffic_sign_post",
       "state": 15,
@@ -606,7 +652,8 @@
       "group": "poles",
       "name": [
         "Curved Traffic Pole",
-        "Kavisli Trafik Direği"
+        "Kavisli Trafik Direği",
+        "Gebogener Verkehrsmast"
       ],
       "model": "item/curved_traffic_pole",
       "state": 80,
@@ -619,7 +666,8 @@
       "group": "signs",
       "name": [
         "Traffic Sign",
-        "Trafik Levhası"
+        "Trafik Levhası",
+        "Verkehrszeichen"
       ],
       "model": "trafficengine:block/sign/circle",
       "state": 344,
@@ -632,7 +680,8 @@
       "group": "signs",
       "name": [
         "Double-Sided Traffic Sign",
-        "Çift Taraflı Trafik Levhası"
+        "Çift Taraflı Trafik Levhası",
+        "Doppelseitiges Verkehrsschild"
       ],
       "model": "item/double_traffic_sign",
       "state": 192,
@@ -645,7 +694,8 @@
       "group": "direction",
       "name": [
         "Town Sign",
-        "Şehir Tabelası"
+        "Şehir Tabelası",
+        "Ortsschild"
       ],
       "model": "trafficengine:block/town_sign_front",
       "state": 12,
@@ -658,7 +708,8 @@
       "group": "direction",
       "name": [
         "Street Sign",
-        "Sokak Tabelası"
+        "Sokak Tabelası",
+        "Straßennamenschild"
       ],
       "model": "trafficengine:block/street_sign",
       "state": 8,
@@ -671,7 +722,8 @@
       "group": "direction",
       "name": [
         "House Number Sign",
-        "Kapı Numarası Tabelası"
+        "Kapı Numarası Tabelası",
+        "Hausnummernschild"
       ],
       "model": "trafficengine:block/house_number_sign",
       "state": 4,
@@ -684,7 +736,8 @@
       "group": "signals",
       "name": [
         "Traffic Light",
-        "Trafik Lambası"
+        "Trafik Lambası",
+        "Ampel"
       ],
       "model": "trafficengine:block/traffic_light/preview",
       "state": 32,
@@ -697,7 +750,8 @@
       "group": "signals",
       "name": [
         "Double-Sided Traffic Light",
-        "Çift Taraflı Trafik Lambası"
+        "Çift Taraflı Trafik Lambası",
+        "Doppelseitige Ampel"
       ],
       "model": "item/double_traffic_light",
       "state": 65,
@@ -710,7 +764,8 @@
       "group": "signals",
       "name": [
         "Horizontal Traffic Light",
-        "Yatay Trafik Lambası"
+        "Yatay Trafik Lambası",
+        "Horizontale Ampel"
       ],
       "model": "trafficengine:block/traffic_light/horizontal_preview",
       "state": 28,
@@ -723,7 +778,8 @@
       "group": "controller",
       "name": [
         "Traffic Light Controller",
-        "Trafik Lambası Kontrolcüsü"
+        "Trafik Lambası Kontrolcüsü",
+        "Ampel-Steuerungseinheit"
       ],
       "model": "trafficengine:block/traffic_light_controller",
       "state": 4,
@@ -736,7 +792,8 @@
       "group": "controller",
       "name": [
         "Traffic Light Request Button",
-        "Trafik Lambası Talep Butonu"
+        "Trafik Lambası Talep Butonu",
+        "Ampel-Anforderungstaster"
       ],
       "model": "trafficengine:block/traffic_light_request_button",
       "state": 152,
@@ -749,7 +806,8 @@
       "group": "lamps",
       "name": [
         "Street Lamp",
-        "Sokak Lambası"
+        "Sokak Lambası",
+        "Straßenlaterne"
       ],
       "model": "trafficengine:block/street_lamp",
       "state": 8,
@@ -762,7 +820,8 @@
       "group": "lamps",
       "name": [
         "Double Street Lamp",
-        "Çift Sokak Lambası"
+        "Çift Sokak Lambası",
+        "Doppelseitige Straßenlaterne"
       ],
       "model": "trafficengine:block/double_street_lamp",
       "state": 8,
@@ -775,7 +834,8 @@
       "group": "lamps",
       "name": [
         "Small Double Street Lamp",
-        "Küçük Çift Sokak Lambası"
+        "Küçük Çift Sokak Lambası",
+        "Kleine Doppelseitige Straßenlaterne"
       ],
       "model": "trafficengine:block/small_double_street_lamp",
       "state": 8,
@@ -788,7 +848,8 @@
       "group": "lamps",
       "name": [
         "Fluorescent Tube Lamp",
-        "Floresan Lamba"
+        "Floresan Lamba",
+        "Leuchtstoffröhrenlampe"
       ],
       "model": "trafficengine:block/fluorescent_tube_lamp",
       "state": 21,
@@ -801,7 +862,8 @@
       "group": "street",
       "name": [
         "Delineator",
-        "Kenar Dikmesi"
+        "Kenar Dikmesi",
+        "Verkehrsleitpfosten"
       ],
       "model": "trafficengine:block/white_delineator",
       "state": 4,
@@ -814,7 +876,8 @@
       "group": "street",
       "name": [
         "Yellow Delineator",
-        "Sarı Kenar Dikmesi"
+        "Sarı Kenar Dikmesi",
+        "Gelber Verkehrsleitpfosten"
       ],
       "model": "trafficengine:block/yellow_delineator",
       "state": 4,
@@ -827,7 +890,8 @@
       "group": "street",
       "name": [
         "Red Delineator",
-        "Kırmızı Kenar Dikmesi"
+        "Kırmızı Kenar Dikmesi",
+        "Roter Verkehrsleitpfosten"
       ],
       "model": "trafficengine:block/red_delineator",
       "state": 4,
@@ -840,7 +904,8 @@
       "group": "street",
       "name": [
         "Small Delineator",
-        "Küçük Kenar Dikmesi"
+        "Küçük Kenar Dikmesi",
+        "Kleiner Verkehrsleitpfosten"
       ],
       "model": "trafficengine:block/small_white_delineator",
       "state": 4,
@@ -853,7 +918,8 @@
       "group": "street",
       "name": [
         "Small Yellow Delineator",
-        "Küçük Sarı Kenar Dikmesi"
+        "Küçük Sarı Kenar Dikmesi",
+        "Kleiner Gelber Verkehrsleitpfosten"
       ],
       "model": "trafficengine:block/small_yellow_delineator",
       "state": 4,
@@ -866,7 +932,8 @@
       "group": "street",
       "name": [
         "Guardrail",
-        "Otokorkuluk"
+        "Otokorkuluk",
+        "Leitplanke"
       ],
       "model": "trafficengine:block/guardrail",
       "state": 40,
@@ -879,7 +946,8 @@
       "group": "brush",
       "name": [
         "Paint Bucket",
-        "Boya Kovası"
+        "Boya Kovası",
+        "Farbeimer"
       ],
       "model": "trafficengine:block/paint_bucket/0",
       "state": 36,
@@ -892,7 +960,8 @@
       "group": "street",
       "name": [
         "Traffic Cone",
-        "Trafik Konisi"
+        "Trafik Konisi",
+        "Verkehrskegel"
       ],
       "model": "trafficengine:block/traffic_cone",
       "state": 1,
@@ -905,7 +974,8 @@
       "group": "street",
       "name": [
         "Flexible Delineator",
-        "Esnek Delinatör"
+        "Esnek Delinatör",
+        "Flexibler Leitpfosten"
       ],
       "model": "trafficengine:block/traffic_bollard",
       "state": 1,
@@ -918,7 +988,8 @@
       "group": "street",
       "name": [
         "Traffic Barrel",
-        "Trafik Varili"
+        "Trafik Varili",
+        "Großer Verkehrspoller"
       ],
       "model": "trafficengine:block/traffic_barrel",
       "state": 1,
@@ -931,7 +1002,8 @@
       "group": "street",
       "name": [
         "Road Barrier Fence",
-        "Yol Bariyeri Çiti"
+        "Yol Bariyeri Çiti",
+        "Straßen Absperrzaun"
       ],
       "model": "trafficengine:block/road_barrier_fence",
       "state": 4,
@@ -944,7 +1016,8 @@
       "group": "access",
       "name": [
         "Boom Barrier",
-        "Kollu Bariyer"
+        "Kollu Bariyer",
+        "Schranke"
       ],
       "model": "trafficengine:block/boom_barrier",
       "state": 4,
@@ -957,7 +1030,8 @@
       "group": "access",
       "name": [
         "Boom Barrier Arm Section",
-        "Kollu Bariyer Kol Parçası"
+        "Kollu Bariyer Kol Parçası",
+        "Schrankenarmsegment (Hilfsblock)"
       ],
       "model": "block/boom_barrier_arm",
       "state": 2,
@@ -970,7 +1044,8 @@
       "group": "access",
       "name": [
         "Retractable Scissor Barrier",
-        "Katlanır Makas Bariyer"
+        "Katlanır Makas Bariyer",
+        "Ausziehbare Scherengitter-Absperrung"
       ],
       "model": "trafficengine:block/retractable_barrier",
       "state": 14,
@@ -983,7 +1058,8 @@
       "group": "displays",
       "name": [
         "LED Display Section",
-        "LED Ekran Parçası"
+        "LED Ekran Parçası",
+        "LED-Anzeigesegment (Hilfsblock)"
       ],
       "model": "trafficengine:block/traffic_display",
       "state": 1,
@@ -996,7 +1072,8 @@
       "group": "displays",
       "name": [
         "Traffic Information Display",
-        "Trafik Bilgi Ekranı"
+        "Trafik Bilgi Ekranı",
+        "Verkehrsinformationsanzeige"
       ],
       "model": "trafficengine:block/traffic_display",
       "state": 22,
@@ -1009,7 +1086,8 @@
       "group": "displays",
       "name": [
         "Large Traffic Information Display",
-        "Büyük Trafik Bilgi Ekranı"
+        "Büyük Trafik Bilgi Ekranı",
+        "Große Verkehrsinformationsanzeige"
       ],
       "model": "trafficengine:block/large_traffic_display",
       "state": 22,
@@ -1022,7 +1100,8 @@
       "group": "warning",
       "name": [
         "Warning Light",
-        "Uyarı Işığı"
+        "Uyarı Işığı",
+        "Warnleuchte"
       ],
       "model": "trafficengine:block/warning_light/single",
       "state": 256,
@@ -1035,7 +1114,8 @@
       "group": "displays",
       "name": [
         "LED Display",
-        "LED Ekran"
+        "LED Ekran",
+        "LED-Bildschirm"
       ],
       "model": "trafficengine:block/led_light",
       "state": 26,
@@ -1048,7 +1128,8 @@
       "group": "street",
       "name": [
         "Reflector",
-        "Reflektör"
+        "Reflektör",
+        "Reflektor"
       ],
       "model": "trafficengine:block/reflector",
       "state": 4,
@@ -1061,7 +1142,8 @@
       "group": "street",
       "name": [
         "Manhole",
-        "Rögar"
+        "Rögar",
+        "Schacht"
       ],
       "model": "trafficengine:block/manhole",
       "state": 4,
@@ -1074,7 +1156,8 @@
       "group": "street",
       "name": [
         "Manhole Cover",
-        "Rögar Kapağı"
+        "Rögar Kapağı",
+        "Schachtabdeckung"
       ],
       "model": "trafficengine:block/manhole_cover",
       "state": 8,
@@ -1087,7 +1170,8 @@
       "group": "street",
       "name": [
         "Road Gully",
-        "Yağmur Suyu Izgarası"
+        "Yağmur Suyu Izgarası",
+        "Straßenabfluss"
       ],
       "model": "trafficengine:block/road_gully",
       "state": 8,
@@ -1100,7 +1184,8 @@
       "group": "access",
       "name": [
         "Boom Barrier Arm Section",
-        "Bariyer Kol Parçası"
+        "Bariyer Kol Parçası",
+        "Schrankenarm"
       ],
       "model": "minecraft:block/block",
       "state": 0,
@@ -1113,7 +1198,8 @@
       "group": "blueprint",
       "name": [
         "Structure Blueprint Tool",
-        "Yapı Planı Aracı"
+        "Yapı Planı Aracı",
+        "Bauplanwerkzeug"
       ],
       "model": "minecraft:block/block",
       "state": 0,
@@ -1126,7 +1212,8 @@
       "group": "tools",
       "name": [
         "Wrench",
-        "İngiliz Anahtarı"
+        "İngiliz Anahtarı",
+        "Schraubenschlüssel"
       ],
       "model": "trafficengine:item/wrench",
       "state": 0,
@@ -1139,7 +1226,8 @@
       "group": "controller",
       "name": [
         "Traffic Light Linker",
-        "Trafik Lambası Bağlayıcı"
+        "Trafik Lambası Bağlayıcı",
+        "Ampelverbinder"
       ],
       "model": "trafficengine:item/traffic_light_linker",
       "state": 0,
@@ -1152,7 +1240,8 @@
       "group": "brush",
       "name": [
         "Paint Brush",
-        "Boya Fırçası"
+        "Boya Fırçası",
+        "Pinsel"
       ],
       "model": "trafficengine:item/paint_brush",
       "state": 0,
@@ -1165,7 +1254,8 @@
       "group": "construction",
       "name": [
         "Road Construction Tool",
-        "Yol Yapım Aracı"
+        "Yol Yapım Aracı",
+        "Straßenbauwerkzeug"
       ],
       "model": "trafficengine:item/netherite_road_construction_tool",
       "state": 0,
@@ -1178,7 +1268,8 @@
       "group": "tools",
       "name": [
         "Hammer",
-        "Çekiç"
+        "Çekiç",
+        "Hammer"
       ],
       "model": "trafficengine:item/hammer",
       "state": 0,
@@ -1191,7 +1282,8 @@
       "group": "lamps",
       "name": [
         "Street Lamp Configuration Card",
-        "Sokak Lambası Yapılandırma Kartı"
+        "Sokak Lambası Yapılandırma Kartı",
+        "Straßenlaternenkonfigurationskarte"
       ],
       "model": "trafficengine:item/street_lamp_config_card",
       "state": 0,
@@ -1204,7 +1296,8 @@
       "group": "signs",
       "name": [
         "Pattern Catalogue",
-        "Desen Kataloğu"
+        "Desen Kataloğu",
+        "Vorlagenkatalog"
       ],
       "model": "trafficengine:item/creative_pattern_catalogue",
       "state": 0,
@@ -5977,7 +6070,8 @@
       "cat": "symbols",
       "name": [
         "Blank / erase",
-        "Boş / sil"
+        "Boş / sil",
+        "Muster #0"
       ]
     },
     {
@@ -5985,7 +6079,8 @@
       "cat": "lines",
       "name": [
         "Straight line",
-        "Düz Çizgi"
+        "Düz Çizgi",
+        "Muster #1"
       ]
     },
     {
@@ -5993,7 +6088,8 @@
       "cat": "lines",
       "name": [
         "Thin straight line",
-        "Düz ince çizgi"
+        "Düz ince çizgi",
+        "Dünne gerade Linie"
       ]
     },
     {
@@ -6001,7 +6097,8 @@
       "cat": "lines",
       "name": [
         "Diagonal line",
-        "Çapraz çizgi"
+        "Çapraz çizgi",
+        "Diagonale Linie"
       ]
     },
     {
@@ -6009,7 +6106,8 @@
       "cat": "lines",
       "name": [
         "Corner line",
-        "Köşe çizgisi"
+        "Köşe çizgisi",
+        "Winkellinie"
       ]
     },
     {
@@ -6017,7 +6115,8 @@
       "cat": "lines",
       "name": [
         "T-junction line",
-        "T kavşak çizgisi"
+        "T kavşak çizgisi",
+        "T-Kreuzungslinie"
       ]
     },
     {
@@ -6025,7 +6124,8 @@
       "cat": "lines",
       "name": [
         "Crossroads line",
-        "Dört yönlü kavşak çizgisi"
+        "Dört yönlü kavşak çizgisi",
+        "Kreuzungslinie"
       ]
     },
     {
@@ -6033,7 +6133,8 @@
       "cat": "lines",
       "name": [
         "Pattern #7",
-        "Desen #7"
+        "Desen #7",
+        "Muster #7"
       ]
     },
     {
@@ -6041,7 +6142,8 @@
       "cat": "lines",
       "name": [
         "Pattern #8",
-        "Desen #8"
+        "Desen #8",
+        "Muster #8"
       ]
     },
     {
@@ -6049,7 +6151,8 @@
       "cat": "lines",
       "name": [
         "Pattern #9",
-        "Desen #9"
+        "Desen #9",
+        "Muster #9"
       ]
     },
     {
@@ -6057,7 +6160,8 @@
       "cat": "lines",
       "name": [
         "Side Diagonal Transition",
-        "Yan Çapraz Geçiş"
+        "Yan Çapraz Geçiş",
+        "Seitlicher Diagonalübergang"
       ]
     },
     {
@@ -6065,7 +6169,8 @@
       "cat": "lines",
       "name": [
         "Side Lane Transition",
-        "Yan Şerit Geçişi"
+        "Yan Şerit Geçişi",
+        "Seitlicher Spurübergang"
       ]
     },
     {
@@ -6073,7 +6178,8 @@
       "cat": "lines",
       "name": [
         "Side Lane Transition",
-        "Yan Şerit Geçişi"
+        "Yan Şerit Geçişi",
+        "Seitlicher Spurübergang"
       ]
     },
     {
@@ -6081,7 +6187,8 @@
       "cat": "lines",
       "name": [
         "Side Diagonal Transition",
-        "Yan Çapraz Geçiş"
+        "Yan Çapraz Geçiş",
+        "Seitlicher Diagonalübergang"
       ]
     },
     {
@@ -6089,7 +6196,8 @@
       "cat": "lines",
       "name": [
         "Pattern #14",
-        "Desen #14"
+        "Desen #14",
+        "Muster #14"
       ]
     },
     {
@@ -6097,7 +6205,8 @@
       "cat": "lines",
       "name": [
         "Pattern #15",
-        "Desen #15"
+        "Desen #15",
+        "Muster #15"
       ]
     },
     {
@@ -6105,7 +6214,8 @@
       "cat": "lines",
       "name": [
         "Pattern #16",
-        "Desen #16"
+        "Desen #16",
+        "Muster #16"
       ]
     },
     {
@@ -6113,7 +6223,8 @@
       "cat": "lines",
       "name": [
         "Pattern #17",
-        "Desen #17"
+        "Desen #17",
+        "Muster #17"
       ]
     },
     {
@@ -6121,7 +6232,8 @@
       "cat": "lines",
       "name": [
         "Y-junction line",
-        "Y kavşak çizgisi"
+        "Y kavşak çizgisi",
+        "Y-Kreuzungslinie"
       ]
     },
     {
@@ -6129,7 +6241,8 @@
       "cat": "lines",
       "name": [
         "Pattern #19",
-        "Desen #19"
+        "Desen #19",
+        "Muster #19"
       ]
     },
     {
@@ -6137,7 +6250,8 @@
       "cat": "lines",
       "name": [
         "Pattern #20",
-        "Desen #20"
+        "Desen #20",
+        "Muster #20"
       ]
     },
     {
@@ -6145,7 +6259,8 @@
       "cat": "lines",
       "name": [
         "Pattern #21",
-        "Desen #21"
+        "Desen #21",
+        "Muster #21"
       ]
     },
     {
@@ -6153,7 +6268,8 @@
       "cat": "lines",
       "name": [
         "Pattern #22",
-        "Desen #22"
+        "Desen #22",
+        "Muster #22"
       ]
     },
     {
@@ -6161,7 +6277,8 @@
       "cat": "lines",
       "name": [
         "Pattern #23",
-        "Desen #23"
+        "Desen #23",
+        "Muster #23"
       ]
     },
     {
@@ -6169,7 +6286,8 @@
       "cat": "lines",
       "name": [
         "Side Lane Line",
-        "Yan Şerit Çizgisi"
+        "Yan Şerit Çizgisi",
+        "Seitliche Fahrbahnlinie"
       ]
     },
     {
@@ -6177,7 +6295,8 @@
       "cat": "lines",
       "name": [
         "Side T Junction (Inward)",
-        "Yan T Bağlantısı (İçe)"
+        "Yan T Bağlantısı (İçe)",
+        "Seitlicher T-Anschluss (innen)"
       ]
     },
     {
@@ -6185,7 +6304,8 @@
       "cat": "lines",
       "name": [
         "Side T Junction (Outward)",
-        "Yan T Bağlantısı (Dışa)"
+        "Yan T Bağlantısı (Dışa)",
+        "Seitlicher T-Anschluss (außen)"
       ]
     },
     {
@@ -6193,7 +6313,8 @@
       "cat": "lines",
       "name": [
         "Side Full Diagonal Line",
-        "Yan Tam Çapraz Çizgi"
+        "Yan Tam Çapraz Çizgi",
+        "Seitliche durchgehende Diagonale"
       ]
     },
     {
@@ -6201,7 +6322,8 @@
       "cat": "lines",
       "name": [
         "Side Short Diagonal Line",
-        "Yan Kısa Çapraz Çizgi"
+        "Yan Kısa Çapraz Çizgi",
+        "Seitliche kurze Diagonale"
       ]
     },
     {
@@ -6209,7 +6331,8 @@
       "cat": "lines",
       "name": [
         "Half Straight Line",
-        "Yarım Düz Çizgi"
+        "Yarım Düz Çizgi",
+        "Halbe gerade Linie"
       ]
     },
     {
@@ -6217,7 +6340,8 @@
       "cat": "lines",
       "name": [
         "Dashed Line",
-        "Kesikli Çizgi"
+        "Kesikli Çizgi",
+        "Gestrichelte Linie"
       ]
     },
     {
@@ -6225,7 +6349,8 @@
       "cat": "lines",
       "name": [
         "Side Dashed Line",
-        "Yan Kesikli Çizgi"
+        "Yan Kesikli Çizgi",
+        "Seitliche gestrichelte Linie"
       ]
     },
     {
@@ -6233,7 +6358,8 @@
       "cat": "lines",
       "name": [
         "Pattern #32",
-        "Desen #32"
+        "Desen #32",
+        "Muster #32"
       ]
     },
     {
@@ -6241,7 +6367,8 @@
       "cat": "lines",
       "name": [
         "Pattern #33",
-        "Desen #33"
+        "Desen #33",
+        "Muster #33"
       ]
     },
     {
@@ -6249,7 +6376,8 @@
       "cat": "lines",
       "name": [
         "Double dashed line",
-        "Çift kesik çizgi"
+        "Çift kesik çizgi",
+        "Doppelte gestrichelte Linie"
       ]
     },
     {
@@ -6257,7 +6385,8 @@
       "cat": "lines",
       "name": [
         "Pattern #35",
-        "Desen #35"
+        "Desen #35",
+        "Muster #35"
       ]
     },
     {
@@ -6265,7 +6394,8 @@
       "cat": "lines",
       "name": [
         "Pattern #36",
-        "Desen #36"
+        "Desen #36",
+        "Muster #36"
       ]
     },
     {
@@ -6273,7 +6403,8 @@
       "cat": "lines",
       "name": [
         "Pattern #37",
-        "Desen #37"
+        "Desen #37",
+        "Muster #37"
       ]
     },
     {
@@ -6281,7 +6412,8 @@
       "cat": "lines",
       "name": [
         "Pattern #38",
-        "Desen #38"
+        "Desen #38",
+        "Muster #38"
       ]
     },
     {
@@ -6289,7 +6421,8 @@
       "cat": "lines",
       "name": [
         "Pattern #39",
-        "Desen #39"
+        "Desen #39",
+        "Muster #39"
       ]
     },
     {
@@ -6297,7 +6430,8 @@
       "cat": "lines",
       "name": [
         "Pattern #40",
-        "Desen #40"
+        "Desen #40",
+        "Muster #40"
       ]
     },
     {
@@ -6305,7 +6439,8 @@
       "cat": "lines",
       "name": [
         "Pattern #41",
-        "Desen #41"
+        "Desen #41",
+        "Muster #41"
       ]
     },
     {
@@ -6313,7 +6448,8 @@
       "cat": "lines",
       "name": [
         "Pattern #42",
-        "Desen #42"
+        "Desen #42",
+        "Muster #42"
       ]
     },
     {
@@ -6321,7 +6457,8 @@
       "cat": "lines",
       "name": [
         "Pattern #43",
-        "Desen #43"
+        "Desen #43",
+        "Muster #43"
       ]
     },
     {
@@ -6329,7 +6466,8 @@
       "cat": "lines",
       "name": [
         "Pattern #44",
-        "Desen #44"
+        "Desen #44",
+        "Muster #44"
       ]
     },
     {
@@ -6337,7 +6475,8 @@
       "cat": "lines",
       "name": [
         "Side Diagonal Connection",
-        "Yan Çapraz Bağlantı"
+        "Yan Çapraz Bağlantı",
+        "Seitlicher Diagonalanschluss"
       ]
     },
     {
@@ -6345,7 +6484,8 @@
       "cat": "lines",
       "name": [
         "Side Diagonal Connection",
-        "Yan Çapraz Bağlantı"
+        "Yan Çapraz Bağlantı",
+        "Seitlicher Diagonalanschluss"
       ]
     },
     {
@@ -6353,7 +6493,8 @@
       "cat": "lines",
       "name": [
         "Side Double Lane Connection",
-        "Yan Çift Şerit Bağlantısı"
+        "Yan Çift Şerit Bağlantısı",
+        "Seitlicher Doppelspuranschluss"
       ]
     },
     {
@@ -6361,7 +6502,8 @@
       "cat": "lines",
       "name": [
         "Side Double Lane Connection",
-        "Yan Çift Şerit Bağlantısı"
+        "Yan Çift Şerit Bağlantısı",
+        "Seitlicher Doppelspuranschluss"
       ]
     },
     {
@@ -6369,7 +6511,8 @@
       "cat": "lines",
       "name": [
         "Side Double Lane Connection",
-        "Yan Çift Şerit Bağlantısı"
+        "Yan Çift Şerit Bağlantısı",
+        "Seitlicher Doppelspuranschluss"
       ]
     },
     {
@@ -6377,7 +6520,8 @@
       "cat": "lines",
       "name": [
         "Side Double Lane Connection",
-        "Yan Çift Şerit Bağlantısı"
+        "Yan Çift Şerit Bağlantısı",
+        "Seitlicher Doppelspuranschluss"
       ]
     },
     {
@@ -6385,7 +6529,8 @@
       "cat": "lines",
       "name": [
         "Side Diverging Line",
-        "Yan Ayrım Çizgisi"
+        "Yan Ayrım Çizgisi",
+        "Seitliche Abzweiglinie"
       ]
     },
     {
@@ -6393,7 +6538,8 @@
       "cat": "lines",
       "name": [
         "Side Diverging Line",
-        "Yan Ayrım Çizgisi"
+        "Yan Ayrım Çizgisi",
+        "Seitliche Abzweiglinie"
       ]
     },
     {
@@ -6401,7 +6547,8 @@
       "cat": "lines",
       "name": [
         "Side Double Lane Connection",
-        "Yan Çift Şerit Bağlantısı"
+        "Yan Çift Şerit Bağlantısı",
+        "Seitlicher Doppelspuranschluss"
       ]
     },
     {
@@ -6409,7 +6556,8 @@
       "cat": "lines",
       "name": [
         "Side Double Lane Connection",
-        "Yan Çift Şerit Bağlantısı"
+        "Yan Çift Şerit Bağlantısı",
+        "Seitlicher Doppelspuranschluss"
       ]
     },
     {
@@ -6417,7 +6565,8 @@
       "cat": "lines",
       "name": [
         "Double straight line",
-        "Çift düz çizgi"
+        "Çift düz çizgi",
+        "Doppelte gerade Linie"
       ]
     },
     {
@@ -6425,7 +6574,8 @@
       "cat": "lines",
       "name": [
         "Pattern #56",
-        "Desen #56"
+        "Desen #56",
+        "Muster #56"
       ]
     },
     {
@@ -6433,7 +6583,8 @@
       "cat": "lines",
       "name": [
         "Pattern #57",
-        "Desen #57"
+        "Desen #57",
+        "Muster #57"
       ]
     },
     {
@@ -6441,7 +6592,8 @@
       "cat": "lines",
       "name": [
         "Pattern #58",
-        "Desen #58"
+        "Desen #58",
+        "Muster #58"
       ]
     },
     {
@@ -6449,7 +6601,8 @@
       "cat": "lines",
       "name": [
         "Pattern #59",
-        "Desen #59"
+        "Desen #59",
+        "Muster #59"
       ]
     },
     {
@@ -6457,7 +6610,8 @@
       "cat": "lines",
       "name": [
         "Pattern #60",
-        "Desen #60"
+        "Desen #60",
+        "Muster #60"
       ]
     },
     {
@@ -6465,7 +6619,8 @@
       "cat": "lines",
       "name": [
         "Pattern #61",
-        "Desen #61"
+        "Desen #61",
+        "Muster #61"
       ]
     },
     {
@@ -6473,7 +6628,8 @@
       "cat": "lines",
       "name": [
         "Pattern #62",
-        "Desen #62"
+        "Desen #62",
+        "Muster #62"
       ]
     },
     {
@@ -6481,7 +6637,8 @@
       "cat": "lines",
       "name": [
         "Pattern #63",
-        "Desen #63"
+        "Desen #63",
+        "Muster #63"
       ]
     },
     {
@@ -6489,7 +6646,8 @@
       "cat": "lines",
       "name": [
         "Pattern #64",
-        "Desen #64"
+        "Desen #64",
+        "Muster #64"
       ]
     },
     {
@@ -6497,7 +6655,8 @@
       "cat": "lines",
       "name": [
         "Pattern #65",
-        "Desen #65"
+        "Desen #65",
+        "Muster #65"
       ]
     },
     {
@@ -6505,7 +6664,8 @@
       "cat": "lines",
       "name": [
         "Pattern #66",
-        "Desen #66"
+        "Desen #66",
+        "Muster #66"
       ]
     },
     {
@@ -6513,7 +6673,8 @@
       "cat": "lines",
       "name": [
         "Pattern #67",
-        "Desen #67"
+        "Desen #67",
+        "Muster #67"
       ]
     },
     {
@@ -6521,7 +6682,8 @@
       "cat": "lines",
       "name": [
         "Pattern #68",
-        "Desen #68"
+        "Desen #68",
+        "Muster #68"
       ]
     },
     {
@@ -6529,7 +6691,8 @@
       "cat": "lines",
       "name": [
         "Pattern #69",
-        "Desen #69"
+        "Desen #69",
+        "Muster #69"
       ]
     },
     {
@@ -6537,7 +6700,8 @@
       "cat": "lines",
       "name": [
         "Pattern #70",
-        "Desen #70"
+        "Desen #70",
+        "Muster #70"
       ]
     },
     {
@@ -6545,7 +6709,8 @@
       "cat": "lines",
       "name": [
         "Pattern #71",
-        "Desen #71"
+        "Desen #71",
+        "Muster #71"
       ]
     },
     {
@@ -6553,7 +6718,8 @@
       "cat": "lines",
       "name": [
         "Pattern #72",
-        "Desen #72"
+        "Desen #72",
+        "Muster #72"
       ]
     },
     {
@@ -6561,7 +6727,8 @@
       "cat": "lines",
       "name": [
         "Pattern #73",
-        "Desen #73"
+        "Desen #73",
+        "Muster #73"
       ]
     },
     {
@@ -6569,7 +6736,8 @@
       "cat": "lines",
       "name": [
         "Pattern #74",
-        "Desen #74"
+        "Desen #74",
+        "Muster #74"
       ]
     },
     {
@@ -6577,7 +6745,8 @@
       "cat": "lines",
       "name": [
         "Pattern #75",
-        "Desen #75"
+        "Desen #75",
+        "Muster #75"
       ]
     },
     {
@@ -6585,7 +6754,8 @@
       "cat": "lines",
       "name": [
         "Pattern #76",
-        "Desen #76"
+        "Desen #76",
+        "Muster #76"
       ]
     },
     {
@@ -6593,7 +6763,8 @@
       "cat": "lines",
       "name": [
         "Pattern #77",
-        "Desen #77"
+        "Desen #77",
+        "Muster #77"
       ]
     },
     {
@@ -6601,7 +6772,8 @@
       "cat": "lines",
       "name": [
         "Pattern #78",
-        "Desen #78"
+        "Desen #78",
+        "Muster #78"
       ]
     },
     {
@@ -6609,7 +6781,8 @@
       "cat": "lines",
       "name": [
         "Pattern #79",
-        "Desen #79"
+        "Desen #79",
+        "Muster #79"
       ]
     },
     {
@@ -6617,7 +6790,8 @@
       "cat": "lines",
       "name": [
         "Side Parallel Lane Connection",
-        "Yan Paralel Şerit Bağlantısı"
+        "Yan Paralel Şerit Bağlantısı",
+        "Seitlicher Parallelspuranschluss"
       ]
     },
     {
@@ -6625,7 +6799,8 @@
       "cat": "lines",
       "name": [
         "Pattern #81",
-        "Desen #81"
+        "Desen #81",
+        "Muster #81"
       ]
     },
     {
@@ -6633,7 +6808,8 @@
       "cat": "lines",
       "name": [
         "Pattern #82",
-        "Desen #82"
+        "Desen #82",
+        "Muster #82"
       ]
     },
     {
@@ -6641,7 +6817,8 @@
       "cat": "lines",
       "name": [
         "Pattern #83",
-        "Desen #83"
+        "Desen #83",
+        "Muster #83"
       ]
     },
     {
@@ -6649,7 +6826,8 @@
       "cat": "lines",
       "name": [
         "Pattern #84",
-        "Desen #84"
+        "Desen #84",
+        "Muster #84"
       ]
     },
     {
@@ -6657,7 +6835,8 @@
       "cat": "lines",
       "name": [
         "Pattern #85",
-        "Desen #85"
+        "Desen #85",
+        "Muster #85"
       ]
     },
     {
@@ -6665,7 +6844,8 @@
       "cat": "lines",
       "name": [
         "Pattern #86",
-        "Desen #86"
+        "Desen #86",
+        "Muster #86"
       ]
     },
     {
@@ -6673,7 +6853,8 @@
       "cat": "lines",
       "name": [
         "Pattern #87",
-        "Desen #87"
+        "Desen #87",
+        "Muster #87"
       ]
     },
     {
@@ -6681,7 +6862,8 @@
       "cat": "lines",
       "name": [
         "Pattern #88",
-        "Desen #88"
+        "Desen #88",
+        "Muster #88"
       ]
     },
     {
@@ -6689,7 +6871,8 @@
       "cat": "lines",
       "name": [
         "Pattern #89",
-        "Desen #89"
+        "Desen #89",
+        "Muster #89"
       ]
     },
     {
@@ -6697,7 +6880,8 @@
       "cat": "lines",
       "name": [
         "Pattern #90",
-        "Desen #90"
+        "Desen #90",
+        "Muster #90"
       ]
     },
     {
@@ -6705,7 +6889,8 @@
       "cat": "lines",
       "name": [
         "Pattern #91",
-        "Desen #91"
+        "Desen #91",
+        "Muster #91"
       ]
     },
     {
@@ -6713,7 +6898,8 @@
       "cat": "lines",
       "name": [
         "Pattern #92",
-        "Desen #92"
+        "Desen #92",
+        "Muster #92"
       ]
     },
     {
@@ -6721,7 +6907,8 @@
       "cat": "lines",
       "name": [
         "Side Parallel Lane Connection",
-        "Yan Paralel Şerit Bağlantısı"
+        "Yan Paralel Şerit Bağlantısı",
+        "Seitlicher Parallelspuranschluss"
       ]
     },
     {
@@ -6729,7 +6916,8 @@
       "cat": "lines",
       "name": [
         "Side Parallel Lane Connection",
-        "Yan Paralel Şerit Bağlantısı"
+        "Yan Paralel Şerit Bağlantısı",
+        "Seitlicher Parallelspuranschluss"
       ]
     },
     {
@@ -6737,7 +6925,8 @@
       "cat": "lines",
       "name": [
         "Side Parallel Lane Connection",
-        "Yan Paralel Şerit Bağlantısı"
+        "Yan Paralel Şerit Bağlantısı",
+        "Seitlicher Parallelspuranschluss"
       ]
     },
     {
@@ -6745,7 +6934,8 @@
       "cat": "lines",
       "name": [
         "Side Parallel Lane Connection",
-        "Yan Paralel Şerit Bağlantısı"
+        "Yan Paralel Şerit Bağlantısı",
+        "Seitlicher Parallelspuranschluss"
       ]
     },
     {
@@ -6753,7 +6943,8 @@
       "cat": "lines",
       "name": [
         "Side Parallel Lane Connection",
-        "Yan Paralel Şerit Bağlantısı"
+        "Yan Paralel Şerit Bağlantısı",
+        "Seitlicher Parallelspuranschluss"
       ]
     },
     {
@@ -6761,7 +6952,8 @@
       "cat": "lines",
       "name": [
         "Side Parallel Lane Connection",
-        "Yan Paralel Şerit Bağlantısı"
+        "Yan Paralel Şerit Bağlantısı",
+        "Seitlicher Parallelspuranschluss"
       ]
     },
     {
@@ -6769,7 +6961,8 @@
       "cat": "lines",
       "name": [
         "Pattern #99",
-        "Desen #99"
+        "Desen #99",
+        "Muster #99"
       ]
     },
     {
@@ -6777,7 +6970,8 @@
       "cat": "lines",
       "name": [
         "Pattern #100",
-        "Desen #100"
+        "Desen #100",
+        "Muster #100"
       ]
     },
     {
@@ -6785,7 +6979,8 @@
       "cat": "lines",
       "name": [
         "Pattern #101",
-        "Desen #101"
+        "Desen #101",
+        "Muster #101"
       ]
     },
     {
@@ -6793,7 +6988,8 @@
       "cat": "lines",
       "name": [
         "Pattern #102",
-        "Desen #102"
+        "Desen #102",
+        "Muster #102"
       ]
     },
     {
@@ -6801,7 +6997,8 @@
       "cat": "lines",
       "name": [
         "Pattern #103",
-        "Desen #103"
+        "Desen #103",
+        "Muster #103"
       ]
     },
     {
@@ -6809,7 +7006,8 @@
       "cat": "lines",
       "name": [
         "Pattern #104",
-        "Desen #104"
+        "Desen #104",
+        "Muster #104"
       ]
     },
     {
@@ -6817,7 +7015,8 @@
       "cat": "lines",
       "name": [
         "Pattern #105",
-        "Desen #105"
+        "Desen #105",
+        "Muster #105"
       ]
     },
     {
@@ -6825,7 +7024,8 @@
       "cat": "lines",
       "name": [
         "Pattern #106",
-        "Desen #106"
+        "Desen #106",
+        "Muster #106"
       ]
     },
     {
@@ -6833,7 +7033,8 @@
       "cat": "lines",
       "name": [
         "Side Diverging Line",
-        "Yan Ayrım Çizgisi"
+        "Yan Ayrım Çizgisi",
+        "Seitliche Abzweiglinie"
       ]
     },
     {
@@ -6841,7 +7042,8 @@
       "cat": "lines",
       "name": [
         "Side Diverging Line",
-        "Yan Ayrım Çizgisi"
+        "Yan Ayrım Çizgisi",
+        "Seitliche Abzweiglinie"
       ]
     },
     {
@@ -6849,7 +7051,8 @@
       "cat": "lines",
       "name": [
         "Pattern #109",
-        "Desen #109"
+        "Desen #109",
+        "Muster #109"
       ]
     },
     {
@@ -6857,7 +7060,8 @@
       "cat": "lines",
       "name": [
         "Pattern #110",
-        "Desen #110"
+        "Desen #110",
+        "Muster #110"
       ]
     },
     {
@@ -6865,7 +7069,8 @@
       "cat": "lines",
       "name": [
         "Pattern #111",
-        "Desen #111"
+        "Desen #111",
+        "Muster #111"
       ]
     },
     {
@@ -6873,7 +7078,8 @@
       "cat": "lines",
       "name": [
         "Pattern #112",
-        "Desen #112"
+        "Desen #112",
+        "Muster #112"
       ]
     },
     {
@@ -6881,7 +7087,8 @@
       "cat": "lines",
       "name": [
         "Pattern #113",
-        "Desen #113"
+        "Desen #113",
+        "Muster #113"
       ]
     },
     {
@@ -6889,7 +7096,8 @@
       "cat": "lines",
       "name": [
         "Pattern #114",
-        "Desen #114"
+        "Desen #114",
+        "Muster #114"
       ]
     },
     {
@@ -6897,7 +7105,8 @@
       "cat": "lines",
       "name": [
         "Pattern #115",
-        "Desen #115"
+        "Desen #115",
+        "Muster #115"
       ]
     },
     {
@@ -6905,7 +7114,8 @@
       "cat": "lines",
       "name": [
         "Pattern #116",
-        "Desen #116"
+        "Desen #116",
+        "Muster #116"
       ]
     },
     {
@@ -6913,7 +7123,8 @@
       "cat": "lines",
       "name": [
         "Pattern #117",
-        "Desen #117"
+        "Desen #117",
+        "Muster #117"
       ]
     },
     {
@@ -6921,7 +7132,8 @@
       "cat": "lines",
       "name": [
         "Pattern #118",
-        "Desen #118"
+        "Desen #118",
+        "Muster #118"
       ]
     },
     {
@@ -6929,7 +7141,8 @@
       "cat": "lines",
       "name": [
         "Pattern #119",
-        "Desen #119"
+        "Desen #119",
+        "Muster #119"
       ]
     },
     {
@@ -6937,7 +7150,8 @@
       "cat": "lines",
       "name": [
         "Pattern #120",
-        "Desen #120"
+        "Desen #120",
+        "Muster #120"
       ]
     },
     {
@@ -6945,7 +7159,8 @@
       "cat": "lines",
       "name": [
         "Pattern #121",
-        "Desen #121"
+        "Desen #121",
+        "Muster #121"
       ]
     },
     {
@@ -6953,7 +7168,8 @@
       "cat": "lines",
       "name": [
         "Pattern #122",
-        "Desen #122"
+        "Desen #122",
+        "Muster #122"
       ]
     },
     {
@@ -6961,7 +7177,8 @@
       "cat": "lines",
       "name": [
         "Pattern #123",
-        "Desen #123"
+        "Desen #123",
+        "Muster #123"
       ]
     },
     {
@@ -6969,7 +7186,8 @@
       "cat": "lines",
       "name": [
         "Pattern #124",
-        "Desen #124"
+        "Desen #124",
+        "Muster #124"
       ]
     },
     {
@@ -6977,7 +7195,8 @@
       "cat": "lines",
       "name": [
         "Pattern #125",
-        "Desen #125"
+        "Desen #125",
+        "Muster #125"
       ]
     },
     {
@@ -6985,7 +7204,8 @@
       "cat": "lines",
       "name": [
         "Pattern #126",
-        "Desen #126"
+        "Desen #126",
+        "Muster #126"
       ]
     },
     {
@@ -6993,7 +7213,8 @@
       "cat": "lines",
       "name": [
         "Pattern #127",
-        "Desen #127"
+        "Desen #127",
+        "Muster #127"
       ]
     },
     {
@@ -7001,7 +7222,8 @@
       "cat": "lines",
       "name": [
         "Pattern #128",
-        "Desen #128"
+        "Desen #128",
+        "Muster #128"
       ]
     },
     {
@@ -7009,7 +7231,8 @@
       "cat": "lines",
       "name": [
         "Pattern #129",
-        "Desen #129"
+        "Desen #129",
+        "Muster #129"
       ]
     },
     {
@@ -7017,7 +7240,8 @@
       "cat": "lines",
       "name": [
         "Pattern #130",
-        "Desen #130"
+        "Desen #130",
+        "Muster #130"
       ]
     },
     {
@@ -7025,7 +7249,8 @@
       "cat": "lines",
       "name": [
         "Pattern #131",
-        "Desen #131"
+        "Desen #131",
+        "Muster #131"
       ]
     },
     {
@@ -7033,7 +7258,8 @@
       "cat": "lines",
       "name": [
         "Pattern #132",
-        "Desen #132"
+        "Desen #132",
+        "Muster #132"
       ]
     },
     {
@@ -7041,7 +7267,8 @@
       "cat": "lines",
       "name": [
         "Pattern #133",
-        "Desen #133"
+        "Desen #133",
+        "Muster #133"
       ]
     },
     {
@@ -7049,7 +7276,8 @@
       "cat": "lines",
       "name": [
         "Pattern #134",
-        "Desen #134"
+        "Desen #134",
+        "Muster #134"
       ]
     },
     {
@@ -7057,7 +7285,8 @@
       "cat": "lines",
       "name": [
         "Side Wide T Junction",
-        "Yan Geniş T Bağlantısı"
+        "Yan Geniş T Bağlantısı",
+        "Seitlicher breiter T-Anschluss"
       ]
     },
     {
@@ -7065,7 +7294,8 @@
       "cat": "lines",
       "name": [
         "Pattern #136",
-        "Desen #136"
+        "Desen #136",
+        "Muster #136"
       ]
     },
     {
@@ -7073,7 +7303,8 @@
       "cat": "lines",
       "name": [
         "Pattern #137",
-        "Desen #137"
+        "Desen #137",
+        "Muster #137"
       ]
     },
     {
@@ -7081,7 +7312,8 @@
       "cat": "lines",
       "name": [
         "Pattern #138",
-        "Desen #138"
+        "Desen #138",
+        "Muster #138"
       ]
     },
     {
@@ -7089,7 +7321,8 @@
       "cat": "lines",
       "name": [
         "Pattern #139",
-        "Desen #139"
+        "Desen #139",
+        "Muster #139"
       ]
     },
     {
@@ -7097,7 +7330,8 @@
       "cat": "lines",
       "name": [
         "Pattern #140",
-        "Desen #140"
+        "Desen #140",
+        "Muster #140"
       ]
     },
     {
@@ -7105,7 +7339,8 @@
       "cat": "lines",
       "name": [
         "Pattern #141",
-        "Desen #141"
+        "Desen #141",
+        "Muster #141"
       ]
     },
     {
@@ -7113,7 +7348,8 @@
       "cat": "lines",
       "name": [
         "Pattern #142",
-        "Desen #142"
+        "Desen #142",
+        "Muster #142"
       ]
     },
     {
@@ -7121,7 +7357,8 @@
       "cat": "lines",
       "name": [
         "Pattern #143",
-        "Desen #143"
+        "Desen #143",
+        "Muster #143"
       ]
     },
     {
@@ -7129,7 +7366,8 @@
       "cat": "lines",
       "name": [
         "Pattern #144",
-        "Desen #144"
+        "Desen #144",
+        "Muster #144"
       ]
     },
     {
@@ -7137,7 +7375,8 @@
       "cat": "lines",
       "name": [
         "Pattern #145",
-        "Desen #145"
+        "Desen #145",
+        "Muster #145"
       ]
     },
     {
@@ -7145,7 +7384,8 @@
       "cat": "lines",
       "name": [
         "Pattern #146",
-        "Desen #146"
+        "Desen #146",
+        "Muster #146"
       ]
     },
     {
@@ -7153,7 +7393,8 @@
       "cat": "lines",
       "name": [
         "Pattern #147",
-        "Desen #147"
+        "Desen #147",
+        "Muster #147"
       ]
     },
     {
@@ -7161,7 +7402,8 @@
       "cat": "lines",
       "name": [
         "Pattern #148",
-        "Desen #148"
+        "Desen #148",
+        "Muster #148"
       ]
     },
     {
@@ -7169,7 +7411,8 @@
       "cat": "lines",
       "name": [
         "Pattern #149",
-        "Desen #149"
+        "Desen #149",
+        "Muster #149"
       ]
     },
     {
@@ -7177,7 +7420,8 @@
       "cat": "lines",
       "name": [
         "Pattern #150",
-        "Desen #150"
+        "Desen #150",
+        "Muster #150"
       ]
     },
     {
@@ -7185,7 +7429,8 @@
       "cat": "lines",
       "name": [
         "Pattern #151",
-        "Desen #151"
+        "Desen #151",
+        "Muster #151"
       ]
     },
     {
@@ -7193,7 +7438,8 @@
       "cat": "lines",
       "name": [
         "Pattern #152",
-        "Desen #152"
+        "Desen #152",
+        "Muster #152"
       ]
     },
     {
@@ -7201,7 +7447,8 @@
       "cat": "lines",
       "name": [
         "Pattern #153",
-        "Desen #153"
+        "Desen #153",
+        "Muster #153"
       ]
     },
     {
@@ -7209,7 +7456,8 @@
       "cat": "lines",
       "name": [
         "Pattern #154",
-        "Desen #154"
+        "Desen #154",
+        "Muster #154"
       ]
     },
     {
@@ -7217,7 +7465,8 @@
       "cat": "lines",
       "name": [
         "Pattern #155",
-        "Desen #155"
+        "Desen #155",
+        "Muster #155"
       ]
     },
     {
@@ -7225,7 +7474,8 @@
       "cat": "lines",
       "name": [
         "Pattern #156",
-        "Desen #156"
+        "Desen #156",
+        "Muster #156"
       ]
     },
     {
@@ -7233,7 +7483,8 @@
       "cat": "lines",
       "name": [
         "Pattern #157",
-        "Desen #157"
+        "Desen #157",
+        "Muster #157"
       ]
     },
     {
@@ -7241,7 +7492,8 @@
       "cat": "lines",
       "name": [
         "Side Multi-Lane Transition",
-        "Yan Çoklu Şerit Geçişi"
+        "Yan Çoklu Şerit Geçişi",
+        "Seitlicher Mehrspurübergang"
       ]
     },
     {
@@ -7249,7 +7501,8 @@
       "cat": "lines",
       "name": [
         "Side Multi-Lane Transition",
-        "Yan Çoklu Şerit Geçişi"
+        "Yan Çoklu Şerit Geçişi",
+        "Seitlicher Mehrspurübergang"
       ]
     },
     {
@@ -7257,7 +7510,8 @@
       "cat": "lines",
       "name": [
         "Side Multi-Lane Transition",
-        "Yan Çoklu Şerit Geçişi"
+        "Yan Çoklu Şerit Geçişi",
+        "Seitlicher Mehrspurübergang"
       ]
     },
     {
@@ -7265,7 +7519,8 @@
       "cat": "lines",
       "name": [
         "Side Multi-Lane Transition",
-        "Yan Çoklu Şerit Geçişi"
+        "Yan Çoklu Şerit Geçişi",
+        "Seitlicher Mehrspurübergang"
       ]
     },
     {
@@ -7273,7 +7528,8 @@
       "cat": "lines",
       "name": [
         "Pattern #162",
-        "Desen #162"
+        "Desen #162",
+        "Muster #162"
       ]
     },
     {
@@ -7281,7 +7537,8 @@
       "cat": "lines",
       "name": [
         "Pattern #163",
-        "Desen #163"
+        "Desen #163",
+        "Muster #163"
       ]
     },
     {
@@ -7289,7 +7546,8 @@
       "cat": "lines",
       "name": [
         "Pattern #164",
-        "Desen #164"
+        "Desen #164",
+        "Muster #164"
       ]
     },
     {
@@ -7297,7 +7555,8 @@
       "cat": "lines",
       "name": [
         "Pattern #165",
-        "Desen #165"
+        "Desen #165",
+        "Muster #165"
       ]
     },
     {
@@ -7305,7 +7564,8 @@
       "cat": "lines",
       "name": [
         "Pattern #166",
-        "Desen #166"
+        "Desen #166",
+        "Muster #166"
       ]
     },
     {
@@ -7313,7 +7573,8 @@
       "cat": "lines",
       "name": [
         "Pattern #167",
-        "Desen #167"
+        "Desen #167",
+        "Muster #167"
       ]
     },
     {
@@ -7321,7 +7582,8 @@
       "cat": "lines",
       "name": [
         "Pattern #168",
-        "Desen #168"
+        "Desen #168",
+        "Muster #168"
       ]
     },
     {
@@ -7329,7 +7591,8 @@
       "cat": "lines",
       "name": [
         "Side Junction Segment",
-        "Yan Kavşak Parçası"
+        "Yan Kavşak Parçası",
+        "Seitliches Kreuzungssegment"
       ]
     },
     {
@@ -7337,7 +7600,8 @@
       "cat": "lines",
       "name": [
         "Pattern #170",
-        "Desen #170"
+        "Desen #170",
+        "Muster #170"
       ]
     },
     {
@@ -7345,7 +7609,8 @@
       "cat": "lines",
       "name": [
         "Side Junction Segment",
-        "Yan Kavşak Parçası"
+        "Yan Kavşak Parçası",
+        "Seitliches Kreuzungssegment"
       ]
     },
     {
@@ -7353,7 +7618,8 @@
       "cat": "lines",
       "name": [
         "Pattern #172",
-        "Desen #172"
+        "Desen #172",
+        "Muster #172"
       ]
     },
     {
@@ -7361,7 +7627,8 @@
       "cat": "lines",
       "name": [
         "Pattern #173",
-        "Desen #173"
+        "Desen #173",
+        "Muster #173"
       ]
     },
     {
@@ -7369,7 +7636,8 @@
       "cat": "lines",
       "name": [
         "Pattern #174",
-        "Desen #174"
+        "Desen #174",
+        "Muster #174"
       ]
     },
     {
@@ -7377,7 +7645,8 @@
       "cat": "lines",
       "name": [
         "Pattern #175",
-        "Desen #175"
+        "Desen #175",
+        "Muster #175"
       ]
     },
     {
@@ -7385,7 +7654,8 @@
       "cat": "lines",
       "name": [
         "Side Junction Segment",
-        "Yan Kavşak Parçası"
+        "Yan Kavşak Parçası",
+        "Seitliches Kreuzungssegment"
       ]
     },
     {
@@ -7393,7 +7663,8 @@
       "cat": "lines",
       "name": [
         "Side Junction Segment",
-        "Yan Kavşak Parçası"
+        "Yan Kavşak Parçası",
+        "Seitliches Kreuzungssegment"
       ]
     },
     {
@@ -7401,7 +7672,8 @@
       "cat": "lines",
       "name": [
         "Side Junction Segment",
-        "Yan Kavşak Parçası"
+        "Yan Kavşak Parçası",
+        "Seitliches Kreuzungssegment"
       ]
     },
     {
@@ -7409,7 +7681,8 @@
       "cat": "lines",
       "name": [
         "Side Junction Segment",
-        "Yan Kavşak Parçası"
+        "Yan Kavşak Parçası",
+        "Seitliches Kreuzungssegment"
       ]
     },
     {
@@ -7417,7 +7690,8 @@
       "cat": "lines",
       "name": [
         "Pattern #180",
-        "Desen #180"
+        "Desen #180",
+        "Muster #180"
       ]
     },
     {
@@ -7425,7 +7699,8 @@
       "cat": "lines",
       "name": [
         "Side Wide Diagonal Segment",
-        "Yan Geniş Çapraz Parça"
+        "Yan Geniş Çapraz Parça",
+        "Seitliches breites Diagonalsegment"
       ]
     },
     {
@@ -7433,7 +7708,8 @@
       "cat": "lines",
       "name": [
         "Pattern #182",
-        "Desen #182"
+        "Desen #182",
+        "Muster #182"
       ]
     },
     {
@@ -7441,7 +7717,8 @@
       "cat": "lines",
       "name": [
         "Side Wide Junction Segment",
-        "Yan Geniş Kavşak Parçası"
+        "Yan Geniş Kavşak Parçası",
+        "Seitliches breites Kreuzungssegment"
       ]
     },
     {
@@ -7449,7 +7726,8 @@
       "cat": "lines",
       "name": [
         "Pattern #184",
-        "Desen #184"
+        "Desen #184",
+        "Muster #184"
       ]
     },
     {
@@ -7457,7 +7735,8 @@
       "cat": "lines",
       "name": [
         "Pattern #185",
-        "Desen #185"
+        "Desen #185",
+        "Muster #185"
       ]
     },
     {
@@ -7465,7 +7744,8 @@
       "cat": "lines",
       "name": [
         "Side Wide Junction Segment",
-        "Yan Geniş Kavşak Parçası"
+        "Yan Geniş Kavşak Parçası",
+        "Seitliches breites Kreuzungssegment"
       ]
     },
     {
@@ -7473,7 +7753,8 @@
       "cat": "lines",
       "name": [
         "Pattern #187",
-        "Desen #187"
+        "Desen #187",
+        "Muster #187"
       ]
     },
     {
@@ -7481,7 +7762,8 @@
       "cat": "lines",
       "name": [
         "Pattern #188",
-        "Desen #188"
+        "Desen #188",
+        "Muster #188"
       ]
     },
     {
@@ -7489,7 +7771,8 @@
       "cat": "lines",
       "name": [
         "Pattern #189",
-        "Desen #189"
+        "Desen #189",
+        "Muster #189"
       ]
     },
     {
@@ -7497,7 +7780,8 @@
       "cat": "lines",
       "name": [
         "Pattern #190",
-        "Desen #190"
+        "Desen #190",
+        "Muster #190"
       ]
     },
     {
@@ -7505,7 +7789,8 @@
       "cat": "lines",
       "name": [
         "Side Wide Junction Segment",
-        "Yan Geniş Kavşak Parçası"
+        "Yan Geniş Kavşak Parçası",
+        "Seitliches breites Kreuzungssegment"
       ]
     },
     {
@@ -7513,7 +7798,8 @@
       "cat": "lines",
       "name": [
         "Pattern #192",
-        "Desen #192"
+        "Desen #192",
+        "Muster #192"
       ]
     },
     {
@@ -7521,7 +7807,8 @@
       "cat": "lines",
       "name": [
         "Side Wide Junction Segment",
-        "Yan Geniş Kavşak Parçası"
+        "Yan Geniş Kavşak Parçası",
+        "Seitliches breites Kreuzungssegment"
       ]
     },
     {
@@ -7529,7 +7816,8 @@
       "cat": "lines",
       "name": [
         "Pattern #194",
-        "Desen #194"
+        "Desen #194",
+        "Muster #194"
       ]
     },
     {
@@ -7537,7 +7825,8 @@
       "cat": "lines",
       "name": [
         "Side Wide Junction Segment",
-        "Yan Geniş Kavşak Parçası"
+        "Yan Geniş Kavşak Parçası",
+        "Seitliches breites Kreuzungssegment"
       ]
     },
     {
@@ -7545,7 +7834,8 @@
       "cat": "lines",
       "name": [
         "Pattern #196",
-        "Desen #196"
+        "Desen #196",
+        "Muster #196"
       ]
     },
     {
@@ -7553,7 +7843,8 @@
       "cat": "lines",
       "name": [
         "Pattern #197",
-        "Desen #197"
+        "Desen #197",
+        "Muster #197"
       ]
     },
     {
@@ -7561,7 +7852,8 @@
       "cat": "lines",
       "name": [
         "Pattern #198",
-        "Desen #198"
+        "Desen #198",
+        "Muster #198"
       ]
     },
     {
@@ -7569,7 +7861,8 @@
       "cat": "lines",
       "name": [
         "Pattern #199",
-        "Desen #199"
+        "Desen #199",
+        "Muster #199"
       ]
     },
     {
@@ -7577,7 +7870,8 @@
       "cat": "lines",
       "name": [
         "Side Wide Junction Segment",
-        "Yan Geniş Kavşak Parçası"
+        "Yan Geniş Kavşak Parçası",
+        "Seitliches breites Kreuzungssegment"
       ]
     },
     {
@@ -7585,7 +7879,8 @@
       "cat": "lines",
       "name": [
         "Pattern #201",
-        "Desen #201"
+        "Desen #201",
+        "Muster #201"
       ]
     },
     {
@@ -7593,7 +7888,8 @@
       "cat": "lines",
       "name": [
         "Side Wide Junction Segment",
-        "Yan Geniş Kavşak Parçası"
+        "Yan Geniş Kavşak Parçası",
+        "Seitliches breites Kreuzungssegment"
       ]
     },
     {
@@ -7601,7 +7897,8 @@
       "cat": "lines",
       "name": [
         "Pattern #203",
-        "Desen #203"
+        "Desen #203",
+        "Muster #203"
       ]
     },
     {
@@ -7609,7 +7906,8 @@
       "cat": "lines",
       "name": [
         "Side Wide Junction Segment",
-        "Yan Geniş Kavşak Parçası"
+        "Yan Geniş Kavşak Parçası",
+        "Seitliches breites Kreuzungssegment"
       ]
     },
     {
@@ -7617,7 +7915,8 @@
       "cat": "lines",
       "name": [
         "Side Wide Junction Segment",
-        "Yan Geniş Kavşak Parçası"
+        "Yan Geniş Kavşak Parçası",
+        "Seitliches breites Kreuzungssegment"
       ]
     },
     {
@@ -7625,7 +7924,8 @@
       "cat": "lines",
       "name": [
         "Side Wide Junction Segment",
-        "Yan Geniş Kavşak Parçası"
+        "Yan Geniş Kavşak Parçası",
+        "Seitliches breites Kreuzungssegment"
       ]
     },
     {
@@ -7633,7 +7933,8 @@
       "cat": "lines",
       "name": [
         "Pattern #207",
-        "Desen #207"
+        "Desen #207",
+        "Muster #207"
       ]
     },
     {
@@ -7641,7 +7942,8 @@
       "cat": "lines",
       "name": [
         "Pattern #208",
-        "Desen #208"
+        "Desen #208",
+        "Muster #208"
       ]
     },
     {
@@ -7649,7 +7951,8 @@
       "cat": "lines",
       "name": [
         "Pattern #209",
-        "Desen #209"
+        "Desen #209",
+        "Muster #209"
       ]
     },
     {
@@ -7657,7 +7960,8 @@
       "cat": "lines",
       "name": [
         "Pattern #210",
-        "Desen #210"
+        "Desen #210",
+        "Muster #210"
       ]
     },
     {
@@ -7665,7 +7969,8 @@
       "cat": "lines",
       "name": [
         "Pattern #211",
-        "Desen #211"
+        "Desen #211",
+        "Muster #211"
       ]
     },
     {
@@ -7673,7 +7978,8 @@
       "cat": "lines",
       "name": [
         "Pattern #212",
-        "Desen #212"
+        "Desen #212",
+        "Muster #212"
       ]
     },
     {
@@ -7681,7 +7987,8 @@
       "cat": "lines",
       "name": [
         "Pattern #213",
-        "Desen #213"
+        "Desen #213",
+        "Muster #213"
       ]
     },
     {
@@ -7689,7 +7996,8 @@
       "cat": "lines",
       "name": [
         "Pattern #214",
-        "Desen #214"
+        "Desen #214",
+        "Muster #214"
       ]
     },
     {
@@ -7697,7 +8005,8 @@
       "cat": "lines",
       "name": [
         "Pattern #215",
-        "Desen #215"
+        "Desen #215",
+        "Muster #215"
       ]
     },
     {
@@ -7705,7 +8014,8 @@
       "cat": "lines",
       "name": [
         "Pattern #216",
-        "Desen #216"
+        "Desen #216",
+        "Muster #216"
       ]
     },
     {
@@ -7713,7 +8023,8 @@
       "cat": "lines",
       "name": [
         "Pattern #217",
-        "Desen #217"
+        "Desen #217",
+        "Muster #217"
       ]
     },
     {
@@ -7721,7 +8032,8 @@
       "cat": "lines",
       "name": [
         "Pattern #218",
-        "Desen #218"
+        "Desen #218",
+        "Muster #218"
       ]
     },
     {
@@ -7729,7 +8041,8 @@
       "cat": "lines",
       "name": [
         "Pattern #219",
-        "Desen #219"
+        "Desen #219",
+        "Muster #219"
       ]
     },
     {
@@ -7737,7 +8050,8 @@
       "cat": "lines",
       "name": [
         "Pattern #220",
-        "Desen #220"
+        "Desen #220",
+        "Muster #220"
       ]
     },
     {
@@ -7745,7 +8059,8 @@
       "cat": "lines",
       "name": [
         "Pattern #221",
-        "Desen #221"
+        "Desen #221",
+        "Muster #221"
       ]
     },
     {
@@ -7753,7 +8068,8 @@
       "cat": "lines",
       "name": [
         "Pattern #222",
-        "Desen #222"
+        "Desen #222",
+        "Muster #222"
       ]
     },
     {
@@ -7761,7 +8077,8 @@
       "cat": "lines",
       "name": [
         "Pattern #223",
-        "Desen #223"
+        "Desen #223",
+        "Muster #223"
       ]
     },
     {
@@ -7769,7 +8086,8 @@
       "cat": "lines",
       "name": [
         "Pattern #224",
-        "Desen #224"
+        "Desen #224",
+        "Muster #224"
       ]
     },
     {
@@ -7777,7 +8095,8 @@
       "cat": "lines",
       "name": [
         "Pattern #225",
-        "Desen #225"
+        "Desen #225",
+        "Muster #225"
       ]
     },
     {
@@ -7785,7 +8104,8 @@
       "cat": "lines",
       "name": [
         "Side Wide Diagonal Segment",
-        "Yan Geniş Çapraz Parça"
+        "Yan Geniş Çapraz Parça",
+        "Seitliches breites Diagonalsegment"
       ]
     },
     {
@@ -7793,7 +8113,8 @@
       "cat": "lines",
       "name": [
         "Side Wide Diagonal Segment",
-        "Yan Geniş Çapraz Parça"
+        "Yan Geniş Çapraz Parça",
+        "Seitliches breites Diagonalsegment"
       ]
     },
     {
@@ -7801,7 +8122,8 @@
       "cat": "lines",
       "name": [
         "Side Wide Diagonal Segment",
-        "Yan Geniş Çapraz Parça"
+        "Yan Geniş Çapraz Parça",
+        "Seitliches breites Diagonalsegment"
       ]
     },
     {
@@ -7809,7 +8131,8 @@
       "cat": "lines",
       "name": [
         "Side Wide Diagonal Segment",
-        "Yan Geniş Çapraz Parça"
+        "Yan Geniş Çapraz Parça",
+        "Seitliches breites Diagonalsegment"
       ]
     },
     {
@@ -7817,7 +8140,8 @@
       "cat": "lines",
       "name": [
         "Side Wide Diagonal Segment",
-        "Yan Geniş Çapraz Parça"
+        "Yan Geniş Çapraz Parça",
+        "Seitliches breites Diagonalsegment"
       ]
     },
     {
@@ -7825,7 +8149,8 @@
       "cat": "lines",
       "name": [
         "Side Wide Diagonal Segment",
-        "Yan Geniş Çapraz Parça"
+        "Yan Geniş Çapraz Parça",
+        "Seitliches breites Diagonalsegment"
       ]
     },
     {
@@ -7833,7 +8158,8 @@
       "cat": "lines",
       "name": [
         "Pattern #232",
-        "Desen #232"
+        "Desen #232",
+        "Muster #232"
       ]
     },
     {
@@ -7841,7 +8167,8 @@
       "cat": "lines",
       "name": [
         "Pattern #233",
-        "Desen #233"
+        "Desen #233",
+        "Muster #233"
       ]
     },
     {
@@ -7849,7 +8176,8 @@
       "cat": "lines",
       "name": [
         "Pattern #234",
-        "Desen #234"
+        "Desen #234",
+        "Muster #234"
       ]
     },
     {
@@ -7857,7 +8185,8 @@
       "cat": "lines",
       "name": [
         "Side Wide Diagonal Segment",
-        "Yan Geniş Çapraz Parça"
+        "Yan Geniş Çapraz Parça",
+        "Seitliches breites Diagonalsegment"
       ]
     },
     {
@@ -7865,7 +8194,8 @@
       "cat": "lines",
       "name": [
         "Side Wide Diagonal Segment",
-        "Yan Geniş Çapraz Parça"
+        "Yan Geniş Çapraz Parça",
+        "Seitliches breites Diagonalsegment"
       ]
     },
     {
@@ -7873,7 +8203,8 @@
       "cat": "lines",
       "name": [
         "Pattern #237",
-        "Desen #237"
+        "Desen #237",
+        "Muster #237"
       ]
     },
     {
@@ -7881,7 +8212,8 @@
       "cat": "lines",
       "name": [
         "Side Wide Diagonal Segment",
-        "Yan Geniş Çapraz Parça"
+        "Yan Geniş Çapraz Parça",
+        "Seitliches breites Diagonalsegment"
       ]
     },
     {
@@ -7889,7 +8221,8 @@
       "cat": "lines",
       "name": [
         "Side Wide Diagonal Segment",
-        "Yan Geniş Çapraz Parça"
+        "Yan Geniş Çapraz Parça",
+        "Seitliches breites Diagonalsegment"
       ]
     },
     {
@@ -7897,7 +8230,8 @@
       "cat": "lines",
       "name": [
         "Pattern #240",
-        "Desen #240"
+        "Desen #240",
+        "Muster #240"
       ]
     },
     {
@@ -7905,7 +8239,8 @@
       "cat": "lines",
       "name": [
         "Side Wide Diagonal Segment",
-        "Yan Geniş Çapraz Parça"
+        "Yan Geniş Çapraz Parça",
+        "Seitliches breites Diagonalsegment"
       ]
     },
     {
@@ -7913,7 +8248,8 @@
       "cat": "lines",
       "name": [
         "Side Wide Diagonal Segment",
-        "Yan Geniş Çapraz Parça"
+        "Yan Geniş Çapraz Parça",
+        "Seitliches breites Diagonalsegment"
       ]
     },
     {
@@ -7921,7 +8257,8 @@
       "cat": "lines",
       "name": [
         "Pattern #243",
-        "Desen #243"
+        "Desen #243",
+        "Muster #243"
       ]
     },
     {
@@ -7929,7 +8266,8 @@
       "cat": "arrows",
       "name": [
         "Pattern #244",
-        "Desen #244"
+        "Desen #244",
+        "Muster #244"
       ]
     },
     {
@@ -7937,7 +8275,8 @@
       "cat": "arrows",
       "name": [
         "Pattern #245",
-        "Desen #245"
+        "Desen #245",
+        "Muster #245"
       ]
     },
     {
@@ -7945,7 +8284,8 @@
       "cat": "arrows",
       "name": [
         "Pattern #246",
-        "Desen #246"
+        "Desen #246",
+        "Muster #246"
       ]
     },
     {
@@ -7953,7 +8293,8 @@
       "cat": "arrows",
       "name": [
         "Chevron arrow",
-        "Şerit yön oku"
+        "Şerit yön oku",
+        "Muster #247"
       ]
     },
     {
@@ -7961,7 +8302,8 @@
       "cat": "arrows",
       "name": [
         "Chevron arrow (narrow)",
-        "Şerit yön oku (ince)"
+        "Şerit yön oku (ince)",
+        "Muster #248"
       ]
     },
     {
@@ -7969,7 +8311,8 @@
       "cat": "arrows",
       "name": [
         "Pattern #249",
-        "Desen #249"
+        "Desen #249",
+        "Muster #249"
       ]
     },
     {
@@ -7977,7 +8320,8 @@
       "cat": "arrows",
       "name": [
         "Pattern #250",
-        "Desen #250"
+        "Desen #250",
+        "Muster #250"
       ]
     },
     {
@@ -7985,7 +8329,8 @@
       "cat": "arrows",
       "name": [
         "Pattern #251",
-        "Desen #251"
+        "Desen #251",
+        "Muster #251"
       ]
     },
     {
@@ -7993,7 +8338,8 @@
       "cat": "arrows",
       "name": [
         "Pattern #252",
-        "Desen #252"
+        "Desen #252",
+        "Muster #252"
       ]
     },
     {
@@ -8001,7 +8347,8 @@
       "cat": "arrows",
       "name": [
         "Pattern #253",
-        "Desen #253"
+        "Desen #253",
+        "Muster #253"
       ]
     },
     {
@@ -8009,7 +8356,8 @@
       "cat": "arrows",
       "name": [
         "Pattern #254",
-        "Desen #254"
+        "Desen #254",
+        "Muster #254"
       ]
     },
     {
@@ -8017,7 +8365,8 @@
       "cat": "arrows",
       "name": [
         "Pattern #255",
-        "Desen #255"
+        "Desen #255",
+        "Muster #255"
       ]
     },
     {
@@ -8025,7 +8374,8 @@
       "cat": "arrows",
       "name": [
         "Pattern #256",
-        "Desen #256"
+        "Desen #256",
+        "Muster #256"
       ]
     },
     {
@@ -8033,7 +8383,8 @@
       "cat": "arrows",
       "name": [
         "Pattern #257",
-        "Desen #257"
+        "Desen #257",
+        "Muster #257"
       ]
     },
     {
@@ -8041,7 +8392,8 @@
       "cat": "arrows",
       "name": [
         "Pattern #258",
-        "Desen #258"
+        "Desen #258",
+        "Muster #258"
       ]
     },
     {
@@ -8049,7 +8401,8 @@
       "cat": "arrows",
       "name": [
         "Pattern #259",
-        "Desen #259"
+        "Desen #259",
+        "Muster #259"
       ]
     },
     {
@@ -8057,7 +8410,8 @@
       "cat": "arrows",
       "name": [
         "Pattern #260",
-        "Desen #260"
+        "Desen #260",
+        "Muster #260"
       ]
     },
     {
@@ -8065,7 +8419,8 @@
       "cat": "lines",
       "name": [
         "Pattern #261",
-        "Desen #261"
+        "Desen #261",
+        "Muster #261"
       ]
     },
     {
@@ -8073,13 +8428,15 @@
       "cat": "lines",
       "name": [
         "Pattern #262",
-        "Desen #262"
+        "Desen #262",
+        "Muster #262"
       ]
     },
     {
       "id": 261,
       "cat": "letters",
       "name": [
+        "A",
         "A",
         "A"
       ]
@@ -8089,6 +8446,7 @@
       "cat": "letters",
       "name": [
         "B",
+        "B",
         "B"
       ]
     },
@@ -8096,6 +8454,7 @@
       "id": 263,
       "cat": "letters",
       "name": [
+        "C",
         "C",
         "C"
       ]
@@ -8105,6 +8464,7 @@
       "cat": "letters",
       "name": [
         "D",
+        "D",
         "D"
       ]
     },
@@ -8112,6 +8472,7 @@
       "id": 265,
       "cat": "letters",
       "name": [
+        "E",
         "E",
         "E"
       ]
@@ -8121,6 +8482,7 @@
       "cat": "letters",
       "name": [
         "F",
+        "F",
         "F"
       ]
     },
@@ -8128,6 +8490,7 @@
       "id": 267,
       "cat": "letters",
       "name": [
+        "G",
         "G",
         "G"
       ]
@@ -8137,6 +8500,7 @@
       "cat": "letters",
       "name": [
         "H",
+        "H",
         "H"
       ]
     },
@@ -8144,6 +8508,7 @@
       "id": 269,
       "cat": "letters",
       "name": [
+        "I",
         "I",
         "I"
       ]
@@ -8153,6 +8518,7 @@
       "cat": "letters",
       "name": [
         "J",
+        "J",
         "J"
       ]
     },
@@ -8160,6 +8526,7 @@
       "id": 271,
       "cat": "letters",
       "name": [
+        "K",
         "K",
         "K"
       ]
@@ -8169,6 +8536,7 @@
       "cat": "letters",
       "name": [
         "L",
+        "L",
         "L"
       ]
     },
@@ -8176,6 +8544,7 @@
       "id": 273,
       "cat": "letters",
       "name": [
+        "M",
         "M",
         "M"
       ]
@@ -8185,6 +8554,7 @@
       "cat": "letters",
       "name": [
         "N",
+        "N",
         "N"
       ]
     },
@@ -8192,6 +8562,7 @@
       "id": 275,
       "cat": "letters",
       "name": [
+        "O",
         "O",
         "O"
       ]
@@ -8201,6 +8572,7 @@
       "cat": "letters",
       "name": [
         "P",
+        "P",
         "P"
       ]
     },
@@ -8208,6 +8580,7 @@
       "id": 277,
       "cat": "letters",
       "name": [
+        "Q",
         "Q",
         "Q"
       ]
@@ -8217,6 +8590,7 @@
       "cat": "letters",
       "name": [
         "R",
+        "R",
         "R"
       ]
     },
@@ -8224,6 +8598,7 @@
       "id": 279,
       "cat": "letters",
       "name": [
+        "S",
         "S",
         "S"
       ]
@@ -8233,6 +8608,7 @@
       "cat": "letters",
       "name": [
         "T",
+        "T",
         "T"
       ]
     },
@@ -8240,6 +8616,7 @@
       "id": 281,
       "cat": "letters",
       "name": [
+        "U",
         "U",
         "U"
       ]
@@ -8249,6 +8626,7 @@
       "cat": "letters",
       "name": [
         "V",
+        "V",
         "V"
       ]
     },
@@ -8256,6 +8634,7 @@
       "id": 283,
       "cat": "letters",
       "name": [
+        "W",
         "W",
         "W"
       ]
@@ -8265,6 +8644,7 @@
       "cat": "letters",
       "name": [
         "X",
+        "X",
         "X"
       ]
     },
@@ -8272,6 +8652,7 @@
       "id": 285,
       "cat": "letters",
       "name": [
+        "Y",
         "Y",
         "Y"
       ]
@@ -8281,6 +8662,7 @@
       "cat": "letters",
       "name": [
         "Z",
+        "Z",
         "Z"
       ]
     },
@@ -8288,6 +8670,7 @@
       "id": 287,
       "cat": "numbers",
       "name": [
+        "0",
         "0",
         "0"
       ]
@@ -8297,6 +8680,7 @@
       "cat": "numbers",
       "name": [
         "1",
+        "1",
         "1"
       ]
     },
@@ -8304,6 +8688,7 @@
       "id": 289,
       "cat": "numbers",
       "name": [
+        "2",
         "2",
         "2"
       ]
@@ -8313,6 +8698,7 @@
       "cat": "numbers",
       "name": [
         "3",
+        "3",
         "3"
       ]
     },
@@ -8320,6 +8706,7 @@
       "id": 291,
       "cat": "numbers",
       "name": [
+        "4",
         "4",
         "4"
       ]
@@ -8329,6 +8716,7 @@
       "cat": "numbers",
       "name": [
         "5",
+        "5",
         "5"
       ]
     },
@@ -8336,6 +8724,7 @@
       "id": 293,
       "cat": "numbers",
       "name": [
+        "6",
         "6",
         "6"
       ]
@@ -8345,6 +8734,7 @@
       "cat": "numbers",
       "name": [
         "7",
+        "7",
         "7"
       ]
     },
@@ -8352,6 +8742,7 @@
       "id": 295,
       "cat": "numbers",
       "name": [
+        "8",
         "8",
         "8"
       ]
@@ -8361,6 +8752,7 @@
       "cat": "numbers",
       "name": [
         "9",
+        "9",
         "9"
       ]
     },
@@ -8369,7 +8761,8 @@
       "cat": "symbols",
       "name": [
         "Warning triangle",
-        "Uyarı üçgeni"
+        "Uyarı üçgeni",
+        "Muster #299"
       ]
     },
     {
@@ -8377,7 +8770,8 @@
       "cat": "symbols",
       "name": [
         "Wheelchair / accessible",
-        "Tekerlekli sandalye / erişilebilir"
+        "Tekerlekli sandalye / erişilebilir",
+        "Muster #300"
       ]
     },
     {
@@ -8385,7 +8779,8 @@
       "cat": "symbols",
       "name": [
         "Bicycle symbol",
-        "Bisiklet simgesi"
+        "Bisiklet simgesi",
+        "Muster #301"
       ]
     },
     {
@@ -8393,7 +8788,8 @@
       "cat": "symbols",
       "name": [
         "Motorcycle symbol",
-        "Motor simgesi"
+        "Motor simgesi",
+        "Motorradsymbol"
       ]
     },
     {
@@ -8401,7 +8797,8 @@
       "cat": "symbols",
       "name": [
         "Pedestrian symbol",
-        "Yaya simgesi"
+        "Yaya simgesi",
+        "Muster #303"
       ]
     },
     {
@@ -8409,7 +8806,8 @@
       "cat": "symbols",
       "name": [
         "Filled circle",
-        "Dolu daire"
+        "Dolu daire",
+        "Muster #304"
       ]
     },
     {
@@ -8417,7 +8815,8 @@
       "cat": "symbols",
       "name": [
         "Circle",
-        "Daire"
+        "Daire",
+        "Muster #305"
       ]
     },
     {
@@ -8425,7 +8824,8 @@
       "cat": "symbols",
       "name": [
         "Diamond",
-        "Baklava"
+        "Baklava",
+        "Muster #306"
       ]
     },
     {
@@ -8433,7 +8833,8 @@
       "cat": "symbols",
       "name": [
         "Filled diamond",
-        "Dolu baklava"
+        "Dolu baklava",
+        "Muster #307"
       ]
     },
     {
@@ -8441,7 +8842,8 @@
       "cat": "symbols",
       "name": [
         "Filled triangle",
-        "Dolu üçgen"
+        "Dolu üçgen",
+        "Muster #308"
       ]
     },
     {
@@ -8449,7 +8851,8 @@
       "cat": "symbols",
       "name": [
         "Give way triangle",
-        "Yol ver üçgeni"
+        "Yol ver üçgeni",
+        "Muster #309"
       ]
     },
     {
@@ -8457,7 +8860,8 @@
       "cat": "symbols",
       "name": [
         "Speed limit 30",
-        "Hız sınırı 30"
+        "Hız sınırı 30",
+        "Muster #310"
       ]
     },
     {
@@ -8465,7 +8869,8 @@
       "cat": "symbols",
       "name": [
         "Speed limit 40",
-        "Hız sınırı 40"
+        "Hız sınırı 40",
+        "Muster #311"
       ]
     },
     {
@@ -8473,7 +8878,8 @@
       "cat": "symbols",
       "name": [
         "Speed limit 50",
-        "Hız sınırı 50"
+        "Hız sınırı 50",
+        "Muster #312"
       ]
     },
     {
@@ -8481,7 +8887,8 @@
       "cat": "symbols",
       "name": [
         "Speed limit 60",
-        "Hız sınırı 60"
+        "Hız sınırı 60",
+        "Muster #313"
       ]
     },
     {
@@ -8489,7 +8896,8 @@
       "cat": "symbols",
       "name": [
         "Speed limit 70",
-        "Hız sınırı 70"
+        "Hız sınırı 70",
+        "Muster #314"
       ]
     },
     {
@@ -8497,7 +8905,8 @@
       "cat": "symbols",
       "name": [
         "Speed limit 80",
-        "Hız sınırı 80"
+        "Hız sınırı 80",
+        "Muster #315"
       ]
     },
     {
@@ -8505,7 +8914,8 @@
       "cat": "symbols",
       "name": [
         "Speed limit 90",
-        "Hız sınırı 90"
+        "Hız sınırı 90",
+        "Muster #316"
       ]
     },
     {
@@ -8513,7 +8923,8 @@
       "cat": "symbols",
       "name": [
         "No entry",
-        "Girilmez"
+        "Girilmez",
+        "Einfahrt verboten"
       ]
     }
   ]

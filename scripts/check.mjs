@@ -7,17 +7,23 @@ const data = JSON.parse(read("src/data/catalog.json")),
 const titles = Object.assign({}, ...groups.map((g) => g.pages));
 assert.equal(data.version, JSON.parse(read("release.json")).version);
 assert.equal(new Set(data.entries.map((e) => e.id)).size, data.entries.length);
-const indexes = [[], []],
+const locales = ["en", "tr", "de"];
+const indexes = locales.map(() => []),
   hashes = {};
 for (const [id, names] of Object.entries(titles)) {
-  const texts = ["docs", "i18n/tr/docusaurus-plugin-content-docs/current"].map(
-    (dir) => read(dir + "/" + id + ".mdx"),
-  );
-  assert.equal(
-    texts[0].match(/^## /gm)?.length,
-    texts[1].match(/^## /gm)?.length,
-    id,
-  );
+  const texts = locales.map((locale) => {
+    const dir =
+      locale === "en"
+        ? "docs"
+        : "i18n/" + locale + "/docusaurus-plugin-content-docs/current";
+    return read(dir + "/" + id + ".mdx");
+  });
+  for (const translated of texts.slice(1))
+    assert.equal(
+      translated.match(/^## /gm)?.length,
+      texts[0].match(/^## /gm)?.length,
+      id,
+    );
   texts.forEach((s, l) => {
     assert(
       s.includes('title: "' + names[l] + '"') && s.trim().length > 100,
@@ -32,7 +38,12 @@ for (const [id, names] of Object.entries(titles)) {
   hashes[id] = texts.map((s) => createHash("sha256").update(s).digest("hex"));
 }
 for (const e of data.entries) {
-  assert(titles[e.group] && e.name.every(Boolean));
+  assert(
+    titles[e.group] &&
+      e.name.length === locales.length &&
+      e.name.every(Boolean),
+    e.id,
+  );
   assert(
     e.model &&
       !e.name.includes(e.id) &&
@@ -92,9 +103,7 @@ if (process.argv.includes("--sync"))
 const reviewed = JSON.parse(read("translations.json"));
 if (process.argv.includes("--web-edit")) {
   for (const [id, pair] of Object.entries(hashes)) {
-    const changed = ["en", "tr"].filter(
-      (_, i) => pair[i] !== reviewed[id]?.[i],
-    );
+    const changed = locales.filter((_, i) => pair[i] !== reviewed[id]?.[i]);
     if (changed.length)
       console.warn(
         "::warning file=docs/" +
@@ -115,7 +124,7 @@ if (process.argv.includes("--web-edit")) {
 }
 console.log(
   Object.keys(titles).length,
-  "paired guides,",
+  "guides across " + locales.length + " languages,",
   data.entries.length,
   "entries,",
   data.recipes.length,

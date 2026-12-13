@@ -1,0 +1,29 @@
+{
+  "sidebar.wiki.category.Getting Started": {
+    "message": "Erste Schritte"
+  },
+  "sidebar.wiki.category.Roads & Markings": {
+    "message": "Straßen und Markierungen"
+  },
+  "sidebar.wiki.category.Traffic Lights": {
+    "message": "Ampeln"
+  },
+  "sidebar.wiki.category.Traffic Signs & Displays": {
+    "message": "Schilder und Anzeigen"
+  },
+  "sidebar.wiki.category.Street Infrastructure": {
+    "message": "Straßenausstattung"
+  },
+  "sidebar.wiki.category.Tools & Building": {
+    "message": "Werkzeuge und Bau"
+  },
+  "sidebar.wiki.category.Block & Item Catalogue": {
+    "message": "Block- und Gegenstandskatalog"
+  },
+  "sidebar.wiki.category.Tutorials": {
+    "message": "Anleitungen"
+  },
+  "sidebar.wiki.category.Help & Community": {
+    "message": "Hilfe und Community"
+  }
+}

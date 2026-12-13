@@ -19,8 +19,12 @@ const config: Config = {
   onBrokenLinks: "throw",
   i18n: {
     defaultLocale: "en",
-    locales: ["en", "tr"],
-    localeConfigs: { en: { label: "English" }, tr: { label: "Türkçe" } },
+    locales: ["en", "tr", "de"],
+    localeConfigs: {
+      en: { label: "English" },
+      tr: { label: "Türkçe" },
+      de: { label: "Deutsch" },
+    },
   },
   presets: [
     [
@@ -30,12 +34,9 @@ const config: Config = {
         docs: {
           sidebarPath: "./sidebars.ts",
           showLastUpdateTime: false,
-          editUrl:
-            "https://github.com/destanunal/TrafficEngine-Wiki/edit/main/",
-          editLocalizedFiles: true,
         },
         theme: { customCss: "./src/css/site.css" },
-        sitemap: { changefreq: "weekly" },
+        sitemap: { changefreq: "weekly", ignorePatterns: ["**/admin/**"] },
       },
     ],
   ],
@@ -56,11 +57,13 @@ const config: Config = {
         {
           href: "https://github.com/destanunal/TrafficEngine",
           label: "GitHub",
+          className: "brandLink brandGitHub",
           position: "right",
         },
         {
           href: "https://discord.gg/sTH8jFeQMW",
           label: "Discord",
+          className: "brandLink brandDiscord",
           position: "right",
         },
         { type: "localeDropdown", position: "right" },

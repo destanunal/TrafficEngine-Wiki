@@ -10,63 +10,80 @@ const categories = [
   [
     "roads",
     "asphalt",
-    "Roads & markings",
-    "Yollar ve çizgiler",
-    "Surfaces, lanes and curves",
-    "Yüzeyler, şeritler ve virajlar",
+    ["Roads & markings", "Yollar ve çizgiler", "Straßen und Markierungen"],
+    [
+      "Surfaces, lanes and curves",
+      "Yüzeyler, şeritler ve virajlar",
+      "Beläge, Fahrspuren und Kurven",
+    ],
   ],
   [
     "signals",
     "traffic_light",
-    "Traffic lights",
-    "Trafik lambaları",
-    "Signals, timing and controllers",
-    "Sinyaller, süreler ve kontrolcüler",
+    ["Traffic lights", "Trafik lambaları", "Ampeln"],
+    [
+      "Signals, timing and controllers",
+      "Sinyaller, süreler ve kontrolcüler",
+      "Signale, Zeitpläne und Steuerungen",
+    ],
   ],
   [
     "signs",
     "highway_direction_sign",
-    "Signs & displays",
-    "Tabelalar ve ekranlar",
-    "Custom signs and LED panels",
-    "Özel levhalar ve LED paneller",
+    ["Signs & displays", "Tabelalar ve ekranlar", "Schilder und Anzeigen"],
+    [
+      "Custom signs and LED panels",
+      "Özel levhalar ve LED paneller",
+      "Eigene Schilder und LED-Tafeln",
+    ],
   ],
   [
     "street",
     "traffic_cone",
-    "Street infrastructure",
-    "Sokak donanımları",
-    "Bus stops, lighting and barriers",
-    "Duraklar, aydınlatma ve bariyerler",
+    ["Street infrastructure", "Sokak donanımları", "Straßenausstattung"],
+    [
+      "Bus stops, lighting and barriers",
+      "Duraklar, aydınlatma ve bariyerler",
+      "Haltestellen, Beleuchtung und Absperrungen",
+    ],
   ],
   [
     "tools",
     "paint_brush",
-    "Tools & building",
-    "Aletler ve inşaat",
-    "Painting, editing and blueprints",
-    "Boyama, düzenleme ve planlar",
+    ["Tools & building", "Aletler ve inşaat", "Werkzeuge und Bau"],
+    [
+      "Painting, editing and blueprints",
+      "Boyama, düzenleme ve planlar",
+      "Markierungen, Editoren und Baupläne",
+    ],
   ],
   [
     "recipes",
     "traffic_light_controller",
-    "Crafting recipes",
-    "Üretim tarifleri",
-    "Materials, grids and outputs",
-    "Malzemeler, tarifler ve sonuçlar",
+    ["Crafting recipes", "Üretim tarifleri", "Herstellungsrezepte"],
+    [
+      "Materials, grids and outputs",
+      "Malzemeler, tarifler ve sonuçlar",
+      "Zutaten, Raster und Ergebnisse",
+    ],
   ],
-];
+] as const;
 export default function Home() {
   const l = useLang(),
     root = useBaseUrl("/"),
-    t = (a: string, b: string) => (l ? b : a);
+    t = (en: string, tr: string, de: string) => [en, tr, de][l];
   const description = t(
     "Traffic Engine brings roads, working traffic lights, signs and city infrastructure to Minecraft.",
     "Traffic Engine ile Minecraft’a yollar, çalışan trafik lambaları, tabelalar ve şehir altyapısı ekle.",
+    "Traffic Engine bringt Straßen, funktionierende Ampeln, Schilder und städtische Infrastruktur nach Minecraft.",
   );
   return (
     <Layout
-      title={t("Build your city, your way.", "Şehrini kendi tarzında kur.")}
+      title={t(
+        "Build your city, your way.",
+        "Şehrini kendi tarzında kur.",
+        "Baue deine Stadt nach deinen Vorstellungen.",
+      )}
       description={description}
     >
       <main className="home">
@@ -74,31 +91,53 @@ export default function Home() {
           <div className="scene">
             <img
               src={root + "junction.png"}
-              alt={t("Traffic Engine intersection", "Traffic Engine kavşağı")}
+              alt={t(
+                "Traffic Engine intersection",
+                "Traffic Engine kavşağı",
+                "Kreuzung mit Traffic Engine",
+              )}
             />
           </div>
           <div className="inside">
             <div className="eyebrow">
               <i /> TRAFFIC ENGINE <span>/</span>{" "}
-              {t("OFFICIAL WIKI", "RESMÎ WİKİ")} <span>v{release.version}</span>
+              {t("OFFICIAL WIKI", "RESMÎ WİKİ", "OFFIZIELLES WIKI")}{" "}
+              <span>v{release.version}</span>
             </div>
             <h1>
-              {t("Build your city,", "Şehrini")}{" "}
-              <em>{t("your way.", "kendi tarzında kur.")}</em>
+              {t("Build your city,", "Şehrini", "Baue deine Stadt")}{" "}
+              <em>
+                {t(
+                  "your way.",
+                  "kendi tarzında kur.",
+                  "nach deinen Vorstellungen.",
+                )}
+              </em>
             </h1>
             <p>{description}</p>
             <div className="actions">
-              <Link to={url("intro")}>{t("Get Started", "Başla")} ↗</Link>
-              <a href={download}>{t("Download Mod", "Modu indir")} ↓</a>
+              <Link to={url("intro")}>
+                {t("Get Started", "Başla", "Erste Schritte")} ↗
+              </Link>
+              <a href={download}>
+                {t("Download Mod", "Modu indir", "Mod herunterladen")} ↓
+              </a>
               <Link to={url("blocks")}>
-                {t("Browse All Blocks", "Tüm blokları gör")} →
+                {t(
+                  "Browse All Blocks",
+                  "Tüm blokları gör",
+                  "Alle Blöcke ansehen",
+                )}{" "}
+                →
               </Link>
             </div>
           </div>
         </section>
         <div className="inside">
           <div className="explore">
-            <h2>{t("Explore the wiki", "Vikiyi keşfet")}</h2>
+            <h2>
+              {t("Explore the wiki", "Vikiyi keşfet", "Wiki durchsuchen")}
+            </h2>
             <Search large />
           </div>
           <div className="routes">
@@ -111,8 +150,8 @@ export default function Home() {
                   src={root + "icons/" + row[1] + ".png"}
                 />
                 <div>
-                  <b>{row[2 + l]}</b>
-                  <small>{row[4 + l]}</small>
+                  <b>{row[2][l]}</b>
+                  <small>{row[3][l]}</small>
                 </div>
                 <span>›</span>
               </Link>
@@ -120,7 +159,13 @@ export default function Home() {
           </div>
           <div className="news">
             <section>
-              <h2>{t("Popular guides", "Popüler rehberler")}</h2>
+              <h2>
+                {t(
+                  "Popular guides",
+                  "Popüler rehberler",
+                  "Beliebte Anleitungen",
+                )}
+              </h2>
               {[
                 "first-road",
                 "intersection",
@@ -140,7 +185,7 @@ export default function Home() {
             </section>
             <section>
               <h2>
-                {t("New in", "Yenilikler")} v{release.version}
+                {t("New in", "Yenilikler", "Neu in")} v{release.version}
               </h2>
               <article>
                 <img
@@ -154,15 +199,17 @@ export default function Home() {
                   {t(
                     "Combine glass walls, paired sliding doors and extendable benches under a modular roof.",
                     "Cam duvarları, çift sürgülü kapıları ve uzatılabilir bankları modüler bir çatı altında birleştir.",
+                    "Kombiniere Glaswände, gekoppelte Schiebetüren und erweiterbare Sitzbänke unter einem modularen Dach.",
                   )}
                 </p>
                 <Link to={url("brush")}>
-                  {t("Road painting", "Yol boyama")} →
+                  {t("Road painting", "Yol boyama", "Straßenmarkierungen")} →
                 </Link>
                 <p>
                   {t(
                     "Copy custom markings, paint over solid colors and try two new side T connections.",
                     "Özel çizgileri kopyala, düz renk üzerine boya ve iki yeni yan T bağlantısını dene.",
+                    "Kopiere eigene Markierungen, übermale einfarbige Flächen und probiere zwei neue seitliche T-Verbindungen aus.",
                   )}
                 </p>
                 <Link to={url("patterns")}>{titles.patterns[l]} →</Link>

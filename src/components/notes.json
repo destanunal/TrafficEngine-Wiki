@@ -1,318 +1,397 @@
 {
   "boom_barrier_part": [
     "The arm section shown belongs to a boom barrier. The motor renders it. Its collision cell has no separate inventory item.",
-    "Görseldeki kol parçasını bariyer motoru gösterir. Çarpışma alanını belirleyen bu parça envanterde ayrı bir eşya değildir."
+    "Görseldeki kol parçasını bariyer motoru gösterir. Çarpışma alanını belirleyen bu parça envanterde ayrı bir eşya değildir.",
+    "Die sichtbare Armsektion wird vom Schrankenmotor gerendert. Der Hilfsblock für die Kollision ist kein eigener Inventargegenstand."
   ],
   "led_device_part": [
     "This invisible cell makes part of a multi-block LED display selectable. The picture shows the complete display. There is no separate item.",
-    "Bu görünmez parça, birden çok blok kaplayan LED ekranın ilgili bölümünü seçmeni sağlar. Görselde ekranın tamamı var. Parçanın ayrı bir eşyası yok."
+    "Bu görünmez parça, birden çok blok kaplayan LED ekranın ilgili bölümünü seçmeni sağlar. Görselde ekranın tamamı var. Parçanın ayrı bir eşyası yok.",
+    "Dieses unsichtbare Segment macht einen Teil der mehrblockigen LED-Anzeige anwählbar. Das Bild zeigt die gesamte Anzeige."
   ],
   "asphalt": [
     "Lay a flat road, load a brush from a paint bucket and mark lanes on top.",
-    "Düz yol döşe, fırçayı boya kovasından doldur ve üstüne şerit çiz."
+    "Düz yol döşe, fırçayı boya kovasından doldur ve üstüne şerit çiz.",
+    "Lege eine ebene Straße, fülle den Pinsel am Farbeimer und male die Fahrstreifen."
   ],
   "cracked_asphalt": [
     "Use a hammer with ordinary asphalt for the first wear stage.",
-    "İlk yıpranma aşaması için normal asfaltla çekiç kullan."
+    "İlk yıpranma aşaması için normal asfaltla çekiç kullan.",
+    "Kombiniere normalen Asphalt mit dem Hammer für die erste Verschleißstufe."
   ],
   "heavy_cracked_asphalt": [
     "Craft damaged asphalt with the hammer a second time for a worn road patch.",
-    "Eskimiş yama için hasarlı asfaltı çekiçle tekrar işle."
+    "Eskimiş yama için hasarlı asfaltı çekiçle tekrar işle.",
+    "Kombiniere rissigen Asphalt ein zweites Mal mit dem Hammer für starke Abnutzung."
   ],
   "light_asphalt": [
     "Contrast this finish with standard asphalt for repairs, shoulders or service lanes.",
-    "Yama, banket veya servis yolu için bu yüzeyi normal asfaltla yan yana kullan."
+    "Yama, banket veya servis yolu için bu yüzeyi normal asfaltla yan yana kullan.",
+    "Verwende den Kontrast zu normalem Asphalt für Ausbesserungen, Seitenstreifen oder Zufahrten."
   ],
   "dark_asphalt": [
     "Contrast this finish with standard asphalt for repairs, shoulders or service lanes.",
-    "Yama, banket veya servis yolu için bu yüzeyi normal asfaltla yan yana kullan."
+    "Yama, banket veya servis yolu için bu yüzeyi normal asfaltla yan yana kullan.",
+    "Verwende den Kontrast zu normalem Asphalt für Ausbesserungen, Seitenstreifen oder Zufahrten."
   ],
   "dirty_asphalt": [
     "Contrast this finish with standard asphalt for repairs, shoulders or service lanes.",
-    "Yama, banket veya servis yolu için bu yüzeyi normal asfaltla yan yana kullan."
+    "Yama, banket veya servis yolu için bu yüzeyi normal asfaltla yan yana kullan.",
+    "Verwende den Kontrast zu normalem Asphalt für Ausbesserungen, Seitenstreifen oder Zufahrten."
   ],
   "asphalt_slope": [
     "Continue the matching flat surface over an incline. Verify the join from the side before marking lanes.",
-    "Aynı düz yüzeyi eğimde sürdür. Şerit çizmeden önce birleşimi yandan kontrol et."
+    "Aynı düz yüzeyi eğimde sürdür. Şerit çizmeden önce birleşimi yandan kontrol et.",
+    "Setze den passenden ebenen Belag über eine Schräge fort. Prüfe den Übergang vor dem Markieren von der Seite."
   ],
   "cracked_asphalt_slope": [
     "Continue the matching flat surface over an incline. Verify the join from the side before marking lanes.",
-    "Aynı düz yüzeyi eğimde sürdür. Şerit çizmeden önce birleşimi yandan kontrol et."
+    "Aynı düz yüzeyi eğimde sürdür. Şerit çizmeden önce birleşimi yandan kontrol et.",
+    "Setze den passenden ebenen Belag über eine Schräge fort. Prüfe den Übergang vor dem Markieren von der Seite."
   ],
   "heavy_cracked_asphalt_slope": [
     "Continue the matching flat surface over an incline. Verify the join from the side before marking lanes.",
-    "Aynı düz yüzeyi eğimde sürdür. Şerit çizmeden önce birleşimi yandan kontrol et."
+    "Aynı düz yüzeyi eğimde sürdür. Şerit çizmeden önce birleşimi yandan kontrol et.",
+    "Setze den passenden ebenen Belag über eine Schräge fort. Prüfe den Übergang vor dem Markieren von der Seite."
   ],
   "light_asphalt_slope": [
     "Continue the matching flat surface over an incline. Verify the join from the side before marking lanes.",
-    "Aynı düz yüzeyi eğimde sürdür. Şerit çizmeden önce birleşimi yandan kontrol et."
+    "Aynı düz yüzeyi eğimde sürdür. Şerit çizmeden önce birleşimi yandan kontrol et.",
+    "Setze den passenden ebenen Belag über eine Schräge fort. Prüfe den Übergang vor dem Markieren von der Seite."
   ],
   "dark_asphalt_slope": [
     "Continue the matching flat surface over an incline. Verify the join from the side before marking lanes.",
-    "Aynı düz yüzeyi eğimde sürdür. Şerit çizmeden önce birleşimi yandan kontrol et."
+    "Aynı düz yüzeyi eğimde sürdür. Şerit çizmeden önce birleşimi yandan kontrol et.",
+    "Setze den passenden ebenen Belag über eine Schräge fort. Prüfe den Übergang vor dem Markieren von der Seite."
   ],
   "dirty_asphalt_slope": [
     "Continue the matching flat surface over an incline. Verify the join from the side before marking lanes.",
-    "Aynı düz yüzeyi eğimde sürdür. Şerit çizmeden önce birleşimi yandan kontrol et."
+    "Aynı düz yüzeyi eğimde sürdür. Şerit çizmeden önce birleşimi yandan kontrol et.",
+    "Setze den passenden ebenen Belag über eine Schräge fort. Prüfe den Übergang vor dem Markieren von der Seite."
   ],
   "concrete_slope": [
     "Continue the matching flat surface over an incline. Verify the join from the side before marking lanes.",
-    "Aynı düz yüzeyi eğimde sürdür. Şerit çizmeden önce birleşimi yandan kontrol et."
+    "Aynı düz yüzeyi eğimde sürdür. Şerit çizmeden önce birleşimi yandan kontrol et.",
+    "Setze den passenden ebenen Belag über eine Schräge fort. Prüfe den Übergang vor dem Markieren von der Seite."
   ],
   "sidewalk_slope": [
     "Continue the matching flat surface over an incline. Verify the join from the side before marking lanes.",
-    "Aynı düz yüzeyi eğimde sürdür. Şerit çizmeden önce birleşimi yandan kontrol et."
+    "Aynı düz yüzeyi eğimde sürdür. Şerit çizmeden önce birleşimi yandan kontrol et.",
+    "Setze den passenden ebenen Belag über eine Schräge fort. Prüfe den Übergang vor dem Markieren von der Seite."
   ],
   "concrete": [
     "Use on paved sections and switch to concrete slopes where the grade changes.",
-    "Kaplamalı alanda kullan ve eğim değişiminde eğimli betona geç."
+    "Kaplamalı alanda kullan ve eğim değişiminde eğimli betona geç.",
+    "Verwende Beton für befestigte Flächen und Betonschrägen für Höhenwechsel."
   ],
   "sidewalk": [
     "Lay a walking route behind the curb. Use sidewalk slopes at changes of level.",
-    "Bordür arkasına yürüme yolu döşe. Seviye değişiminde eğimli kaldırım kullan."
+    "Bordür arkasına yürüme yolu döşe. Seviye değişiminde eğimli kaldırım kullan.",
+    "Lege hinter dem Bordstein einen Gehweg an. Nutze bei Höhenwechseln Gehwegschrägen."
   ],
   "asphalt_curb": [
     "Align the raised edge with the sidewalk and match adjacent road heights.",
-    "Yüksek kenarı kaldırımla hizala ve yanındaki yol seviyesine uydur."
+    "Yüksek kenarı kaldırımla hizala ve yanındaki yol seviyesine uydur.",
+    "Richte die erhöhte Kante am Gehweg und an den benachbarten Straßenhöhen aus."
   ],
   "concrete_curb": [
     "Align the raised edge with the sidewalk and match adjacent road heights.",
-    "Yüksek kenarı kaldırımla hizala ve yanındaki yol seviyesine uydur."
+    "Yüksek kenarı kaldırımla hizala ve yanındaki yol seviyesine uydur.",
+    "Richte die erhöhte Kante am Gehweg und an den benachbarten Straßenhöhen aus."
   ],
   "asphalt_curb_slope": [
     "Align the raised edge with the sidewalk and match adjacent road heights.",
-    "Yüksek kenarı kaldırımla hizala ve yanındaki yol seviyesine uydur."
+    "Yüksek kenarı kaldırımla hizala ve yanındaki yol seviyesine uydur.",
+    "Richte die erhöhte Kante am Gehweg und an den benachbarten Straßenhöhen aus."
   ],
   "concrete_curb_slope": [
     "Align the raised edge with the sidewalk and match adjacent road heights.",
-    "Yüksek kenarı kaldırımla hizala ve yanındaki yol seviyesine uydur."
+    "Yüksek kenarı kaldırımla hizala ve yanındaki yol seviyesine uydur.",
+    "Richte die erhöhte Kante am Gehweg und an den benachbarten Straßenhöhen aus."
   ],
   "speed_bump": [
     "Lay a transverse row before a crossing, leaving the walking path clear.",
-    "Yaya yolunu açık tutarak geçit önüne enine sıra döşe."
+    "Yaya yolunu açık tutarak geçit önüne enine sıra döşe.",
+    "Baue vor einem Überweg eine Querreihe und halte den Fußweg frei."
   ],
   "rubber_speed_bump": [
     "Lay a transverse row before a crossing, leaving the walking path clear.",
-    "Yaya yolunu açık tutarak geçit önüne enine sıra döşe."
+    "Yaya yolunu açık tutarak geçit önüne enine sıra döşe.",
+    "Baue vor einem Überweg eine Querreihe und halte den Fußweg frei."
   ],
   "wide_speed_bump": [
     "Lay a transverse row before a crossing, leaving the walking path clear.",
-    "Yaya yolunu açık tutarak geçit önüne enine sıra döşe."
+    "Yaya yolunu açık tutarak geçit önüne enine sıra döşe.",
+    "Baue vor einem Überweg eine Querreihe und halte den Fußweg frei."
   ],
   "road_salt": [
     "Place near snow layers or ice. Removal rate and range depend on configuration.",
-    "Kar katmanı veya buz yakınına koy. Temizlenme hızı ve menzil yapılandırmaya bağlıdır."
+    "Kar katmanı veya buz yakınına koy. Temizlenme hızı ve menzil yapılandırmaya bağlıdır.",
+    "Platziere das Streusalz in der Nähe von Schneeschichten oder Eis. Abbaugeschwindigkeit und Reichweite sind konfigurierbar."
   ],
   "bus_shelter_door": [
     "Place a pair side by side. Test with an empty hand or redstone.",
-    "İki kapıyı yan yana koy. Boş elle veya kızıltaşla dene."
+    "İki kapıyı yan yana koy. Boş elle veya kızıltaşla dene.",
+    "Setze zwei Türen nebeneinander. Teste sie mit leerer Hand oder Redstone."
   ],
   "bus_shelter_bench": [
     "Extend with adjoining seats. The supports adapt to the length.",
-    "Bitişik oturaklarla uzat. Destekler uzunluğa uyum sağlar."
+    "Bitişik oturaklarla uzat. Destekler uzunluğa uyum sağlar.",
+    "Verlängere die Bank mit angrenzenden Sitzen. Die Stützen passen sich an die Länge an."
   ],
   "bus_shelter_roof": [
     "Tile modules above the waiting area. Leave clearance above the door.",
-    "Bekleme alanının üstüne modülleri diz. Kapının üstünde yer bırak."
+    "Bekleme alanının üstüne modülleri diz. Kapının üstünde yer bırak.",
+    "Decke den Wartebereich mit Dachmodulen ab und lass über der Tür Platz."
   ],
   "bus_shelter_left_end": [
     "An end panel in the registry. A shapeless recipe converts this part into a glass panel.",
-    "Kayıtlı uç paneli. Şekilsiz tarifle cam panele dönüştürülebilir."
+    "Kayıtlı uç paneli. Şekilsiz tarifle cam panele dönüştürülebilir.",
+    "Dieses Endstück lässt sich mit einem formlosen Rezept in eine Glasscheibe umwandeln."
   ],
   "bus_shelter_right_end": [
     "An end panel in the registry. A shapeless recipe converts this part into a glass panel.",
-    "Kayıtlı uç paneli. Şekilsiz tarifle cam panele dönüştürülebilir."
+    "Kayıtlı uç paneli. Şekilsiz tarifle cam panele dönüştürülebilir.",
+    "Dieses Endstück lässt sich mit einem formlosen Rezept in eine Glasscheibe umwandeln."
   ],
   "bus_shelter_back": [
     "Build a glass wall and use a wrench at a shared seam to open the divider.",
-    "Cam duvar ör ve ortak birleşimi anahtarla aç."
+    "Cam duvar ör ve ortak birleşimi anahtarla aç.",
+    "Baue eine Glaswand und öffne die Trennleiste an einer gemeinsamen Kante mit dem Schraubenschlüssel."
   ],
   "traffic_sign_workbench": [
     "Insert a catalogue at top left and press + to start a design.",
-    "Sol üste katalog koy ve tasarıma başlamak için + düğmesine bas."
+    "Sol üste katalog koy ve tasarıma başlamak için + düğmesine bas.",
+    "Lege oben links einen Katalog ein und beginne mit + einen Entwurf."
   ],
   "traffic_light_controller": [
     "Open with a wrench. Assign a unique ID and green duration to each direction.",
-    "İngiliz anahtarıyla aç. Her yöne ayrı numara ve yeşil süre ver."
+    "İngiliz anahtarıyla aç. Her yöne ayrı numara ve yeşil süre ver.",
+    "Öffne die Steuerung mit dem Schraubenschlüssel. Weise jeder Richtung eine eindeutige ID und eine Grünzeit zu."
   ],
   "traffic_light_linker": [
     "Right-click a controller and then a head. Sneak and scroll to change mode.",
-    "Önce kontrolcüye sonra lambaya sağ tıkla. Mod için eğilip tekerleği çevir."
+    "Önce kontrolcüye sonra lambaya sağ tıkla. Mod için eğilip tekerleği çevir.",
+    "Rechtsklicke zuerst die Steuerung und dann eine Ampel. Schleiche und scrolle zum Wechseln des Modus."
   ],
   "traffic_light_request_button": [
     "Link to the schedule owner and use On Request to trigger a cycle.",
-    "Programı yöneten bloğa bağla ve çevrim için istek modunu kullan."
+    "Programı yöneten bloğa bağla ve çevrim için istek modunu kullan.",
+    "Verbinde die Taste mit dem Besitzer des Zeitplans und wähle „Bei Anforderung“, um den Ablauf auszulösen."
   ],
   "horizontal_traffic_light": [
     "Mount above the lane and open the horizontal lamp settings with a wrench.",
-    "Şerit üzerine yerleştir ve yatay lamba ayarlarını anahtarla aç."
+    "Şerit üzerine yerleştir ve yatay lamba ayarlarını anahtarla aç.",
+    "Montiere die Ampel über dem Fahrstreifen und öffne ihre Einstellungen mit dem Schraubenschlüssel."
   ],
   "double_traffic_light": [
     "Wrench and link each face from its own approach.",
-    "İki yüzü kendi yaklaşım yönünden anahtarla ayarla ve ayrı ayrı bağla."
+    "İki yüzü kendi yaklaşım yönünden anahtarla ayarla ve ayrı ayrı bağla.",
+    "Konfiguriere und verbinde jede Ampelseite von ihrer eigenen Zufahrt aus."
   ],
   "paint_bucket": [
     "Place, then add up to eight charges of the same dye. Use the brush on it to load paint.",
-    "Yerleştir, aynı boyadan sekiz birime kadar ekle. Boyayı almak için fırçayı kovada kullan."
+    "Yerleştir, aynı boyadan sekiz birime kadar ekle. Boyayı almak için fırçayı kovada kullan.",
+    "Stelle den Eimer auf und fülle bis zu acht Einheiten desselben Farbstoffs ein. Benutze den Pinsel daran."
   ],
   "paint_brush": [
     "Load from a dyed bucket. Right-click air for patterns or Shift + right-click a marking to sample it.",
-    "Boyalı kovadan doldur. Desen için havaya sağ tıkla veya Shift + sağ tıkla çizgiden örnek al."
+    "Boyalı kovadan doldur. Desen için havaya sağ tıkla veya Shift + sağ tıkla çizgiden örnek al.",
+    "Fülle den Pinsel an einem gefärbten Eimer. Rechtsklicke in die Luft für Muster oder kopiere eine Markierung mit Umschalt + Rechtsklick."
   ],
   "street_lamp_config_card": [
     "Right-click air to set distinct on and off times. Apply the card to each lamp.",
-    "Havaya sağ tıklayarak açılış ve kapanış için farklı saatler seç. Kartı her lambaya uygula."
+    "Havaya sağ tıklayarak açılış ve kapanış için farklı saatler seç. Kartı her lambaya uygula.",
+    "Rechtsklicke in die Luft, um verschiedene Ein- und Ausschaltzeiten festzulegen. Benutze die Karte an jeder Lampe."
   ],
   "traffic_sign_post": [
     "Start a roadside support and leave space above for the sign or arm.",
-    "Yol kenarı desteğini kur ve üstte levha veya kol için yer bırak."
+    "Yol kenarı desteğini kur ve üstte levha veya kol için yer bırak.",
+    "Baue einen Träger am Straßenrand und lass Platz für Schild oder Ausleger."
   ],
   "traffic_pole_base": [
     "Start a roadside support and leave space above for the sign or arm.",
-    "Yol kenarı desteğini kur ve üstte levha veya kol için yer bırak."
+    "Yol kenarı desteğini kur ve üstte levha veya kol için yer bırak.",
+    "Baue einen Träger am Straßenrand und lass Platz für Schild oder Ausleger."
   ],
   "curved_traffic_pole": [
     "Fit to an existing pole. The arm reaches three blocks outward and rises 1.5 blocks.",
-    "Mevcut direğe tak. Kol üç blok uzanır ve 1,5 blok yükselir."
+    "Mevcut direğe tak. Kol üç blok uzanır ve 1,5 blok yükselir.",
+    "Setze den Ausleger an einen vorhandenen Mast. Er ragt drei Blöcke heraus und steigt 1,5 Blöcke an."
   ],
   "chevron_panel": [
     "Align arrow panels along the outside of a bend and check them from the entry.",
-    "Ok panellerini virajın dışına diz ve girişten kontrol et."
+    "Ok panellerini virajın dışına diz ve girişten kontrol et.",
+    "Richte die Pfeile am Außenrand der Kurve aus und kontrolliere sie von der Zufahrt aus."
   ],
   "road_direction_sign": [
     "Use the wrench to edit destination rows, distances, arrows and panel colors.",
-    "Hedef satırlarını, mesafeleri, okları ve panel renklerini anahtarla düzenle."
+    "Hedef satırlarını, mesafeleri, okları ve panel renklerini anahtarla düzenle.",
+    "Bearbeite Ziele, Entfernungen, Pfeile und Tafelfarben mit dem Schraubenschlüssel."
   ],
   "highway_direction_sign": [
     "Use the wrench to edit destination rows, distances, arrows and panel colors.",
-    "Hedef satırlarını, mesafeleri, okları ve panel renklerini anahtarla düzenle."
+    "Hedef satırlarını, mesafeleri, okları ve panel renklerini anahtarla düzenle.",
+    "Bearbeite Ziele, Entfernungen, Pfeile und Tafelfarben mit dem Schraubenschlüssel."
   ],
   "large_road_direction_sign": [
     "Use the wrench to edit destination rows, distances, arrows and panel colors.",
-    "Hedef satırlarını, mesafeleri, okları ve panel renklerini anahtarla düzenle."
+    "Hedef satırlarını, mesafeleri, okları ve panel renklerini anahtarla düzenle.",
+    "Bearbeite Ziele, Entfernungen, Pfeile und Tafelfarben mit dem Schraubenschlüssel."
   ],
   "variable_speed_sign": [
     "Set the displayed speed from 5 to 200 in the wrench editor.",
-    "Anahtarla açılan düzenleyicide gösterilen hızı 5–200 arasında ayarla."
+    "Anahtarla açılan düzenleyicide gösterilen hızı 5–200 arasında ayarla.",
+    "Stelle im Editor mit dem Schraubenschlüssel einen Wert zwischen 5 und 200 ein."
   ],
   "traffic_display": [
     "Use the wrench to edit the message and choose static or scrolling text.",
-    "Anahtarla mesajı düzenle ve sabit veya kayan yazı seç."
+    "Anahtarla mesajı düzenle ve sabit veya kayan yazı seç.",
+    "Stelle mit dem Schraubenschlüssel die Meldung und den Modus Standtext oder Laufschrift ein."
   ],
   "large_traffic_display": [
     "Use the wrench to edit the message and choose static or scrolling text.",
-    "Anahtarla mesajı düzenle ve sabit veya kayan yazı seç."
+    "Anahtarla mesajı düzenle ve sabit veya kayan yazı seç.",
+    "Stelle mit dem Schraubenschlüssel die Meldung und den Modus Standtext oder Laufschrift ein."
   ],
   "led_light": [
     "Open with a wrench and draw in the 8 × 8 pixel grid using the color palette.",
-    "Anahtarla aç ve paletle 8 × 8 piksel ızgaraya çiz."
+    "Anahtarla aç ve paletle 8 × 8 piksel ızgaraya çiz.",
+    "Öffne das 8 × 8 Pixel große Zeichenraster mit dem Schraubenschlüssel und wähle Farben aus der Palette."
   ],
   "boom_barrier": [
     "Keep the arm path clear. Toggle with a wrench or power the base to open.",
-    "Kolun yolunu açık tut. Anahtarla açıp kapat veya açmak için tabana güç ver."
+    "Kolun yolunu açık tut. Anahtarla açıp kapat veya açmak için tabana güç ver.",
+    "Halte den Schwenkbereich frei. Bediene die Schranke mit dem Schraubenschlüssel oder öffne sie per Redstone am Sockel."
   ],
   "boom_barrier_arm": [
     "Extend a closed barrier at the base. Shift + wrench removes the end section.",
-    "Kapalı bariyeri tabandan uzat. Shift ve anahtarla sağ tık uç parçayı çıkarır."
+    "Kapalı bariyeri tabandan uzat. Shift ve anahtarla sağ tık uç parçayı çıkarır.",
+    "Verlängere eine geschlossene Schranke am Sockel. Entferne das letzte Segment mit Umschalt und Schraubenschlüssel."
   ],
   "hydraulic_bollard": [
     "Power retracts the bollard. Remove power to raise it again.",
-    "Güç dubayı indirir. Kaldırmak için gücü kes."
+    "Güç dubayı indirir. Kaldırmak için gücü kes.",
+    "Mit einem Redstone-Signal fährt der Poller ein. Ohne Signal fährt er wieder aus."
   ],
   "retractable_barrier": [
     "Operate the folding section with the wrench and check clearance.",
-    "Katlanır kısmı İngiliz anahtarıyla çalıştır ve açıklığı kontrol et."
+    "Katlanır kısmı İngiliz anahtarıyla çalıştır ve açıklığı kontrol et.",
+    "Bediene die Faltsperre mit dem Schraubenschlüssel und prüfe den Freiraum."
   ],
   "traffic_island_bollard": [
     "Mark the tip of a median. Shift + right-click with a wrench rotates it 90°.",
-    "Refüj ucunu işaretle. İngiliz anahtarıyla Shift + sağ tık 90° döndürür."
+    "Refüj ucunu işaretle. İngiliz anahtarıyla Shift + sağ tık 90° döndürür.",
+    "Markiere die Inselspitze. Umschalt + Rechtsklick mit dem Schraubenschlüssel dreht den Poller um 90°."
   ],
   "bike_lane_separator": [
     "Run along a bicycle lane with gaps at crossings.",
-    "Bisiklet yolu boyunca geçitlerde boşluk bırakarak diz."
+    "Bisiklet yolu boyunca geçitlerde boşluk bırakarak diz.",
+    "Verlege die Trennelemente am Radweg und lass Überwege frei."
   ],
   "pedestrian_railing_gate": [
     "Fill a railing opening. Test by hand and with a redstone signal.",
-    "Korkuluk açıklığına koy. Elle ve kızıltaş sinyaliyle dene."
+    "Korkuluk açıklığına koy. Elle ve kızıltaş sinyaliyle dene.",
+    "Setze das Tor in eine Geländerlücke. Teste es von Hand und per Redstone."
   ],
   "pedestrian_railing": [
     "Connect sidewalk sections and match the slope before adding a gate.",
-    "Kaldırım parçalarını birleştir, kapı eklemeden önce eğimi eşleştir."
+    "Kaldırım parçalarını birleştir, kapı eklemeden önce eğimi eşleştir.",
+    "Verbinde Gehwegabschnitte und passe das Gefälle vor dem Torbau an."
   ],
   "sloped_pedestrian_railing": [
     "Connect sidewalk sections and match the slope before adding a gate.",
-    "Kaldırım parçalarını birleştir, kapı eklemeden önce eğimi eşleştir."
+    "Kaldırım parçalarını birleştir, kapı eklemeden önce eğimi eşleştir.",
+    "Verbinde Gehwegabschnitte und passe das Gefälle vor dem Torbau an."
   ],
   "traffic_cone": [
     "Mark temporary closures around construction and leave a visible detour.",
-    "İnşaat çevresinde geçici kapanışı işaretle ve görünür alternatif yol bırak."
+    "İnşaat çevresinde geçici kapanışı işaretle ve görünür alternatif yol bırak.",
+    "Markiere vorübergehende Baustellensperren und halte die Umleitung sichtbar."
   ],
   "traffic_barrel": [
     "Mark temporary closures around construction and leave a visible detour.",
-    "İnşaat çevresinde geçici kapanışı işaretle ve görünür alternatif yol bırak."
+    "İnşaat çevresinde geçici kapanışı işaretle ve görünür alternatif yol bırak.",
+    "Markiere vorübergehende Baustellensperren und halte die Umleitung sichtbar."
   ],
   "traffic_bollard": [
     "Mark temporary closures around construction and leave a visible detour.",
-    "İnşaat çevresinde geçici kapanışı işaretle ve görünür alternatif yol bırak."
+    "İnşaat çevresinde geçici kapanışı işaretle ve görünür alternatif yol bırak.",
+    "Markiere vorübergehende Baustellensperren und halte die Umleitung sichtbar."
   ],
   "temporary_pedestrian_fence": [
     "Mark temporary closures around construction and leave a visible detour.",
-    "İnşaat çevresinde geçici kapanışı işaretle ve görünür alternatif yol bırak."
+    "İnşaat çevresinde geçici kapanışı işaretle ve görünür alternatif yol bırak.",
+    "Markiere vorübergehende Baustellensperren und halte die Umleitung sichtbar."
   ],
   "road_barrier_fence": [
     "Mark temporary closures around construction and leave a visible detour.",
-    "İnşaat çevresinde geçici kapanışı işaretle ve görünür alternatif yol bırak."
+    "İnşaat çevresinde geçici kapanışı işaretle ve görünür alternatif yol bırak.",
+    "Markiere vorübergehende Baustellensperren und halte die Umleitung sichtbar."
   ],
   "guardrail": [
     "Separate the road from a drop or an opposing traffic lane.",
-    "Yolu uçurumdan veya karşı yöndeki şeritten ayır."
+    "Yolu uçurumdan veya karşı yöndeki şeritten ayır.",
+    "Trenne die Straße von einem Abgrund oder der Gegenfahrbahn."
   ],
   "concrete_barrier": [
     "Separate the road from a drop or an opposing traffic lane.",
-    "Yolu uçurumdan veya karşı yöndeki şeritten ayır."
+    "Yolu uçurumdan veya karşı yöndeki şeritten ayır.",
+    "Trenne die Straße von einem Abgrund oder der Gegenfahrbahn."
   ],
   "manhole": [
     "Place service details at road level and check alignment against adjacent pavement.",
-    "Yol seviyesine altyapı ayrıntıları ekle ve döşemeyle hizasını denetle."
+    "Yol seviyesine altyapı ayrıntıları ekle ve döşemeyle hizasını denetle.",
+    "Setze das Bauteil auf Fahrbahnhöhe und richte es am angrenzenden Belag aus."
   ],
   "manhole_cover": [
     "Place service details at road level and check alignment against adjacent pavement.",
-    "Yol seviyesine altyapı ayrıntıları ekle ve döşemeyle hizasını denetle."
+    "Yol seviyesine altyapı ayrıntıları ekle ve döşemeyle hizasını denetle.",
+    "Setze das Bauteil auf Fahrbahnhöhe und richte es am angrenzenden Belag aus."
   ],
   "road_gully": [
     "Place service details at road level and check alignment against adjacent pavement.",
-    "Yol seviyesine altyapı ayrıntıları ekle ve döşemeyle hizasını denetle."
+    "Yol seviyesine altyapı ayrıntıları ekle ve döşemeyle hizasını denetle.",
+    "Setze das Bauteil auf Fahrbahnhöhe und richte es am angrenzenden Belag aus."
   ],
   "white_delineator": [
     "Repeat along the roadside with a blueprint to keep spacing consistent.",
-    "Düzenli aralık için yol kenarına yapı planıyla tekrarla."
+    "Düzenli aralık için yol kenarına yapı planıyla tekrarla.",
+    "Wiederhole die Teile am Straßenrand per Bauplan, um den Abstand einzuhalten."
   ],
   "yellow_delineator": [
     "Repeat along the roadside with a blueprint to keep spacing consistent.",
-    "Düzenli aralık için yol kenarına yapı planıyla tekrarla."
+    "Düzenli aralık için yol kenarına yapı planıyla tekrarla.",
+    "Wiederhole die Teile am Straßenrand per Bauplan, um den Abstand einzuhalten."
   ],
   "red_delineator": [
     "Repeat along the roadside with a blueprint to keep spacing consistent.",
-    "Düzenli aralık için yol kenarına yapı planıyla tekrarla."
+    "Düzenli aralık için yol kenarına yapı planıyla tekrarla.",
+    "Wiederhole die Teile am Straßenrand per Bauplan, um den Abstand einzuhalten."
   ],
   "small_white_delineator": [
     "Repeat along the roadside with a blueprint to keep spacing consistent.",
-    "Düzenli aralık için yol kenarına yapı planıyla tekrarla."
+    "Düzenli aralık için yol kenarına yapı planıyla tekrarla.",
+    "Wiederhole die Teile am Straßenrand per Bauplan, um den Abstand einzuhalten."
   ],
   "small_yellow_delineator": [
     "Repeat along the roadside with a blueprint to keep spacing consistent.",
-    "Düzenli aralık için yol kenarına yapı planıyla tekrarla."
+    "Düzenli aralık için yol kenarına yapı planıyla tekrarla.",
+    "Wiederhole die Teile am Straßenrand per Bauplan, um den Abstand einzuhalten."
   ],
   "reflector": [
     "Repeat along the roadside with a blueprint to keep spacing consistent.",
-    "Düzenli aralık için yol kenarına yapı planıyla tekrarla."
+    "Düzenli aralık için yol kenarına yapı planıyla tekrarla.",
+    "Wiederhole die Teile am Straßenrand per Bauplan, um den Abstand einzuhalten."
   ],
   "wrench": [
     "Right-click a configurable device without sneaking to access its normal controls.",
-    "Normal ayarları açmak için yapılandırılabilen cihaza eğilmeden sağ tıkla."
+    "Normal ayarları açmak için yapılandırılabilen cihaza eğilmeden sağ tıkla.",
+    "Rechtsklicke ein einstellbares Gerät, ohne zu schleichen, um seine normalen Bedienelemente zu öffnen."
   ],
   "hammer": [
     "Craft with asphalt to add wear. Each use costs one durability.",
-    "Asfaltla üretimde kullanarak aşınma ekle. Her işlem bir dayanıklılık harcar."
+    "Asfaltla üretimde kullanarak aşınma ekle. Her işlem bir dayanıklılık harcar.",
+    "Kombiniere den Hammer mit Asphalt, um Abnutzung zu erzeugen. Jede Nutzung kostet einen Haltbarkeitspunkt."
   ]
 }

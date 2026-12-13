@@ -14,19 +14,20 @@ type Recipe = (typeof recipes)[number];
 const db = new Map(entries.map((x) => [x.id, x]));
 const link = (e: Entry) => url(e.block ? "blocks" : "items") + "?id=" + e.id;
 const cats: Record<string, string[]> = {
-  lines: ["Lines", "Çizgiler"],
-  arrows: ["Arrows", "Oklar"],
-  symbols: ["Symbols", "Simgeler"],
-  letters: ["Letters", "Harfler"],
-  numbers: ["Numbers", "Sayılar"],
+  lines: ["Lines", "Çizgiler", "Linien"],
+  arrows: ["Arrows", "Oklar", "Pfeile"],
+  symbols: ["Symbols", "Simgeler", "Symbole"],
+  letters: ["Letters", "Harfler", "Buchstaben"],
+  numbers: ["Numbers", "Sayılar", "Zahlen"],
 };
 const methods: Record<string, string[]> = {
-  "minecraft:crafting_shaped": ["Shaped", "Şekilli"],
-  "minecraft:crafting_shapeless": ["Shapeless", "Şekilsiz"],
-  "minecraft:stonecutting": ["Stonecutter", "Taş kesici"],
+  "minecraft:crafting_shaped": ["Shaped", "Şekilli", "Geformt"],
+  "minecraft:crafting_shapeless": ["Shapeless", "Şekilsiz", "Formlos"],
+  "minecraft:stonecutting": ["Stonecutter", "Taş kesici", "Steinschneider"],
   "trafficengine:damageable_item_recipe": [
     "Special · hammer loses 1 durability",
     "Özel · çekicin dayanıklılığı 1 azalır",
+    "Spezialrezept · Hammer verliert 1 Haltbarkeit",
   ],
 };
 function RecipeGrid({ r }: { r: Recipe }) {
@@ -40,7 +41,7 @@ function RecipeGrid({ r }: { r: Recipe }) {
         {ids.filter(Boolean).map((id) => {
           const e = db.get(id.replace("trafficengine:", ""));
           const label = id.startsWith("#")
-            ? (l ? "Malzeme grubu" : "Ingredient group") +
+            ? ["Ingredient group", "Malzeme grubu", "Materialgruppe"][l] +
               " · " +
               name(id, l).slice(2) +
               " · " +
@@ -78,7 +79,7 @@ function RecipeGrid({ r }: { r: Recipe }) {
                 fabric: "Fabric",
                 forge: "Forge",
                 neoforge: "NeoForge",
-                common: l ? "Ortak" : "Shared",
+                common: ["Shared", "Ortak", "Loaderübergreifend"][l],
               })[x],
           )
           .join(" · ")}
@@ -141,16 +142,21 @@ function RecordView({ e }: { e: Entry }) {
         )}
         <div>
           <h2>{e.name[l]}</h2>
-          {e.name[1 - l]}
+          {e.name[l === 0 ? 1 : 0]}
           <br />
           <code>trafficengine:{e.id}</code>
         </div>
       </div>
       <p>
         <Link to={url(e.group)}>{titles[e.group][l]} →</Link>{" "}
-        {red && " · " + (l ? "Kızıltaş" : "Redstone")}{" "}
+        {red && " · " + ["Redstone", "Kızıltaş", "Redstone"][l]}{" "}
         {e.color &&
-          " · " + (l ? "Renkli blok kaydı" : "Color-enabled registry")}
+          " · " +
+            [
+              "Color-enabled registry",
+              "Renkli blok kaydı",
+              "Einfärbbarer Block",
+            ][l]}
       </p>
       <p>
         {
@@ -167,7 +173,13 @@ function RecordView({ e }: { e: Entry }) {
         </div>
       ) : (
         <p>
-          {l ? "Kaynakta tarif bulunamadı." : "No recipe found in the source."}
+          {
+            [
+              "No recipe found in the source.",
+              "Kaynakta tarif bulunamadı.",
+              "Kein Rezept im Quellcode gefunden.",
+            ][l]
+          }
         </p>
       )}
       {all.some((r) =>
@@ -175,14 +187,20 @@ function RecordView({ e }: { e: Entry }) {
       ) && (
         <small className="tagNote">
           <b>#</b>{" "}
-          {l
-            ? "Bu yuvada aynı etikete sahip herhangi bir malzemeyi kullanabilirsin. Görsel bir örnektir."
-            : "Any item with the same tag fits this slot. The icon shows one example."}
+          {
+            [
+              "Any item with the same tag fits this slot. The icon shows one example.",
+              "Bu yuvada aynı etikete sahip herhangi bir malzemeyi kullanabilirsin. Görsel bir örnektir.",
+              "Jeder Gegenstand aus derselben Materialgruppe passt hier. Das Symbol zeigt ein Beispiel.",
+            ][l]
+          }
         </small>
       )}
       {related.length > 0 && (
         <details>
-          <summary>{l ? "İlgili kayıtlar" : "Related entries"}</summary>
+          <summary>
+            {["Related entries", "İlgili kayıtlar", "Verwandte Einträge"][l]}
+          </summary>
           {related.map((x) => (
             <Link className="related" key={x.id} to={link(x)}>
               {x.name[l]}
@@ -197,66 +215,82 @@ const descriptions: Record<string, string[]> = {
   roads: [
     "Compare the matching road surface and slope before extending a section.",
     "Uzatmadan önce uyumlu yol yüzeyini ve eğimi karşılaştır.",
+    "Vergleiche den Belag und die passende Schräge, bevor du die Strecke verlängerst.",
   ],
   shelter: [
     "Align modules along the sidewalk. Use a wrench on shared glass seams.",
     "Modülleri kaldırımla hizala. Cam birleşimlerinde anahtar kullan.",
+    "Richte die Module am Gehweg aus. Verwende den Schraubenschlüssel an gemeinsamen Glaskanten.",
   ],
   controller: [
     "Program the controller with a wrench and connect devices using the Linker.",
     "Kontrolcüyü anahtarla programla ve bağlayıcıyla cihazları bağla.",
+    "Programmiere die Steuerung mit dem Schraubenschlüssel und verbinde Geräte mit dem Verbindungswerkzeug.",
   ],
   signals: [
     "Use a wrench on the desired face for symbols, timer and control mode.",
     "Simge, sayaç ve kontrol modu için ilgili yüzde anahtar kullan.",
+    "Öffne Symbole, Timer und Modus mit dem Schraubenschlüssel an der gewünschten Seite.",
   ],
   warning: [
     "Use a wrench to edit color, steps and activation.",
     "Renk, adımlar ve tetikleme için anahtar kullan.",
+    "Stelle Farbe, Schritte und Auslöser mit dem Schraubenschlüssel ein.",
   ],
   lamps: [
     "Apply a schedule with the Street Lamp Configuration Card.",
     "Sokak lambası yapılandırma kartıyla program uygula.",
+    "Übertrage Schaltzeiten mit der Konfigurationskarte auf die Lampe.",
   ],
   blueprint: [
     "Right-click opposite corners to capture a structure, then air for layout.",
     "Yapı için karşı köşelere, düzen için havaya sağ tıkla.",
+    "Rechtsklicke gegenüberliegende Ecken und dann in die Luft, um den Aufbau zu planen.",
   ],
   poles: [
     "Leave room for the support and any overhead attachments.",
     "Destek ve üst donanımlar için boşluk bırak.",
+    "Lass Platz für den Träger und angehängte Bauteile.",
   ],
   direction: [
     "Choose a readable size and check the sign from both approaches.",
     "Okunaklı boyut seç ve tabelayı iki yönden kontrol et.",
+    "Wähle eine lesbare Größe und prüfe das Schild von beiden Zufahrten aus.",
   ],
   displays: [
     "Open the device with a wrench to check its output.",
     "Çıktıyı kontrol etmek için cihazı anahtarla aç.",
+    "Öffne das Gerät mit einem Schraubenschlüssel und prüfe seine Anzeige.",
   ],
   signs: [
     "Use the Pattern Catalogue to transfer a design from the workbench.",
     "Tasarımı çalışma masasından desen kataloğuyla aktar.",
+    "Übertrage einen Entwurf aus der Werkbank mit dem Musterkatalog.",
   ],
   brush: [
     "Use dye on a placed bucket, then load the brush.",
     "Yerleştirilmiş kovaya boya ekleyip fırçayı doldur.",
+    "Färbe den aufgestellten Eimer und fülle dann den Pinsel.",
   ],
   construction: [
     "Pick both endpoints, then right-click air to check width and materials.",
     "İki ucu seç ve genişlikle malzemeleri görmek için havaya sağ tıkla.",
+    "Wähle beide Endpunkte und rechtsklicke in die Luft, um Breite und Material zu prüfen.",
   ],
   access: [
     "Check the clearance of moving parts before operating the barrier.",
     "Bariyeri çalıştırmadan hareketli parçaların alanını kontrol et.",
+    "Prüfe vor der Bedienung den Freiraum beweglicher Teile.",
   ],
   tools: [
     "Use the wrench on devices and the hammer in asphalt recipes.",
     "Cihazlarda anahtarı, asfalt tariflerinde çekici kullan.",
+    "Benutze den Schraubenschlüssel an Geräten und den Hammer in Asphaltrezepten.",
   ],
   street: [
     "Check alignment at the edge of the lane before repeating a section.",
     "Bölümü tekrarlamadan şerit kenarındaki hizayı kontrol et.",
+    "Prüfe die Ausrichtung am Fahrbahnrand, bevor du den Abschnitt wiederholst.",
   ],
 };
 const recipeIds = new Set(recipes.map((r) => r.result));
@@ -302,7 +336,11 @@ export default function Catalogue({ mode }: { mode: string }) {
             ? p.i === Number(q.replace("#", ""))
             : p.search.includes(needle)),
       );
-  const label = l ? "Ad veya kimlik ara" : "Search by name or ID";
+  const label = [
+    "Search by name or ID",
+    "Ad veya kimlik ara",
+    "Nach Name oder ID suchen",
+  ][l];
   return (
     <div>
       {selected && !gallery && (
@@ -320,11 +358,13 @@ export default function Catalogue({ mode }: { mode: string }) {
           onChange={(e) => set(e.target.value)}
         />
         <select
-          aria-label={l ? "Kategori" : "Category"}
+          aria-label={["Category", "Kategori", "Kategorie"][l]}
           value={group}
           onChange={(e) => choose(e.target.value)}
         >
-          <option value="">{l ? "Tüm kategoriler" : "All categories"}</option>
+          <option value="">
+            {["All categories", "Tüm kategoriler", "Alle Kategorien"][l]}
+          </option>
           {(gallery
             ? Object.keys(cats)
             : Array.from(new Set(list.map((e) => e.group)))
@@ -339,7 +379,7 @@ export default function Catalogue({ mode }: { mode: string }) {
       {gallery && (
         <dialog className="patternZoom" ref={modal}>
           <button className="closeZoom" onClick={() => modal.current?.close()}>
-            {l ? "Kapat" : "Close"} ×
+            {["Close", "Kapat", "Schließen"][l]} ×
           </button>
           <img ref={preview} alt="" />
         </dialog>

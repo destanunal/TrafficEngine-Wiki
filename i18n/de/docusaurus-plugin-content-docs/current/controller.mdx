@@ -1,0 +1,20 @@
+---
+title: "Ampelsteuerung und Verbindungswerkzeug"
+---
+
+import Kit, {Figure} from "@site/src/components/Kit"
+
+<Kit ids="traffic_light_controller traffic_light_linker wrench traffic_light"/>
+
+<Figure file="controller" alt="Einstellungen der Ampelsteuerung"/>
+
+## Fahrtrichtungen anlegen
+Rechtsklicke die Steuerung mit dem Schraubenschlüssel, ohne zu schleichen. Öffne den Ampelzeitplan. Lege bei automatischer Zeitberechnung eine Richtung pro Fahrbewegung mit Konflikt an. Teste ID 1 mit 12 Sekunden Grün und ID 2 mit 8 Sekunden. Verwende eindeutige IDs von 1 bis 100 und bestätige.
+
+## Ampeln verbinden
+1. Öffne jede Fahrzeugampel mit dem Schraubenschlüssel. Wähle als Steuerungsart die Ampelsteuerung, trage die passende Richtungs-ID ein und bestätige.
+2. Halte das Verbindungswerkzeug. Schleichen + Mausrad wechselt zwischen Verbinden und Trennen. Umschalt + Rechtsklick in die Luft löscht bei „Verbinden“ die gespeicherte Quelle.
+3. Rechtsklicke zuerst die Steuerung und dann die gewünschte Ampelseite. Prüfe die Bestätigung und wiederhole den zweiten Klick für jede Ampel. Beide Enden müssen in derselben Dimension geladen sein.
+
+## Veraltete Verbindungen prüfen
+Beim Löschen der gespeicherten Quelle wird nur das Werkzeug zurückgesetzt. Um eine Verbindung zu entfernen, wähle „Trennen“ und benutze die zugehörige Quelle am Ziel. Schalte zum Neuverbinden wieder auf „Verbinden“. Prüfe die [Phasen](./timing.mdx) zwei volle Zyklen lang.

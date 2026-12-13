@@ -1,0 +1,20 @@
+---
+title: "Ampelphasen und Zeitpläne"
+---
+
+import Kit, {Figure} from "@site/src/components/Kit"
+
+<Kit ids="traffic_light_controller traffic_light"/>
+
+<Figure file="schedule" alt="Automatische Zeitberechnung für Richtung 2"/>
+
+## Ablauf der Steuerung
+Im Zeitplan entspricht jede Zeile einer Richtung im Kreuzungsablauf. Verschiebe die Einträge nach oben oder unten. Vergib dieselbe ID nur an Zufahrten, die gleichzeitig fahren dürfen. Gib einer kreuzenden Abbiegebewegung eine eigene Zeile.
+
+Der Automatikmodus berechnet die Rotzeit. Im manuellen Modus müssen Grün- und Rotzeit positiv und ihre Summe in jeder Zeile gleich sein. Beginne mit den automatischen Werten. Verlängerst du Grün um zwei Sekunden, verkürze Rot in derselben Zeile um zwei. Schlägt die Prüfung fehl, verlängere den gemeinsamen Zyklus.
+
+## Übergänge
+Stelle die Gelbdauer ein und wähle Rot + Gelb, Gelb oder Keiner für den Übergang vor Grün. Blinken am Ende kündigt das Ende von Grün an. Prüfe beide Übergänge aus Fahrersicht.
+
+## Eigene Phasen
+Wähle für eine einzelne Ampel unter „Steuerung“ einen eigenen Zeitplan. Lege Einträge mit Farbe und Dauer an und kontrolliere die Reihenfolge. Teste Rot für 8, Grün für 6 und Gelb für 2 Sekunden. Prüfe die Wiederholung vor einem externen Auslöser. Unabhängige Abläufe können zeitversetzt beginnen. Nutze zur Synchronisation eine gemeinsame [Steuerung](./controller.mdx).

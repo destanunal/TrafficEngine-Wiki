@@ -103,19 +103,10 @@ try {
     );
     assert.equal(await page.locator('article a[href*="/issues"]').count(), 0);
     await el("article .communityInvite img").evaluate((img) => img.decode());
-    const pathToDoc = tr
-      ? "i18n/tr/docusaurus-plugin-content-docs/current"
-      : "docs";
-    await el(
-      'a[href="https://github.com/destanunal/TrafficEngine-Wiki/edit/main/' +
-        pathToDoc +
-        '/community.mdx"]',
-    ).waitFor();
+    assert.equal(await page.locator(".theme-doc-footer a").count(), 0);
     for (const width of [320, 1430]) {
       await page.setViewportSize({ width, height: 950 });
       const card = await el(".communityInvite img").boundingBox();
-      const editLink = await el(".theme-doc-footer a").boundingBox();
-      assert(editLink.height < 40 && editLink.x + editLink.width <= width);
       const list = await page.locator("article ol").last().boundingBox();
       assert(
         card.width <= 240 &&
@@ -220,6 +211,37 @@ try {
     await page.setViewportSize({ width: 1430, height: 950 });
     console.log(lang || "en", "flows OK");
   }
+  await go("de/");
+  assert.match(await el("h1").innerText(), /Baue deine Stadt/);
+  const search = el(".big input");
+  await search.fill("Kreisverkehr");
+  await el('.big .results a[href*="/de/docs/roundabout/"]').waitFor();
+  await go("de/docs/recipes/?id=house_number_sign");
+  assert.match(await el(".tagNote").innerText(), /Materialgruppe/);
+  assert.match(await el(".record h2").innerText(), /Hausnummer/);
+  assert.equal(await page.locator(".theme-doc-footer a").count(), 0);
+  for (const [brand, label] of [
+    ["GitHub", "GitHub"],
+    ["Discord", "Discord"],
+  ]) {
+    const button = el(".navbar .brand" + brand);
+    assert.match(await button.innerText(), new RegExp(label));
+    assert.match(
+      await button.evaluate((a) => getComputedStyle(a, "::before").maskImage),
+      /(?:\.svg|data:image\/svg\+xml)/,
+    );
+  }
+  await go("de/docs/construction/");
+  assert.match(await el(".caption").innerText(), /Endpunkte/);
+  await go("tr/admin/");
+  assert.equal(
+    await el('meta[name="robots"]').getAttribute("content"),
+    "noindex, nofollow",
+  );
+  assert.equal(
+    await el('.wikiAdmin a[href^="https://github.dev/"]').getAttribute("href"),
+    "https://github.dev/destanunal/TrafficEngine-Wiki",
+  );
   assert.deepEqual(errors, []);
   console.log("No console or HTTP errors");
 } finally {

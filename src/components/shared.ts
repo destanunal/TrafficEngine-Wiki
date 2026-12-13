@@ -5,7 +5,8 @@ export const titles: Record<string, string[]> = Object.assign(
   ...groups.map((g) => g.pages),
 );
 export function useLang() {
-  return useDocusaurusContext().i18n.currentLocale === "tr" ? 1 : 0;
+  const locale = useDocusaurusContext().i18n.currentLocale;
+  return locale === "de" ? 2 : locale === "tr" ? 1 : 0;
 }
 export function norm(s: string) {
   return s
