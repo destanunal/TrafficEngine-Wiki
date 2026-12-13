@@ -11,6 +11,70 @@ import catalog from "../data/catalog.json";
 const { entries, recipes, patterns } = catalog;
 type Entry = (typeof entries)[number];
 type Recipe = (typeof recipes)[number];
+type RecipeCard = Recipe & { ingredientIds: Map<string, Set<string>> };
+
+// These loader tags document the same material groups. Keep the original IDs
+// in the slot tooltip because a player's data packs determine tag membership.
+const sharedIngredientTags = new Set([
+  "dusts/glowstone",
+  "dusts/redstone",
+  "dyes/red",
+  "feathers",
+  "glass_panes/colorless",
+  "glass_panes/green",
+  "glass_panes/red",
+  "glass_panes/yellow",
+  "gravels",
+  "sands",
+  "ingots/copper",
+  "ingots/gold",
+  "ingots/iron",
+  "nuggets/gold",
+  "nuggets/iron",
+  "rods/wooden",
+]);
+function ingredientKey(id: string) {
+  const match = /^#(c|forge):(.+)$/.exec(id);
+  if (!match) return id;
+  const [, namespace, rawTag] = match;
+  const tag =
+    namespace === "forge" && (rawTag === "gravel" || rawTag === "sand")
+      ? rawTag + "s"
+      : rawTag;
+  return sharedIngredientTags.has(tag) ? "#c:" + tag : id;
+}
+
+const recipeGroups = new Map<string, RecipeCard>();
+for (const r of recipes) {
+  const slots = r.grid.map((slot) =>
+    Array.from(new Set(slot.map(ingredientKey))).sort(),
+  );
+  if (r.type === "minecraft:crafting_shapeless") {
+    slots.sort((a, b) => JSON.stringify(a).localeCompare(JSON.stringify(b)));
+  }
+  const key = JSON.stringify([r.type, r.result, r.count, slots]);
+  let card = recipeGroups.get(key);
+  if (!card) {
+    card = { ...r, loaders: [], ingredientIds: new Map() };
+    recipeGroups.set(key, card);
+  }
+  for (const loader of r.loaders) {
+    if (!card.loaders.includes(loader)) card.loaders.push(loader);
+  }
+  for (const id of r.grid.flat().filter(Boolean)) {
+    const normalized = ingredientKey(id);
+    const ids = card.ingredientIds.get(normalized) ?? new Set<string>();
+    ids.add(id);
+    card.ingredientIds.set(normalized, ids);
+  }
+}
+const cardsByResult = new Map<string, RecipeCard[]>();
+for (const card of recipeGroups.values()) {
+  const list = cardsByResult.get(card.result) ?? [];
+  list.push(card);
+  cardsByResult.set(card.result, list);
+}
+
 const db = new Map(entries.map((x) => [x.id, x]));
 const link = (e: Entry) => url(e.block ? "blocks" : "items") + "?id=" + e.id;
 const cats: Record<string, string[]> = {
@@ -30,7 +94,7 @@ const methods: Record<string, string[]> = {
     "Spezialrezept · Hammer verliert 1 Haltbarkeit",
   ],
 };
-function RecipeGrid({ r }: { r: Recipe }) {
+function RecipeGrid({ r }: { r: RecipeCard }) {
   const l = useLang(),
     root = useBaseUrl("/icons/"),
     stone = r.type === "minecraft:stonecutting";
@@ -40,12 +104,13 @@ function RecipeGrid({ r }: { r: Recipe }) {
       <div className="slot" key={index}>
         {ids.filter(Boolean).map((id) => {
           const e = db.get(id.replace("trafficengine:", ""));
+          const exactIds = r.ingredientIds.get(ingredientKey(id));
           const label = id.startsWith("#")
             ? ["Ingredient group", "Malzeme grubu", "Materialgruppe"][l] +
               " · " +
               name(id, l).slice(2) +
               " · " +
-              id
+              (exactIds ? Array.from(exactIds).join(" / ") : id)
             : (e ? e.name[l] : name(id, l)) + " · " + id;
           const props = {
             title: label,
@@ -70,20 +135,22 @@ function RecipeGrid({ r }: { r: Recipe }) {
   }
   return (
     <section className="craft">
-      <b>{methods[r.type][l]}</b>{" "}
-      <small>
-        {r.loaders
-          .map(
-            (x) =>
-              ({
-                fabric: "Fabric",
-                forge: "Forge",
-                neoforge: "NeoForge",
-                common: ["Shared", "Ortak", "Loaderübergreifend"][l],
-              })[x],
-          )
-          .join(" · ")}
-      </small>
+      <div className="craftHeader">
+        <b>{methods[r.type][l]}</b>
+        {!r.loaders.includes("common") && r.loaders.length < 3 && (
+          <div className="loaderBadges">
+            {r.loaders.map((loader) => (
+              <span key={loader}>
+                {
+                  { fabric: "Fabric", forge: "Forge", neoforge: "NeoForge" }[
+                    loader
+                  ]
+                }
+              </span>
+            ))}
+          </div>
+        )}
+      </div>
       <div className="bench">
         <div className={"grid9 " + (stone ? "one" : "")}>
           {Array.from({ length: stone ? 1 : 9 }, (_, i) =>
@@ -106,7 +173,7 @@ function RecordView({ e }: { e: Entry }) {
   const l = useLang(),
     root = useBaseUrl("/icons/"),
     dialog = useRef<HTMLDialogElement>(null);
-  const all = recipes.filter((r) => r.result === e.id);
+  const all = cardsByResult.get(e.id) ?? [];
   const related = entries.filter(
     (x) => x.group === e.group && x !== e && !x.helper,
   );

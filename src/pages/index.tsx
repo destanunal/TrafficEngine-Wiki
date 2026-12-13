@@ -187,32 +187,49 @@ export default function Home() {
               <h2>
                 {t("New in", "Yenilikler", "Neu in")} v{release.version}
               </h2>
-              <article>
-                <img
-                  width="92"
-                  loading="lazy"
-                  src={root + "icons/bus_shelter_bench.png"}
-                  alt=""
-                />
-                <Link to={url("shelter")}>{titles.shelter[l]} →</Link>
-                <p>
-                  {t(
-                    "Combine glass walls, paired sliding doors and extendable benches under a modular roof.",
-                    "Cam duvarları, çift sürgülü kapıları ve uzatılabilir bankları modüler bir çatı altında birleştir.",
-                    "Kombiniere Glaswände, gekoppelte Schiebetüren und erweiterbare Sitzbänke unter einem modularen Dach.",
-                  )}
-                </p>
-                <Link to={url("brush")}>
-                  {t("Road painting", "Yol boyama", "Straßenmarkierungen")} →
-                </Link>
-                <p>
-                  {t(
-                    "Copy custom markings, paint over solid colors and try two new side T connections.",
-                    "Özel çizgileri kopyala, düz renk üzerine boya ve iki yeni yan T bağlantısını dene.",
-                    "Kopiere eigene Markierungen, übermale einfarbige Flächen und probiere zwei neue seitliche T-Verbindungen aus.",
-                  )}
-                </p>
-                <Link to={url("patterns")}>{titles.patterns[l]} →</Link>
+              <article className="releaseHighlights">
+                <div className="highlight">
+                  <img
+                    width="58"
+                    height="58"
+                    loading="lazy"
+                    src={root + "icons/bus_shelter_bench.png"}
+                    alt=""
+                  />
+                  <div>
+                    <Link to={url("shelter")}>{titles.shelter[l]} →</Link>
+                    <p>
+                      {t(
+                        "Combine glass walls, paired sliding doors and extendable benches under a modular roof.",
+                        "Cam duvarları, çift sürgülü kapıları ve uzatılabilir bankları modüler bir çatı altında birleştir.",
+                        "Kombiniere Glaswände, gekoppelte Schiebetüren und erweiterbare Sitzbänke unter einem modularen Dach.",
+                      )}
+                    </p>
+                  </div>
+                </div>
+                <div className="highlight">
+                  <img
+                    src={root + "icons/paint_brush.png"}
+                    width="58"
+                    height="58"
+                    loading="lazy"
+                    alt=""
+                  />
+                  <div>
+                    <Link to={url("brush")}>
+                      {t("Road painting", "Yol boyama", "Straßenmarkierungen")}{" "}
+                      →
+                    </Link>
+                    <p>
+                      {t(
+                        "Copy custom markings, paint over solid colors and try two new side T connections.",
+                        "Özel çizgileri kopyala, düz renk üzerine boya ve iki yeni yan T bağlantısını dene.",
+                        "Kopiere eigene Markierungen, übermale einfarbige Flächen und probiere zwei neue seitliche T-Verbindungen aus.",
+                      )}
+                    </p>
+                    <Link to={url("patterns")}>{titles.patterns[l]} →</Link>
+                  </div>
+                </div>
               </article>
             </section>
           </div>

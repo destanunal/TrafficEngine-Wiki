@@ -121,7 +121,20 @@ try {
       await el(".tagNote").innerText(),
       tr ? /aynı etikete/ : /same tag/,
     );
+    assert.equal(await page.locator(".record .craft").count(), 2);
+    assert.equal(
+      await page
+        .locator(".record .craft")
+        .nth(1)
+        .locator(".loaderBadges span")
+        .count(),
+      2,
+    );
     await el(".grid9 button[title*='nuggets/iron']").click();
+    assert.match(
+      await page.locator(".readout").nth(1).innerText(),
+      /#forge:nuggets\/iron/,
+    );
     assert.match(
       await page.locator(".readout").nth(1).innerText(),
       /#c:nuggets\/iron/,
@@ -144,7 +157,7 @@ try {
     }
     await snap(tr ? "bank" : "bench");
     await go(lang + "docs/recipes/?id=asphalt");
-    assert.equal(await page.locator(".grid9").count(), 3);
+    assert.equal(await page.locator(".grid9").count(), 2);
     assert.equal(
       await page.locator(".grid9").first().locator(".slot").count(),
       9,
