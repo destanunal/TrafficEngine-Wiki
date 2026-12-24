@@ -185,7 +185,7 @@ export default function Home() {
             </section>
             <section>
               <h2>
-                {t("New in", "Yenilikler", "Neu in")} v{release.version}
+                {t("New in", "Yenilikler", "Neu in")} v2.6.1
               </h2>
               <article className="releaseHighlights">
                 <div className="highlight">
@@ -200,34 +200,33 @@ export default function Home() {
                     <Link to={url("shelter")}>{titles.shelter[l]} →</Link>
                     <p>
                       {t(
-                        "Combine glass walls, paired sliding doors and extendable benches under a modular roof.",
-                        "Cam duvarları, çift sürgülü kapıları ve uzatılabilir bankları modüler bir çatı altında birleştir.",
-                        "Kombiniere Glaswände, gekoppelte Schiebetüren und erweiterbare Sitzbänke unter einem modularen Dach.",
+                        "Sit on shelter benches, which now align correctly next to corner glass. Fixed flickering at glass corners, rendering from behind and stray outlines above the glass.",
+                        "Durak banklarına artık oturabilirsin. Banklar köşe camlarının yanında düzgün hizalanıyor. Köşelerdeki titreme, arkadan bakıldığında oluşan görüntü sorunları ve camın üstünde beliren seçim çizgileri düzeltildi.",
+                        "Auf den Sitzbänken kann man jetzt sitzen. Neben Eckscheiben richten sie sich korrekt aus. Flackern an Glasecken, Darstellungsfehler von hinten und überstehende Auswahlrahmen wurden behoben.",
                       )}
                     </p>
                   </div>
                 </div>
                 <div className="highlight">
                   <img
-                    src={root + "icons/paint_brush.png"}
+                    src={root + "icons/bus_shelter_door.png"}
                     width="58"
                     height="58"
                     loading="lazy"
                     alt=""
                   />
                   <div>
-                    <Link to={url("brush")}>
-                      {t("Road painting", "Yol boyama", "Straßenmarkierungen")}{" "}
+                    <Link to={url("bus-stop")}>
+                      {t("Sliding glass doors", "Sürgülü cam kapılar", "Glasschiebetüren")}{" "}
                       →
                     </Link>
                     <p>
                       {t(
-                        "Copy custom markings, paint over solid colors and try two new side T connections.",
-                        "Özel çizgileri kopyala, düz renk üzerine boya ve iki yeni yan T bağlantısını dene.",
-                        "Kopiere eigene Markierungen, übermale einfarbige Flächen und probiere zwei neue seitliche T-Verbindungen aus.",
+                        "Press the button to open the slightly taller doors smoothly from the center. The frames fit more closely, the tracks are slimmer, and the button glows green at rest and red while the doors move.",
+                        "Düğmeye basınca biraz daha yüksek olan kapılar ortadan akıcı biçimde iki yana açılıyor. Kasa daha sıkı oturuyor, raylar daha ince ve düğme beklerken yeşil, kapılar hareket ederken kırmızı yanıyor.",
+                        "Per Taster öffnen sich die etwas höheren Türen gleichmäßig von der Mitte aus. Die Rahmen schließen bündiger, die Schienen sind schlanker und der Taster leuchtet im Stillstand grün und während der Bewegung rot.",
                       )}
                     </p>
-                    <Link to={url("patterns")}>{titles.patterns[l]} →</Link>
                   </div>
                 </div>
               </article>
