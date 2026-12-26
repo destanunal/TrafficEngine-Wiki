@@ -5,7 +5,7 @@ const config: Config = {
     {
       tagName: "style",
       attributes: {},
-      innerHTML: ':root{--version:"v' + release.version + '"}',
+      innerHTML: ':root{--version:"v' + release.latestModVersion + '"}',
     },
   ],
   title: "Traffic Engine Wiki",
@@ -50,7 +50,7 @@ const config: Config = {
         {
           type: "html",
           position: "left",
-          value: '<span class="version">v' + release.version + "</span>",
+          value: '<span class="version">v' + release.latestModVersion + "</span>",
         },
         { to: "/docs/intro/", position: "left", label: "Guides" },
         { to: "/docs/blocks/", position: "left", label: "Catalogue" },
