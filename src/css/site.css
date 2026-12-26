@@ -960,110 +960,226 @@ dialog img {
   grid-template-columns: minmax(0, 340px);
 }
 
-.wikiAdmin {
-  max-width: 960px;
+.studio {
+  display: grid;
+  grid-template-columns: 264px minmax(0, 1fr);
+  gap: clamp(18px, 4vw, 58px);
+  max-width: 1280px;
+  width: 100%;
+  margin: 32px auto;
+  padding: 0 24px;
+  color: var(--ink);
 }
-.adminHeader,
-.adminAccount,
-.adminPublish {
+.studio aside,
+.studio footer,
+.studio .review > div,
+.studio .adminFields > div,
+.studio .adminPreview {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 18px;
+}
+.studio aside {
+  position: sticky;
+  top: 88px;
+  height: calc(100dvh - 114px);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.studio nav {
+  overflow: auto;
+  scrollbar-width: thin;
+}
+.studio small,
+.studio nav h3,
+.studio .adminFields label {
+  font-size: 0.76rem;
+  letter-spacing: 0.06em;
+  font-weight: 700;
+  color: var(--muted);
+}
+.studio small {
+  color: var(--ifm-color-primary);
+  font-family: monospace;
+}
+.studio h1,
+.studio h2,
+.studio p {
+  margin: 0;
+}
+.studio h1 {
+  font-size: clamp(1.55rem, 3vw, 2.1rem);
+  margin-top: 5px;
+}
+.studio aside h2 {
+  font-size: 1.18rem;
+}
+.studio aside span {
+  float: right;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+.studio nav h3 {
+  margin: 1.3rem 0 0.45rem;
+}
+.studio button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--muted);
+  font: inherit;
+  font-weight: 600;
+  font-size: 0.88rem;
+  padding: 8px 12px;
+  cursor: pointer;
+  border-radius: 7px;
+}
+.studio button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+.studio button:hover:not(:disabled),
+.studio button[aria-pressed="true"] {
+  background: color-mix(in srgb, var(--paint) 12%, transparent);
+  color: var(--ifm-color-primary);
+}
+.studio nav button {
+  width: 100%;
+  padding: 8px 5px;
+}
+.studio input:not([type="checkbox"]),
+.studio textarea {
+  width: 100%;
+  background: var(--ifm-background-color);
+  color: inherit;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  font: inherit;
+  padding: 9px 12px;
+}
+.studio textarea {
+  display: block;
+  resize: vertical;
+  field-sizing: content;
+  min-height: 3em;
+  background: transparent;
+  border-color: transparent;
+  padding: 5px 0;
+  margin-top: 6px;
+}
+.studio .heading textarea {
+  font-size: 1.18rem;
+  font-weight: 700;
+  min-height: 2em;
+}
+.studio .adminFields > div:focus-within {
+  border-color: var(--ifm-color-primary);
+}
+.studio textarea:focus {
+  outline: none;
+}
+.studio .adminFields button {
+  float: right;
+  padding: 2px 9px;
+  color: var(--ifm-color-primary);
+}
+.studio header,
+.studio .tools,
+.studio footer,
+.studio .tools > div {
   display: flex;
   align-items: center;
   justify-content: space-between;
   flex-wrap: wrap;
-  gap: 12px;
+  gap: 10px;
 }
-.adminHeader h1,
-.adminHeader h2 {
-  margin: 0;
+.studio .tools {
+  margin: 24px 0 16px;
 }
-.adminHeader p {
-  margin: 6px 0 0;
-  color: var(--muted);
-}
-.adminCard {
-  background: var(--ifm-background-surface-color);
+.studio .tools > div {
+  background: var(--panel);
   border: 1px solid var(--line);
-  border-radius: 8px;
-  margin: 18px 0;
-  padding: clamp(14px, 3vw, 24px);
+  border-radius: 9px;
+  padding: 4px;
+  gap: 0;
 }
-.adminCard label {
+.studio .review,
+.studio .adminFields,
+.studio .adminPreview {
   display: grid;
-  gap: 6px;
-  font-weight: 650;
-}
-.adminCard input,
-.adminCard select,
-.adminCard textarea {
-  width: 100%;
-  min-width: 0;
-  border: 1px solid var(--line);
-  border-radius: 5px;
-  background: var(--ifm-background-color);
-  color: var(--ink);
-  font: inherit;
-  font-weight: 400;
-  padding: 9px 11px;
-}
-.adminCard textarea {
-  resize: vertical;
-  line-height: 1.6;
-}
-.adminCard :is(input, textarea, select):focus-visible {
-  outline: 2px solid var(--ifm-color-primary);
-  outline-offset: 2px;
-}
-.adminCard form,
-.adminCard label[for="wiki-token"] {
-  margin-top: 1rem;
-}
-.adminPicker {
-  display: grid;
-  grid-template-columns: minmax(7rem, 0.5fr) minmax(10rem, 2fr) auto;
   gap: 12px;
-  align-items: end;
-}
-.adminTabs {
-  display: flex;
-  gap: 6px;
-}
-.adminTabs [aria-pressed="true"] {
-  border-color: var(--ifm-color-primary);
-}
-.adminFields,
-.adminPreview {
-  display: grid;
-  gap: 15px;
-  padding: 18px 0;
-}
-.adminPreview p {
-  white-space: pre-wrap;
   overflow-wrap: anywhere;
-  margin: 0;
 }
-.adminPreview h2 {
-  font-size: 1.25rem;
-  margin: 10px 0 0;
-}
-.adminLinkPreview {
-  color: var(--ifm-color-primary);
-  text-decoration: underline;
-}
-.adminPublish {
+.studio .review section + section {
   border-top: 1px solid var(--line);
-  padding-top: 16px;
+  margin-top: 16px;
+  padding-top: 10px;
 }
-.adminPublish > p,
-.adminHint {
+.studio .review section button {
+  color: var(--ifm-color-primary);
+  padding-left: 0;
+}
+.studio del,
+.studio .access p,
+.studio [role="status"] {
+  display: block;
   color: var(--muted);
-  margin: 8px 0;
+  font-size: 0.87rem;
+  margin: 6px 0;
 }
-.adminError {
+.studio .adminLinkPreview {
+  text-decoration: underline;
+  color: var(--ifm-color-primary);
+}
+.studio footer {
+  position: sticky;
+  bottom: 12px;
+  margin-top: 18px;
+  box-shadow: 0 8px 26px #0002;
+  font-size: 0.92rem;
+}
+.studio [role="alert"] {
+  width: 100%;
   color: var(--ifm-color-danger);
-  overflow-wrap: anywhere;
 }
-@media (max-width: 650px) {
-  .adminPicker {
-    grid-template-columns: minmax(0, 1fr);
+.studio input[type="checkbox"] {
+  accent-color: var(--paint);
+  vertical-align: middle;
+}
+.studio button.send,
+.studio button.send:hover:not(:disabled) {
+  background: var(--paint);
+  color: #171a1e;
+  min-height: 42px;
+  padding-inline: 18px;
+}
+@media (max-width: 850px) {
+  .studio {
+    display: block;
+    padding: 0 12px;
+    margin-top: 15px;
+  }
+  .studio aside {
+    position: static;
+    height: 228px;
+    margin-bottom: 20px;
+  }
+  .studio footer {
+    bottom: 0;
+    padding: 12px;
+  }
+  .studio button.send {
+    width: 100%;
+  }
+  .studio .tools button {
+    padding: 8px;
+  }
+  .studio nav h3 {
+    margin-top: 5px;
   }
 }

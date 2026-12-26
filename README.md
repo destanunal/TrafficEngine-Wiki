@@ -6,9 +6,10 @@ Official player documentation for Destan’s [Traffic Engine](https://github.com
 
 ## Tarayıcıdan düzenleme
 
-1. [Wiki yönetimini](https://destanunal.github.io/TrafficEngine-Wiki/tr/admin/) aç. GitHub’da yalnızca TrafficEngine-Wiki deposuna erişen bir fine-grained token oluştur ve Contents için Read and write ver.
-2. Anahtarla bağlandıktan sonra dili ve rehberi seç. Metni düzenle ve önizle.
-3. Değişikliği panelden onaylayarak main dalına gönder. [Actions](https://github.com/destanunal/TrafficEngine-Wiki/actions) üzerinden yayın durumunu takip et.
+1. Bu bilgisayarda **Wiki-Panel.cmd** dosyasına çift tıkla. Yerel panel yalnızca 127.0.0.1 üzerinde çalışır ve mevcut Git oturumuyla yayımlar. Konsolu açık tut. İlk kurulum için Node 24, Git, npm ci ve npm run build gerekir. Panel GitHub’daki güncel rehberleri okur ve çalışma dizinine dokunmadan yayımlar. Sonraki yerel geliştirme öncesinde git pull --ff-only ile güncelle.
+2. Başka bilgisayarda [web panelini](https://destanunal.github.io/TrafficEngine-Wiki/tr/admin/) kullanabilirsin. Taslak için giriş gerekmez. Yayında sadece TrafficEngine-Wiki için Contents → Read and write izni olan fine-grained GitHub anahtarı gerekir.
+3. Rehberi seç, Türkçe metni değiştir ve **Çevir ve incele** düğmesine bas. Masaüstü Chrome ilk kullanımda çeviri paketlerini indirir. Yalnızca değişen satırlar Türkçeden İngilizceye, ardından İngilizceden Almancaya çevrilir. Bağlantıların parantez içindeki adreslerini koru. Gerekirse dil sekmelerinden çeviriyi düzelt. Otomatik çeviriyi kapatıp tek bir dili de düzenleyebilirsin.
+4. **Yayını Onayla** ile rehberi tek işlemde gönder. Taslaklar kullandığın tarayıcıda saklanır. [Actions](https://github.com/destanunal/TrafficEngine-Wiki/actions) üzerinden yayını takip et. Aynı rehber başka yerde değiştiyse panel üzerine yazmaz. Yerel kayıt testi için node scripts/test-panel.mjs komutunu panel kapalıyken çalıştır.
 
 [İngilizce rehberler](docs) · [Türkçe rehberler](i18n/tr/docusaurus-plugin-content-docs/current) · [Almanca rehberler](i18n/de/docusaurus-plugin-content-docs/current) · [Ana sayfa](src/pages/index.tsx) · [Renkler ve boyutlar](src/css/site.css) · [Blok açıklamaları](src/components/notes.json)
 

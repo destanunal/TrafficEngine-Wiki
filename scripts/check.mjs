@@ -10,6 +10,7 @@ assert.equal(new Set(data.entries.map((e) => e.id)).size, data.entries.length);
 const locales = ["en", "tr", "de"];
 const indexes = locales.map(() => []),
   hashes = {};
+fs.mkdirSync("static/editor", { recursive: true });
 for (const [id, names] of Object.entries(titles)) {
   const texts = locales.map((locale) => {
     const dir =
@@ -18,6 +19,10 @@ for (const [id, names] of Object.entries(titles)) {
         : "i18n/" + locale + "/docusaurus-plugin-content-docs/current";
     return read(dir + "/" + id + ".mdx");
   });
+  fs.writeFileSync(
+    "static/editor/" + id + ".json",
+    JSON.stringify([texts[1], texts[0], texts[2]]),
+  );
   for (const translated of texts.slice(1))
     assert.equal(
       translated.match(/^## /gm)?.length,

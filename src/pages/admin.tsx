@@ -1,374 +1,496 @@
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import Layout from "@theme/Layout";
 import Head from "@docusaurus/Head";
 import useBaseUrl from "@docusaurus/useBaseUrl";
 import groups from "../../navigation.json";
 import {
-  blockKind,
-  identify,
+  parse,
+  render,
   locales,
-  readGuide,
+  translateChanges,
+  publish,
   repository,
-  saveGuide,
-  splitGuide,
-  validateBlocks,
 } from "../components/wikiAdmin";
-import type { Guide } from "../components/wikiAdmin";
+import release from "../../release.json";
 
-const languageIndex = { en: 0, tr: 1, de: 2 } as const;
-const repoUrl = "https://github.com/" + repository;
 const pages: Record<string, string[]> = Object.assign(
   {},
-  ...groups.map((group) => group.pages),
+  ...groups.map((g) => g.pages),
 );
-
-function Preview({ blocks }: { blocks: string[] }) {
-  return (
-    <div className="adminPreview">
-      {blocks.map((block, i) => {
-        if (blockKind(block) === "heading")
-          return <h2 key={i}>{block.trim().slice(3)}</h2>;
-        if (blockKind(block) !== "text") return null;
-        return (
-          <p key={i}>
-            {block
-              .split(/(\*\*[^*]+\*\*|`[^`]+`|\[[^\]]+\]\([^)]+\))/g)
-              .map((part, j) => {
-                if (part.startsWith("**") && part.endsWith("**"))
-                  return <strong key={j}>{part.slice(2, -2)}</strong>;
-                if (part.startsWith("`") && part.endsWith("`"))
-                  return <code key={j}>{part.slice(1, -1)}</code>;
-                const link = /^\[([^\]]+)\]\([^)]+\)$/.exec(part);
-                return link ? (
-                  <span key={j} className="adminLinkPreview">
-                    {link[1]}
-                  </span>
-                ) : (
-                  part
-                );
-              })}
-          </p>
-        );
-      })}
-    </div>
-  );
+const labels = [1, 0, 2];
+const values = (sources: string[]) =>
+  sources.map((s) => parse(s).map((f) => f.value));
+const key = (id: string) => "wiki-draft:" + id;
+function formatted(text: string) {
+  return text
+    .split(/(\*\*[^*]+\*\*|`[^`]+`|\[[^\]]+\]\([^)]+\))/g)
+    .map((part, i) =>
+      i % 2 === 0 ? (
+        part
+      ) : part.startsWith("[") ? (
+        <span key={i} className="adminLinkPreview">
+          {part.slice(1, part.indexOf("]"))}
+        </span>
+      ) : part.startsWith("*") ? (
+        <strong key={i}>{part.slice(2, -2)}</strong>
+      ) : (
+        <code key={i}>{part.slice(1, -1)}</code>
+      ),
+    );
 }
-
 export default function Admin() {
-  const [token, setToken] = useState("");
-  const [account, setAccount] = useState("");
-  const [language, setLanguage] = useState(0);
-  const [page, setPage] = useState("intro");
-  const [guide, setGuide] = useState<Guide>();
-  const [blocks, setBlocks] = useState<string[]>([]);
-  const [preview, setPreview] = useState(false);
-  const [busy, setBusy] = useState(false);
-  const [error, setError] = useState("");
-  const [commit, setCommit] = useState("");
-  const [confirmPublish, setConfirmPublish] = useState(false);
-  const locale = locales[language];
-  const index = languageIndex[locale.id];
-  const title = pages[page][index];
-  const root = useBaseUrl("/", { forcePrependBaseUrl: true });
-  const base = root.replace(/\/(tr|de)\/$/, "/");
-  const live =
-    base + (locale.id === "en" ? "" : locale.id + "/") + "docs/" + page + "/";
-  const dirty = !!guide && blocks.join("") !== guide.source;
-  const originalBlocks = guide ? splitGuide(guide.source) : [];
-
-  async function run(action: () => Promise<void>) {
-    setError("");
-    setBusy(true);
+  const base = useBaseUrl("/", { forcePrependBaseUrl: true }).replace(
+    /\/(tr|de)\/$/,
+    "/",
+  );
+  const [id, select] = useState("intro"),
+    [query, search] = useState(""),
+    [lang, switchLang] = useState(0);
+  const [source, setSource] = useState<string[]>([]),
+    [draft, setDraft] = useState<string[][]>([]);
+  const [view, show] = useState("edit"),
+    [busy, wait] = useState(""),
+    [error, warn] = useState(""),
+    [token, auth] = useState(""),
+    [saved, notify] = useState("");
+  const [local, setLocal] = useState(false),
+    [sync, setSync] = useState(true),
+    [cache, setCache] = useState<Record<string, string[]>>({});
+  const [translated, mark] = useState("");
+  const original = values(source);
+  const changed = draft.map(
+    (fields, l) => fields.filter((v, i) => v !== original[l][i]).length,
+  );
+  const dirty = changed.some(Boolean);
+  const need =
+    sync && changed[0] > 0 && translated !== JSON.stringify(draft[0]);
+  const fields = source.length ? parse(source[lang]) : [];
+  const visible = Object.keys(pages).filter((p) =>
+    pages[p]
+      .join(" ")
+      .toLocaleLowerCase("tr")
+      .includes(query.toLocaleLowerCase("tr")),
+  );
+  useEffect(() => {
+    const local =
+      location.hostname === "127.0.0.1" && location.search === "?local";
+    setLocal(local);
+    let active = true;
+    wait("Rehber açılıyor…");
+    warn("");
+    notify("");
+    show("edit");
+    setSource([]);
+    setDraft([]);
+    mark("");
+    async function load() {
+      const sources: string[] =
+        cache[id] ||
+        (await fetch(local ? "/guide/" + id : base + "editor/" + id + ".json", {
+          cache: "no-store",
+        }).then((r) => r.json()));
+      if (!active) return;
+      const parsed = sources.map(parse);
+      if (
+        parsed.length !== 3 ||
+        parsed.some(
+          (rows) =>
+            !rows.length ||
+            rows.length !== parsed[0].length ||
+            rows.some((r, i) => r.prefix !== parsed[0][i].prefix),
+        )
+      )
+        throw Error("Dil alanları eşleşmiyor.");
+      setSource(sources);
+      setDraft(values(sources));
+      const stored = localStorage.getItem(key(id));
+      if (stored) {
+        const data = JSON.parse(stored);
+        if (JSON.stringify(data.source) === JSON.stringify(sources)) {
+          setDraft(data.draft);
+          mark(data.translated);
+          notify("Taslak geri yüklendi.");
+        } else warn("Bu rehber değişmiş. Eski taslağı görmek için indir.");
+      }
+    }
+    load()
+      .catch((e) => active && warn(e.message))
+      .finally(() => active && wait(""));
+    return () => {
+      active = false;
+    };
+  }, [id, base]);
+  useEffect(() => {
+    if (!dirty) {
+      if (source.length) {
+        const existing = localStorage.getItem(key(id));
+        if (
+          existing &&
+          JSON.stringify(JSON.parse(existing).source) === JSON.stringify(source)
+        )
+          localStorage.removeItem(key(id));
+      }
+      return;
+    }
+    const save = () => {
+      try {
+        localStorage.setItem(
+          key(id),
+          JSON.stringify({ source, draft, translated }),
+        );
+      } catch {
+        warn("Tarayıcı taslağı saklayamadı.");
+      }
+    };
+    const timer = setTimeout(save, 350);
+    window.addEventListener("pagehide", save);
+    return () => {
+      clearTimeout(timer);
+      window.removeEventListener("pagehide", save);
+    };
+  }, [draft, translated, dirty, source, id]);
+  async function run(label: string, fn: () => Promise<void>) {
+    wait(label);
+    warn("");
+    notify("");
     try {
-      await action();
+      await fn();
     } catch (e) {
-      setError(e instanceof Error ? e.message : "İşlem tamamlanamadı.");
+      warn(e instanceof Error ? e.message : "İşlem tamamlanamadı.");
     } finally {
-      setBusy(false);
+      wait("");
     }
   }
-
-  function changeSelection(change: () => void) {
-    if (dirty && !window.confirm("Kaydedilmemiş değişiklikler silinsin mi?"))
-      return;
-    change();
-    setGuide(undefined);
-    setCommit("");
-    setError("");
-    setConfirmPublish(false);
+  function open(p: string) {
+    if (p === id) return;
+    if (dirty)
+      localStorage.setItem(
+        key(id),
+        JSON.stringify({ source, draft, translated }),
+      );
+    select(p);
+    switchLang(0);
+    window.scrollTo(0, 0);
   }
-
+  function review() {
+    void run(
+      "Çeviriler hazırlanıyor. İlk kullanımda Chrome dil paketlerini indirir…",
+      async () => {
+        source.forEach((s, l) => render(s, draft[l]));
+        if (need) {
+          if (
+            [1, 2].some((l) =>
+              draft[l].some(
+                (v, i) =>
+                  original[0][i] !== draft[0][i] && original[l][i] !== v,
+              ),
+            ) &&
+            !confirm(
+              "Değişen Türkçe satırların önceki çevirileri yenilensin mi?",
+            )
+          )
+            return;
+          const updated = await translateChanges(original, draft);
+          source.forEach((s, l) => render(s, updated[l]));
+          setDraft(updated);
+          mark(JSON.stringify(draft[0]));
+        }
+        show("review");
+        window.scrollTo(0, 0);
+      },
+    );
+  }
+  function send() {
+    void run("Yayına gönderiliyor…", async () => {
+      const next = source.map((s, l) => render(s, draft[l]));
+      if (local) {
+        const res = await fetch("/publish", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ id, source, draft }),
+        });
+        if (!res.ok) throw Error(await res.text());
+      } else await publish(id, source, next, token.trim());
+      setCache({ ...cache, [id]: next });
+      setSource(next);
+      setDraft(values(next));
+      mark("");
+      auth("");
+      localStorage.removeItem(key(id));
+      show("edit");
+      notify("Kaydedildi. GitHub Pages yayını sıraya alındı.");
+    });
+  }
   return (
-    <Layout title="Wiki yönetimi">
+    <Layout title="Wiki Yönetimi" noFooter>
       <Head>
         <meta name="robots" content="noindex, nofollow" />
       </Head>
-      <main className="wikiAdmin">
-        <header className="adminHeader">
-          <div>
-            <h1>Wiki Yönetimi</h1>
-            <p>Bir rehber aç, metnini düzenle ve doğrudan yayımla.</p>
-          </div>
-          <a
-            className="button button--secondary"
-            href={repoUrl + "/actions"}
-            target="_blank"
-            rel="noreferrer"
-          >
-            Yayınları Gör
-          </a>
-        </header>
-
-        {!account ? (
-          <form
-            className="adminCard"
-            onSubmit={(e) => {
-              e.preventDefault();
-              void run(async () => setAccount(await identify(token.trim())));
-            }}
-          >
-            <h2>GitHub ile Bağlan</h2>
-            <p>
-              GitHub’da <strong>TrafficEngine-Wiki</strong> deposuyla sınırlı
-              bir erişim anahtarı oluştur. <strong>Contents</strong> için{" "}
-              <strong>Read and write</strong> seç.
-            </p>
+      <main className="studio">
+        <aside>
+          <small>TRAFFIC ENGINE · v{release.version}</small>
+          <h2>
+            Rehberler <span>{visible.length}</span>
+          </h2>
+          <input
+            type="search"
+            aria-label="Rehber ara"
+            placeholder="Rehber ara…"
+            value={query}
+            onChange={(e) => search(e.target.value)}
+          />
+          <nav aria-label="Rehber seç">
+            {groups.map((g) => {
+              const ids = Object.keys(g.pages).filter((p) =>
+                visible.includes(p),
+              );
+              return ids.length ? (
+                <section key={g.label[1]}>
+                  <h3>{g.label[1]}</h3>
+                  {ids.map((p) => (
+                    <button
+                      key={p}
+                      aria-pressed={p === id}
+                      disabled={!!busy}
+                      onClick={() => open(p)}
+                    >
+                      {pages[p][1]}
+                    </button>
+                  ))}
+                </section>
+              ) : null;
+            })}
+            {!visible.length && <p>Rehber bulunamadı.</p>}
+          </nav>
+        </aside>
+        <article>
+          <header>
+            <div>
+              <small>WİKİ YÖNETİMİ</small>
+              <h1>{pages[id][labels[lang]]}</h1>
+            </div>
             <a
-              href="https://github.com/settings/personal-access-tokens/new"
               target="_blank"
               rel="noreferrer"
+              href={base + ["tr/", "", "de/"][lang] + "docs/" + id + "/"}
             >
-              GitHub’da Erişim Anahtarı Oluştur ↗
+              Sayfayı aç ↗
             </a>
-            <label htmlFor="wiki-token">GitHub erişim anahtarı</label>
-            <input
-              id="wiki-token"
-              type="password"
-              autoComplete="off"
-              spellCheck={false}
-              required
-              value={token}
-              onChange={(e) => setToken(e.target.value)}
-            />
-            <p className="adminHint">
-              Anahtar yalnızca bu sekmenin belleğinde tutulur ve GitHub API’sine
-              gönderilir.
-            </p>
-            <button className="button button--primary" disabled={busy}>
-              {busy ? "Bağlanıyor…" : "Bağlan"}
-            </button>
-          </form>
-        ) : (
-          <>
-            <div className="adminCard adminAccount">
-              <span>
-                GitHub hesabı <strong>{account}</strong>
-              </span>
+          </header>
+          <div className="tools">
+            <div>
+              {locales.map((l, i) => (
+                <button
+                  key={l.id}
+                  aria-pressed={lang === i}
+                  disabled={!!busy}
+                  onClick={() => {
+                    switchLang(i);
+                    if (view === "review") show("edit");
+                  }}
+                >
+                  {l.label}
+                  {changed[i] ? " •" : ""}
+                </button>
+              ))}
+            </div>
+            <div>
               <button
-                className="button button--secondary"
-                disabled={busy}
-                onClick={() =>
-                  changeSelection(() => {
-                    setAccount("");
-                    setToken("");
-                    setBlocks([]);
-                  })
-                }
+                aria-pressed={view === "edit"}
+                onClick={() => show("edit")}
               >
-                Bağlantıyı Kes
+                Düzenle
+              </button>
+              <button
+                aria-pressed={view === "preview"}
+                onClick={() => show("preview")}
+              >
+                Önizle
               </button>
             </div>
-            <div className="adminCard adminPicker">
-              <label>
-                Dil
-                <select
-                  value={language}
-                  disabled={busy}
-                  onChange={(e) =>
-                    changeSelection(() => setLanguage(Number(e.target.value)))
-                  }
-                >
-                  {locales.map((option, i) => (
-                    <option key={option.id} value={i}>
-                      {option.label}
-                    </option>
-                  ))}
-                </select>
-              </label>
-              <label>
-                Rehber
-                <select
-                  value={page}
-                  disabled={busy}
-                  onChange={(e) =>
-                    changeSelection(() => setPage(e.target.value))
-                  }
-                >
-                  {groups.map((group) => (
-                    <optgroup key={group.label[0]} label={group.label[index]}>
-                      {Object.entries(group.pages).map(([id, labels]) => (
-                        <option key={id} value={id}>
-                          {labels[index]}
-                        </option>
-                      ))}
-                    </optgroup>
-                  ))}
-                </select>
-              </label>
-              <button
-                className="button button--primary"
-                disabled={busy || !!guide}
-                onClick={() =>
-                  void run(async () => {
-                    const loaded = await readGuide(locale, page, token.trim());
-                    setGuide(loaded);
-                    setBlocks(splitGuide(loaded.source));
-                    setPreview(false);
-                  })
-                }
-              >
-                {busy && !guide ? "Yükleniyor…" : "Rehberi Aç"}
-              </button>
-            </div>
-          </>
-        )}
-
-        {guide && (
-          <section className="adminCard adminEditor" aria-label={title}>
-            <div className="adminHeader">
-              <div>
-                <h2>{title}</h2>
-                <a href={live} target="_blank" rel="noreferrer">
-                  Yayındaki Sayfayı Aç ↗
-                </a>
-              </div>
-              <div className="adminTabs">
-                <button
-                  className="button button--secondary"
-                  aria-pressed={!preview}
-                  onClick={() => setPreview(false)}
-                >
-                  Düzenle
-                </button>
-                <button
-                  className="button button--secondary"
-                  aria-pressed={preview}
-                  onClick={() => setPreview(true)}
-                >
-                  Önizle
-                </button>
-              </div>
-            </div>
-            {preview ? (
-              <Preview blocks={blocks} />
-            ) : (
-              <div className="adminFields">
-                {blocks.map((block, i) => {
-                  const kind = blockKind(originalBlocks[i]);
-                  if (kind === "fixed") return null;
-                  return (
-                    <label key={i} htmlFor={"block-" + i}>
-                      {kind === "heading" ? "Bölüm başlığı" : "Metin"}
-                      {kind === "heading" ? (
-                        <input
-                          id={"block-" + i}
-                          value={block.trim().slice(3)}
-                          disabled={busy}
-                          onChange={(e) => {
-                            setBlocks((current) =>
-                              current.map((value, j) =>
-                                i === j
-                                  ? value.replace(
-                                      /^(\s*## ).*$/m,
-                                      (_, prefix) => prefix + e.target.value,
-                                    )
-                                  : value,
-                              ),
-                            );
-                            setConfirmPublish(false);
-                          }}
-                        />
-                      ) : (
-                        <textarea
-                          id={"block-" + i}
-                          value={block}
-                          disabled={busy}
-                          rows={Math.max(
-                            3,
-                            Math.min(10, Math.ceil(block.length / 90)),
-                          )}
-                          onChange={(e) => {
-                            setBlocks((current) =>
-                              current.map((value, j) =>
-                                i === j ? e.target.value : value,
-                              ),
-                            );
-                            setConfirmPublish(false);
-                          }}
-                        />
-                      )}
-                    </label>
-                  );
-                })}
-              </div>
-            )}
-            <div className="adminPublish">
-              <div role="status">
-                {dirty
-                  ? "Kaydedilmemiş değişiklikler var."
-                  : "Rehber kaydı güncel."}
-                {commit && (
-                  <>
-                    {" "}
-                    <a href={commit} target="_blank" rel="noreferrer">
-                      GitHub kaydını gör
+          </div>
+          {view === "review" ? (
+            <section className="review">
+              <h2>Yayın öncesi kontrol</h2>
+              {draft[0].map((_, i) =>
+                draft.some((a, l) => a[i] !== original[l][i]) ? (
+                  <div key={i}>
+                    {draft.map((a, l) =>
+                      a[i] !== original[l][i] ? (
+                        <section key={l}>
+                          <button
+                            onClick={() => {
+                              switchLang(l);
+                              show("edit");
+                            }}
+                          >
+                            {locales[l].label} ✎
+                          </button>
+                          <del>{original[l][i]}</del>
+                          <p>{formatted(a[i])}</p>
+                        </section>
+                      ) : null,
+                    )}
+                  </div>
+                ) : null,
+              )}
+              {!local && (
+                <div className="access">
+                  <label>
+                    GitHub erişim anahtarı
+                    <input
+                      type="password"
+                      autoComplete="off"
+                      value={token}
+                      onChange={(e) => auth(e.target.value)}
+                    />
+                  </label>
+                  <p>
+                    Yayın için yalnızca TrafficEngine-Wiki deposuna{" "}
+                    <b>Contents · Read and write</b> izni ver. Anahtar diske
+                    kaydedilmez.{" "}
+                    <a
+                      href="https://github.com/settings/personal-access-tokens/new"
+                      target="_blank"
+                      rel="noreferrer"
+                    >
+                      Anahtar oluştur ↗
                     </a>
-                    . Site yayın sırasına alındı.
-                  </>
+                  </p>
+                </div>
+              )}
+            </section>
+          ) : (
+            <section
+              className={view === "preview" ? "adminPreview" : "adminFields"}
+            >
+              {fields.map(({ prefix, value }, i) => {
+                const heading = prefix === "## ",
+                  text = draft[lang][i];
+                if (view === "preview")
+                  return heading ? (
+                    <h2 key={i}>{text}</h2>
+                  ) : (
+                    <p key={i}>
+                      {prefix}
+                      {formatted(text)}
+                    </p>
+                  );
+                return (
+                  <div className={heading ? "heading" : ""} key={i}>
+                    <label htmlFor={"field" + i}>
+                      {heading
+                        ? "Bölüm başlığı"
+                        : prefix
+                          ? prefix + " adım"
+                          : "Metin"}
+                    </label>
+                    {text !== value && (
+                      <button
+                        disabled={!!busy}
+                        onClick={() =>
+                          setDraft(
+                            draft.map((a, l) =>
+                              l === lang
+                                ? a.map((v, j) => (j === i ? value : v))
+                                : a,
+                            ),
+                          )
+                        }
+                      >
+                        Geri al
+                      </button>
+                    )}
+                    <textarea
+                      rows={
+                        heading
+                          ? 1
+                          : Math.min(
+                              10,
+                              Math.max(2, Math.ceil(text.length / 78)),
+                            )
+                      }
+                      id={"field" + i}
+                      value={text}
+                      lang={locales[lang].id}
+                      disabled={!!busy}
+                      onChange={(e) => {
+                        const next = e.target.value.replace(/\r?\n/g, " ");
+                        notify("");
+                        warn("");
+                        setDraft(
+                          draft.map((a, l) =>
+                            l === lang
+                              ? a.map((v, j) => (j === i ? next : v))
+                              : a,
+                          ),
+                        );
+                      }}
+                    />
+                  </div>
+                );
+              })}
+            </section>
+          )}
+          <footer>
+            {error && (
+              <div role="alert">
+                {error}{" "}
+                {error.includes("Eski taslağı") && (
+                  <a
+                    download={id + ".json"}
+                    href={
+                      "data:application/json;charset=utf-8," +
+                      encodeURIComponent(localStorage.getItem(key(id)) || "")
+                    }
+                  >
+                    İndir
+                  </a>
                 )}
               </div>
-              {confirmPublish && (
-                <p>Bu değişiklik {locale.label} rehberini yayına gönderir.</p>
-              )}
-              <button
-                className="button button--primary"
-                disabled={!dirty || busy}
-                onClick={() => {
-                  if (!confirmPublish) {
-                    setConfirmPublish(true);
-                    setPreview(true);
-                    return;
-                  }
-                  void run(async () => {
-                    validateBlocks(originalBlocks, blocks);
-                    const source = blocks.join("");
-                    const result = await saveGuide(
-                      guide,
-                      source,
-                      title,
-                      token.trim(),
-                    );
-                    setGuide({ ...guide, source, sha: result.content.sha });
-                    setBlocks(splitGuide(source));
-                    setCommit(result.commit.html_url);
-                    setConfirmPublish(false);
-                  });
-                }}
-              >
-                {busy
-                  ? "Kaydediliyor…"
-                  : confirmPublish
-                    ? "Yayını Onayla"
-                    : "Değişiklikleri Yayımla"}
-              </button>
+            )}
+            <div>
+              <label>
+                <input
+                  type="checkbox"
+                  checked={sync}
+                  disabled={!!busy || view === "review"}
+                  onChange={(e) => setSync(e.target.checked)}
+                />{" "}
+                Türkçe değişiklikleri İngilizce ve Almancaya çevir
+              </label>
+              <div role="status">
+                {busy ||
+                  saved ||
+                  (dirty
+                    ? "Taslak bu tarayıcıda saklanır."
+                    : "Düzenlemeye başlamak için bir metne tıkla.")}{" "}
+                {saved.startsWith("Kaydedildi") && (
+                  <a href={"https://github.com/" + repository + "/actions"}>
+                    Yayını izle
+                  </a>
+                )}
+              </div>
             </div>
-          </section>
-        )}
-        {error && (
-          <p className="adminError" role="alert">
-            {error}
-          </p>
-        )}
+            {view === "review" ? (
+              <button
+                className="send"
+                disabled={!!busy || (!local && !token.trim()) || need}
+                onClick={send}
+              >
+                Yayını Onayla
+              </button>
+            ) : (
+              <button
+                className="send"
+                disabled={!dirty || !!busy}
+                onClick={review}
+              >
+                {need ? "Çevir ve incele" : "Değişiklikleri incele"}
+              </button>
+            )}
+          </footer>
+        </article>
       </main>
     </Layout>
   );

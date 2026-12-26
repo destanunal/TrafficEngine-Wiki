@@ -14,125 +14,166 @@ export const locales = [
     folder: "i18n/de/docusaurus-plugin-content-docs/current",
   },
 ] as const;
-type Locale = (typeof locales)[number];
 
-async function api<T>(path: string, token: string, body?: object): Promise<T> {
-  const response = await fetch(apiRoot + path, {
-    method: body ? "PUT" : "GET",
-    headers: {
-      Accept: "application/vnd.github+json",
-      Authorization: "Bearer " + token,
-      "X-GitHub-Api-Version": "2022-11-28",
-      ...(body && { "Content-Type": "application/json" }),
-    },
-    cache: "no-store",
-    body: body && JSON.stringify(body),
+export function parse(source: string) {
+  const lines = source.split("\n");
+  const fields: { line: number; prefix: string; value: string }[] = [];
+  let front = true;
+  lines.forEach((s, line) => {
+    if (front) {
+      if (line && s === "---") front = false;
+      return;
+    }
+    if (!s.trim() || /^\s*(?:<|import |export )/.test(s)) return;
+    const prefix = s.match(/^(## |\d+\. |- )/)?.[0] || "";
+    fields.push({ line, prefix, value: s.slice(prefix.length) });
   });
-  if (!response.ok) {
-    const status = response.status;
-    if (status === 401)
-      throw new Error("GitHub anahtarı geçersiz veya süresi dolmuş.");
-    if (status === 403 || status === 404)
-      throw new Error(
-        "GitHub erişime izin vermedi. Anahtarın wiki deposuna eriştiğini ve Contents yazma iznini kontrol et.",
-      );
-    if (status === 409)
-      throw new Error(
-        "Dosya GitHub’da değişmiş. Metni ayrı bir yere kopyala, sayfayı yeniden aç ve değişiklikleri karşılaştır.",
-      );
-    if (status === 422)
-      throw new Error(
-        "GitHub değişikliği kabul etmedi. Dosya değişmiş olabilir veya main dalında doğrudan yazma sınırlandırılmış olabilir.",
-      );
-    throw new Error("GitHub isteği tamamlanamadı (" + status + ").");
-  }
-  return response.json();
+  return fields;
 }
-
-export async function identify(token: string) {
-  const [account, repo] = await Promise.all([
-    api<{ login: string }>("/user", token),
-    api<{ permissions?: { push: boolean } }>(repoApi, token),
-  ]);
-  if (!repo.permissions?.push)
-    throw new Error("Bu GitHub hesabının wiki deposunda yazma yetkisi yok.");
-  return account.login;
+export function render(source: string, values: string[]) {
+  const lines = source.split("\n");
+  const fields = parse(source);
+  if (values.length !== fields.length) throw Error("Rehber yapısı değişti.");
+  fields.forEach(({ line, prefix, value }, i) => {
+    const next = values[i];
+    if (next === value) return;
+    if (
+      typeof next !== "string" ||
+      !next.trim() ||
+      /[<>{}\r\n]/.test(next) ||
+      /^\s*(?:#|---|import\s|export\s|```)/.test(next) ||
+      /\]\(\s*(?:javascript|data):/i.test(next)
+    )
+      throw Error(
+        line +
+          1 +
+          ". satırı kontrol et. Boş alan, kod veya satır sonu kullanma.",
+      );
+    lines[line] = prefix + next;
+  });
+  return lines.join("\n");
 }
-
-export type Guide = { path: string; source: string; sha: string };
-export async function readGuide(
-  locale: Locale,
+export const pathFor = (id: string, i: number) =>
+  locales[i].folder + "/" + id + ".mdx";
+export const conflict =
+  "Rehber değişmiş. Taslağını kopyalayıp sayfayı yenile ve güncel sürümle karşılaştır.";
+export async function publish(
   id: string,
-  token: string,
-): Promise<Guide> {
-  const path = locale.folder + "/" + id + ".mdx";
-  const file = await api<{ sha: string; content: string; encoding: string }>(
-    repoApi + "/contents/" + path + "?ref=main",
-    token,
-  );
-  if (file.encoding !== "base64")
-    throw new Error("Bu dosya düzenleyicide açılamadı.");
-  const bytes = Uint8Array.from(atob(file.content.replace(/\s/g, "")), (char) =>
-    char.charCodeAt(0),
-  );
-  return { path, source: new TextDecoder().decode(bytes), sha: file.sha };
-}
-
-export async function saveGuide(
-  guide: Guide,
-  source: string,
-  title: string,
+  original: string[],
+  next: string[],
   token: string,
 ) {
-  const bytes = new TextEncoder().encode(source);
-  const content = btoa(
-    Array.from(bytes, (byte) => String.fromCharCode(byte)).join(""),
-  );
-  return api<{ content: { sha: string }; commit: { html_url: string } }>(
-    repoApi + "/contents/" + guide.path,
-    token,
-    {
-      message: "Update wiki guide: " + title,
-      sha: guide.sha,
-      branch: "main",
-      content,
-    },
-  );
-}
-
-export function splitGuide(source: string) {
-  const frontMatter = /^---\r?\n[\s\S]*?\r?\n---\r?\n/.exec(source)?.[0] ?? "";
-  return [
-    frontMatter,
-    ...source
-      .slice(frontMatter.length)
-      .split(/(\r?\n[ \t]*\r?\n(?:[ \t]*\r?\n)*)/),
-  ];
-}
-
-export function blockKind(text: string) {
-  if (!text.trim() || /^(---|import\s|export\s|<|```)/.test(text.trimStart()))
-    return "fixed";
-  if (/^## .+$/.test(text.trim())) return "heading";
-  return "text";
-}
-
-export function validateBlocks(original: string[], updated: string[]) {
-  for (const [i, block] of original.entries()) {
-    if (block === updated[i]) continue;
-    const kind = blockKind(block);
-    const next = updated[i].trim();
-    if (
-      kind === "fixed" ||
-      !next ||
-      /[{}<>]/.test(next) ||
-      (kind === "heading"
-        ? !/^## [^\r\n]+$/.test(next)
-        : /(^|\n)(?:#|---|import\s|export\s|```)/.test(next))
-    ) {
-      throw new Error(
-        "Bir alan boş veya desteklenmeyen biçim içeriyor. Mevcut başlıkları koru ve metinde HTML ya da kod kullanma.",
+  async function request(
+    path: string,
+    body?: object,
+    method = body ? "POST" : "GET",
+  ) {
+    const res = await fetch(apiRoot + repoApi + path, {
+      headers: {
+        Authorization: "Bearer " + token,
+        "Content-Type": "application/json",
+      },
+      method,
+      body: body && JSON.stringify(body),
+      cache: "no-store",
+      redirect: "error",
+    });
+    if (!res.ok)
+      throw Error(
+        [409, 422].includes(res.status)
+          ? conflict
+          : res.status === 401
+            ? "Anahtar geçersiz veya süresi dolmuş."
+            : "GitHub işlemi reddetti (" +
+              res.status +
+              "). TrafficEngine-Wiki için Contents yazma iznini kontrol et.",
       );
+    return res.json();
+  }
+  const head = await request("/commits/main");
+  const tree = await Promise.all(
+    next.map(async (content, i) => {
+      const path = pathFor(id, i);
+      const file = await request("/contents/" + path + "?ref=" + head.sha);
+      if (
+        new TextDecoder()
+          .decode(Uint8Array.from(atob(file.content), (s) => s.charCodeAt(0)))
+          .replaceAll("\r", "") !== original[i]
+      )
+        throw Error(conflict);
+      return { path, content, mode: "100644", type: "blob" };
+    }),
+  );
+  const snapshot = await request("/git/trees", {
+    base_tree: head.commit.tree.sha,
+    tree,
+  });
+  const commit = await request("/git/commits", {
+    message: "Update guide: " + id,
+    parents: [head.sha],
+    tree: snapshot.sha,
+  });
+  await request(
+    "/git/refs/heads/main",
+    { sha: commit.sha, force: false },
+    "PATCH",
+  );
+  return commit.sha as string;
+}
+
+type Engine = {
+  translate: (text: string) => Promise<string>;
+  destroy: () => void;
+};
+type Factory = {
+  create: (options: {
+    sourceLanguage: string;
+    targetLanguage: string;
+  }) => Promise<Engine>;
+};
+export async function translateChanges(
+  original: string[][],
+  draft: string[][],
+) {
+  const factory = (window as unknown as { Translator?: Factory }).Translator;
+  if (!factory)
+    throw Error(
+      "Otomatik çeviri için güncel masaüstü Chrome kullan. Dilersen dil sekmelerinden elle düzenleyebilirsin.",
+    );
+  const engines: Engine[] = [];
+  const result = draft.map((values) => values.slice());
+  try {
+    const jobs = [
+      ["tr", "en"],
+      ["en", "de"],
+    ].map(async ([sourceLanguage, targetLanguage]) => {
+      const engine = await factory.create({ sourceLanguage, targetLanguage });
+      engines.push(engine);
+      return engine;
+    });
+    const ready = await Promise.allSettled(jobs);
+    if (ready.some((r) => r.status === "rejected"))
+      throw Error(
+        "Chrome dil paketlerini açamadı. İnternet bağlantını ve Chrome çeviri ayarlarını kontrol et.",
+      );
+    const translators = await Promise.all(jobs);
+    for (let i = 0; i < draft[0].length; i++) {
+      if (draft[0][i] === original[0][i]) continue;
+      for (const lang of [1, 2]) {
+        const parts = result[lang - 1][i].split(
+          /(`[^`]+`|\]\([^)]+\)|\*\*|\[|https?:\/\/\S+|Traffic Engine|Minecraft)/g,
+        );
+        for (let j = 0; j < parts.length; j += 2) {
+          const text = parts[j].trim();
+          if (!/\p{L}/u.test(text)) continue;
+          const translated = await translators[lang - 1].translate(text);
+          parts[j] = parts[j].replace(text, () => translated.trim());
+        }
+        result[lang][i] = parts.join("");
+      }
     }
+    return result;
+  } finally {
+    engines.forEach((e) => e.destroy());
   }
 }

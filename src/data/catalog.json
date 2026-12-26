@@ -1,5 +1,5 @@
 {
-  "version": "2.6",
+  "version": "2.6.1",
   "entries": [
     {
       "id": "asphalt",
@@ -250,7 +250,7 @@
         "Haltestellen-Glaspanel"
       ],
       "model": "minecraft:block/block",
-      "state": 84,
+      "state": 120,
       "color": false
     },
     {
@@ -264,7 +264,7 @@
         "Linkes Haltestellen-Endteil"
       ],
       "model": "minecraft:block/block",
-      "state": 84,
+      "state": 120,
       "color": false
     },
     {
@@ -278,7 +278,7 @@
         "Rechtes Haltestellen-Endteil"
       ],
       "model": "minecraft:block/block",
-      "state": 84,
+      "state": 120,
       "color": false
     },
     {
@@ -292,7 +292,7 @@
         "Haltestellenbank"
       ],
       "model": "trafficengine:block/bus_shelter/bench",
-      "state": 20,
+      "state": 32,
       "color": false
     },
     {
@@ -306,7 +306,7 @@
         "Haltestellen-Schiebetür"
       ],
       "model": "minecraft:block/block",
-      "state": 48,
+      "state": 24,
       "color": false
     },
     {

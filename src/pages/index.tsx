@@ -102,7 +102,7 @@ export default function Home() {
             <div className="eyebrow">
               <i /> TRAFFIC ENGINE <span>/</span>{" "}
               {t("OFFICIAL WIKI", "RESMÎ WİKİ", "OFFIZIELLES WIKI")}{" "}
-              <span>v{release.latestModVersion}</span>
+              <span>v{release.version}</span>
             </div>
             <h1>
               {t("Build your city,", "Şehrini", "Baue deine Stadt")}{" "}
@@ -185,7 +185,7 @@ export default function Home() {
             </section>
             <section>
               <h2>
-                {t("New in", "Yenilikler", "Neu in")} v{release.latestModVersion}
+                {t("New in", "Yenilikler", "Neu in")} v{release.version}
               </h2>
               <article className="releaseHighlights">
                 <div className="highlight">
