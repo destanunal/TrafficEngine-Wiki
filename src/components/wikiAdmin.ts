@@ -131,6 +131,7 @@ type Factory = {
     targetLanguage: string;
   }) => Promise<Engine>;
 };
+let germanFirst = false;
 export async function translateChanges(
   original: string[][],
   draft: string[][],
@@ -143,20 +144,37 @@ export async function translateChanges(
   const engines: Engine[] = [];
   const result = draft.map((values) => values.slice());
   try {
-    const jobs = [
+    // Chrome consumes the first click when downloading a language pack.
+    // Open the missing German pack first on the next click.
+    const pairs = [
       ["tr", "en"],
       ["en", "de"],
-    ].map(async ([sourceLanguage, targetLanguage]) => {
-      const engine = await factory.create({ sourceLanguage, targetLanguage });
-      engines.push(engine);
-      return engine;
-    });
-    const ready = await Promise.allSettled(jobs);
-    if (ready.some((r) => r.status === "rejected"))
-      throw Error(
-        "Chrome dil paketlerini açamadı. İnternet bağlantını ve Chrome çeviri ayarlarını kontrol et.",
-      );
-    const translators = await Promise.all(jobs);
+    ];
+    const translators: Engine[] = [];
+    for (const i of germanFirst ? [1, 0] : [0, 1]) {
+      const [sourceLanguage, targetLanguage] = pairs[i];
+      try {
+        const engine = await factory.create({ sourceLanguage, targetLanguage });
+        translators[i] = engine;
+        engines.push(engine);
+      } catch (error) {
+        if (
+          i === 1 &&
+          error instanceof Error &&
+          error.name === "NotAllowedError" &&
+          !germanFirst
+        ) {
+          germanFirst = true;
+          throw Error(
+            "İngilizce hazır. Almanca paketini indirmek için “Çevir ve incele” düğmesine bir kez daha bas.",
+          );
+        }
+        throw Error(
+          "Chrome dil paketini açamadı. Bağlantını kontrol edip tekrar dene.",
+        );
+      }
+    }
+    germanFirst = false;
     for (let i = 0; i < draft[0].length; i++) {
       if (draft[0][i] === original[0][i]) continue;
       for (const lang of [1, 2]) {
@@ -166,7 +184,21 @@ export async function translateChanges(
         for (let j = 0; j < parts.length; j += 2) {
           const text = parts[j].trim();
           if (!/\p{L}/u.test(text)) continue;
-          const translated = await translators[lang - 1].translate(text);
+          const translator = translators[lang - 1];
+          let translated;
+          try {
+            translated = await translator.translate(text);
+          } catch {
+            // A newly downloaded engine can still be starting.
+            await new Promise((resolve) => setTimeout(resolve, 600));
+            try {
+              translated = await translator.translate(text);
+            } catch {
+              throw Error(
+                "Dil paketi henüz hazır olmayabilir. Birkaç saniye sonra “Çevir ve incele” düğmesine tekrar bas.",
+              );
+            }
+          }
           parts[j] = parts[j].replace(text, () => translated.trim());
         }
         result[lang][i] = parts.join("");
