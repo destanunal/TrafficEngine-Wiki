@@ -15,6 +15,11 @@
         "Installation & dependencies",
         "Kurulum ve Bağımlılıklar",
         "Installation und Abhängigkeiten"
+      ],
+      "updates-27": [
+        "New in v2.7",
+        "Yenilikler v2.7",
+        "Neu in v2.7"
       ]
     }
   },

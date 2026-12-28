@@ -189,44 +189,9 @@ export default function Home() {
               </h2>
               <article className="releaseHighlights">
                 <div className="highlight">
-                  <img
-                    width="58"
-                    height="58"
-                    loading="lazy"
-                    src={root + "icons/bus_shelter_bench.png"}
-                    alt=""
-                  />
                   <div>
-                    <Link to={url("shelter")}>{titles.shelter[l]} →</Link>
-                    <p>
-                      {t(
-                        "Sit on shelter benches, which now align correctly next to corner glass. Fixed flickering at glass corners, rendering from behind and stray outlines above the glass.",
-                        "Durak banklarına artık oturabilirsin. Banklar köşe camlarının yanında düzgün hizalanıyor. Köşelerdeki titreme, arkadan bakıldığında oluşan görüntü sorunları ve camın üstünde beliren seçim çizgileri düzeltildi.",
-                        "Auf den Sitzbänken kann man jetzt sitzen. Neben Eckscheiben richten sie sich korrekt aus. Flackern an Glasecken, Darstellungsfehler von hinten und überstehende Auswahlrahmen wurden behoben.",
-                      )}
-                    </p>
-                  </div>
-                </div>
-                <div className="highlight">
-                  <img
-                    src={root + "icons/bus_shelter_door.png"}
-                    width="58"
-                    height="58"
-                    loading="lazy"
-                    alt=""
-                  />
-                  <div>
-                    <Link to={url("bus-stop")}>
-                      {t("Sliding glass doors", "Sürgülü cam kapılar", "Glasschiebetüren")}{" "}
-                      →
-                    </Link>
-                    <p>
-                      {t(
-                        "Press the button to open the slightly taller doors smoothly from the center. The frames fit more closely, the tracks are slimmer, and the button glows green at rest and red while the doors move.",
-                        "Düğmeye basınca biraz daha yüksek olan kapılar ortadan akıcı biçimde iki yana açılıyor. Kasa daha sıkı oturuyor, raylar daha ince ve düğme beklerken yeşil, kapılar hareket ederken kırmızı yanıyor.",
-                        "Per Taster öffnen sich die etwas höheren Türen gleichmäßig von der Mitte aus. Die Rahmen schließen bündiger, die Schienen sind schlanker und der Taster leuchtet im Stillstand grün und während der Bewegung rot.",
-                      )}
-                    </p>
+                    <Link to={url("updates-27")}>{titles["updates-27"][l]} →</Link>
+                    <p>{t("Select route points with right-click and open the planner with Shift + right-click. Add intermediate points for curves, choose the lane count and width, preview the route, and undo the last build if needed. Optional dashed lane dividers and solid edge lines follow the curves and join existing Paint Brush markings. Angled joins fill gaps in the pavement.", "Sağ tıkla rota noktalarını seç, Shift + sağ tıkla planlayıcıyı aç. Viraj için ara noktalar ekle, şerit sayısı ve genişliğini seç, rotayı önizle ve gerekirse son yolu geri al. İsteğe bağlı kesik şerit ve düz kenar çizgileri virajı takip eder ve Boya Fırçası ile yapılmış çizgilere bağlanır. Açılı birleşimlerde kaplama boşlukları doldurulur.", "Setze Wegpunkte per Rechtsklick und öffne den Planer mit Umschalt + Rechtsklick. Zwischenpunkte erzeugen Kurven. Wähle Fahrstreifenanzahl und -breite, prüfe die Vorschau und mache bei Bedarf den letzten Bau rückgängig. Optionale gestrichelte Trennlinien und durchgezogene Randlinien folgen der Kurve und schließen an vorhandene Pinselmarkierungen an. Schräge Anschlüsse schließen Lücken im Belag.")}</p>
                   </div>
                 </div>
               </article>

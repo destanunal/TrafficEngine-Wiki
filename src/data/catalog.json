@@ -1,5 +1,5 @@
 {
-  "version": "2.6.1",
+  "version": "2.7",
   "entries": [
     {
       "id": "asphalt",
@@ -558,7 +558,7 @@
         "Fußgänger-Absperrgitter"
       ],
       "model": "item/temporary_pedestrian_fence",
-      "state": 9,
+      "state": 30,
       "color": false
     },
     {
@@ -1048,7 +1048,7 @@
         "Ausziehbare Scherengitter-Absperrung"
       ],
       "model": "trafficengine:block/retractable_barrier",
-      "state": 14,
+      "state": 24,
       "color": false
     },
     {
