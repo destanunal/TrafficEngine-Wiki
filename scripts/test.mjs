@@ -258,7 +258,9 @@ try {
     }
     await page.locator(".releaseNotesLink").click();
     await page.waitForURL("**/" + locale + "docs/updates-27/");
-    assert.equal(await page.locator("article .markdown h2").count(), 3);
+    const sections = page.locator("article .markdown h2");
+    await sections.nth(2).waitFor({ state: "visible" });
+    assert.equal(await sections.count(), 3);
   }
   await page.setViewportSize({ width: 1430, height: 950 });
   await go("de/docs/construction/");
