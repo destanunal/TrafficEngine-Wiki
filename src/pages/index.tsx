@@ -189,11 +189,86 @@ export default function Home() {
               </h2>
               <article className="releaseHighlights">
                 <div className="highlight">
+                  <img
+                    width="58"
+                    height="58"
+                    loading="lazy"
+                    src={root + "icons/netherite_road_construction_tool.png"}
+                    alt=""
+                  />
                   <div>
-                    <Link to={url("updates-27")}>{titles["updates-27"][l]} →</Link>
-                    <p>{t("Select route points with right-click and open the planner with Shift + right-click. Add intermediate points for curves, choose the lane count and width, preview the route, and undo the last build if needed. Optional dashed lane dividers and solid edge lines follow the curves and join existing Paint Brush markings. Angled joins fill gaps in the pavement.", "Sağ tıkla rota noktalarını seç, Shift + sağ tıkla planlayıcıyı aç. Viraj için ara noktalar ekle, şerit sayısı ve genişliğini seç, rotayı önizle ve gerekirse son yolu geri al. İsteğe bağlı kesik şerit ve düz kenar çizgileri virajı takip eder ve Boya Fırçası ile yapılmış çizgilere bağlanır. Açılı birleşimlerde kaplama boşlukları doldurulur.", "Setze Wegpunkte per Rechtsklick und öffne den Planer mit Umschalt + Rechtsklick. Zwischenpunkte erzeugen Kurven. Wähle Fahrstreifenanzahl und -breite, prüfe die Vorschau und mache bei Bedarf den letzten Bau rückgängig. Optionale gestrichelte Trennlinien und durchgezogene Randlinien folgen der Kurve und schließen an vorhandene Pinselmarkierungen an. Schräge Anschlüsse schließen Lücken im Belag.")}</p>
+                    <Link to={url("construction")}>
+                      {titles.construction[l]} →
+                    </Link>
+                    <p>
+                      {t(
+                        "Plan straight and curved roads with waypoints. Set width, preview the route, and add lane and edge lines as you build.",
+                        "Rota noktalarıyla düz ve virajlı yollar planla. Genişliği ayarla, önizle ve yolu döşerken şerit ile kenar çizgilerini ekle.",
+                        "Plane gerade Straßen und Kurven mit Wegpunkten. Lege die Breite fest, prüfe die Vorschau und baue Trenn- und Randlinien gleich mit.",
+                      )}
+                    </p>
                   </div>
                 </div>
+                <div className="highlight">
+                  <img
+                    width="58"
+                    height="58"
+                    loading="lazy"
+                    src={root + "icons/pedestrian_railing.png"}
+                    alt=""
+                  />
+                  <div>
+                    <Link to={url("street")}>
+                      {t(
+                        "Barriers & railings",
+                        "Bariyerler ve Korkuluklar",
+                        "Absperrungen und Geländer",
+                      )}{" "}
+                      →
+                    </Link>
+                    <p>
+                      {t(
+                        "Connect safety barriers to walls and fences, walk between folded scissor barriers, and paint railing sections separately.",
+                        "Güvenlik bariyerlerini duvar ve çitlerle birleştir, katlı makas bariyerlerin arasından geç ve korkuluk bölümlerini ayrı ayrı boya.",
+                        "Verbinde Schutzgitter mit Mauern und Zäunen, gehe zwischen gefalteten Scherensperren hindurch und streiche Geländerteile einzeln.",
+                      )}
+                    </p>
+                  </div>
+                </div>
+                <div className="highlight">
+                  <img
+                    width="58"
+                    height="58"
+                    loading="lazy"
+                    src={root + "icons/street_lamp.png"}
+                    alt=""
+                  />
+                  <div>
+                    <Link
+                      to={
+                        url("updates-27") +
+                        ["#performance", "#performans", "#leistung"][l]
+                      }
+                    >
+                      {t("Performance", "Performans", "Leistung")} →
+                    </Link>
+                    <p>
+                      {t(
+                        "Road placement and lighting updates are spread out, and identical road markings share geometry in memory.",
+                        "Yol döşeme işi tiklere dağıtılıyor, aydınlatma güncellemeleri toplu işleniyor ve aynı çizgiler bellekte geometriyi paylaşıyor.",
+                        "Der Straßenbau verteilt die Arbeit auf mehrere Ticks, Beleuchtungsänderungen werden gebündelt und gleiche Markierungen teilen sich Geometrie.",
+                      )}
+                    </p>
+                  </div>
+                </div>
+                <Link className="releaseNotesLink" to={url("updates-27")}>
+                  {t(
+                    "Read the full release notes",
+                    "Tüm yenilikleri oku",
+                    "Alle Neuerungen lesen",
+                  )}{" "}
+                  →
+                </Link>
               </article>
             </section>
           </div>

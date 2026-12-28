@@ -941,12 +941,22 @@ dialog img {
   gap: 14px;
   padding: 16px 0;
 }
+.releaseHighlights .highlight:not(:has(> img)) {
+  grid-template-columns: minmax(0, 1fr);
+}
 .releaseHighlights .highlight + .highlight {
   border-top: 1px solid var(--line);
+}
+.releaseHighlights .releaseNotesLink {
+  display: block;
+  border-top: 1px solid var(--line);
+  padding: 12px 0;
+  text-align: center;
 }
 .news .highlight img {
   float: none;
   margin: 0;
+  object-fit: contain;
 }
 .news .highlight p:last-child {
   margin-bottom: 0;

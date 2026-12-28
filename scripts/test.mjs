@@ -244,8 +244,25 @@ try {
       /(?:\.svg|data:image\/svg\+xml)/,
     );
   }
+  for (const locale of ["", "tr/", "de/"]) {
+    await go(locale);
+    for (const width of [1430, 375]) {
+      await page.setViewportSize({ width, height: 900 });
+      const news = page.locator(".releaseHighlights");
+      assert.equal(await news.locator(".highlight").count(), 3);
+      const card = await news.boundingBox();
+      for (const text of await news.locator(".highlight > div").all()) {
+        const box = await text.boundingBox();
+        assert(box.width > card.width * 0.58, locale + " " + width);
+      }
+    }
+    await page.locator(".releaseNotesLink").click();
+    await page.waitForURL("**/" + locale + "docs/updates-27/");
+    assert.equal(await page.locator("article .markdown h2").count(), 3);
+  }
+  await page.setViewportSize({ width: 1430, height: 950 });
   await go("de/docs/construction/");
-  assert.match(await el(".caption").innerText(), /Endpunkte/);
+  assert.match(await el("article").innerText(), /Kurve · ab 3 Punkten/);
   await go("tr/admin/");
   assert.equal(
     await el('meta[name="robots"]').getAttribute("content"),

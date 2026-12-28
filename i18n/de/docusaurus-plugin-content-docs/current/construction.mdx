@@ -2,12 +2,23 @@
 title: "Straßenbauwerkzeug"
 ---
 
-import Kit, {Figure} from "@site/src/components/Kit"
+import Kit from "@site/src/components/Kit"
 
-<Kit ids="netherite_road_construction_tool asphalt asphalt_slope"/>
+<Kit ids="netherite_road_construction_tool asphalt asphalt_slope concrete concrete_slope"/>
 
-<Figure file="construction" alt="Straßenbau zwischen A und B"/>
+## Route in der Welt festlegen
 
-## Straßenbau
+1. Halte das Straßenbauwerkzeug und rechtsklicke auf den Boden entlang der Straßenmitte. Setze die Punkte der Reihe nach vom Start bis zum Ziel. Nutze zwei Punkte für eine gerade Straße und mindestens drei für eine sanfte Kurve.
+2. Öffne den **Straßenplaner** mit Umschalt + Rechtsklick. Rechtsklicke auf einen Punkt in der Vorschau, um ihn zu entfernen. Mit **Letzten löschen** oder **Route löschen** kannst du größere Änderungen vornehmen. Kehre zum Setzen neuer Punkte in die Welt zurück.
 
-Setze Wegpunkte per Rechtsklick und öffne den Planer mit Umschalt + Rechtsklick. Zwischenpunkte erzeugen Kurven. Wähle Fahrstreifenanzahl und -breite, prüfe die Vorschau und mache bei Bedarf den letzten Bau rückgängig. Optionale gestrichelte Trennlinien und durchgezogene Randlinien folgen der Kurve und schließen an vorhandene Pinselmarkierungen an. Schräge Anschlüsse schließen Lücken im Belag.
+## Breite, Höhe und Markierungen festlegen
+
+1. Wähle die Zahl der Fahrstreifen, die Blöcke pro Spur und den Straßenbelag. Für eine schmale Straße mit Gegenverkehr eignen sich zwei Spuren mit je drei Blöcken. Zusammen ergibt das eine Breite von sechs Blöcken.
+2. Wähle **Gerade Abschnitte** oder **Kurve · ab 3 Punkten**. Nutze **Höhe · Punkten folgen** für eine Steigung oder **Eben · Höhe des ersten Punkts** für eine ebene Straße.
+3. Schalte **Markierungen** für gestrichelte Trennlinien und durchgezogene Randlinien ein. Sie folgen dem Straßenverlauf und können an passende [Pinselmarkierungen](./lines.mdx) anschließen. Prüfe in der Vorschau, wie die Straße an den vorhandenen Belag anschließt, besonders bei schrägen Anschlüssen.
+
+## Bauen, prüfen und rückgängig machen
+
+1. Prüfe die Route und den Materialbedarf. Nimm im Überlebensmodus die gewählten Straßenblöcke und Schrägenschichten mit. Prüfe beim Bauen über vorhandenen Blöcken die Einstellung zum Ersetzen von Blöcken. Ist sie aus, bleiben Hindernisse stehen.
+2. Wähle **Straße bauen** und behalte das Werkzeug bis zum Ende in der Hand. Um den letzten Bau mit diesem Werkzeug rückgängig zu machen, öffne den Planer in derselben Dimension erneut und wähle **Straße rückgängig**. Halte das Gebiet geladen und ändere die Straße vorher nicht.
+3. Ist die Route ungültig, prüfe die Dimension der Punkte und das Gefälle. Eine Route kann höchstens 32 Punkte haben. Standardmäßig sind 256 Blöcke horizontale Routenlänge und 21 Blöcke Gesamtbreite erlaubt. Server können die Längen- und Breitenlimits anpassen.

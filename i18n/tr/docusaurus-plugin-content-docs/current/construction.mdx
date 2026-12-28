@@ -2,12 +2,23 @@
 title: "Yol Yapım Aracı"
 ---
 
-import Kit, {Figure} from "@site/src/components/Kit"
+import Kit from "@site/src/components/Kit"
 
-<Kit ids="netherite_road_construction_tool asphalt asphalt_slope"/>
+<Kit ids="netherite_road_construction_tool asphalt asphalt_slope concrete concrete_slope"/>
 
-<Figure file="construction" alt="A ve B arasında yol yapımı"/>
+## Rotayı dünyada belirle
 
-## Yol Yapımı
+1. Yol Yapım Aracı elindeyken yolun orta hattındaki zemine sağ tıkla. Noktaları başlangıçtan bitişe doğru sırayla koy. Düz yol için iki, yumuşak bir viraj için en az üç nokta seç.
+2. Shift + sağ tıkla **Yol planlayıcı** ekranını aç. Bir noktayı düzeltmek için önizlemedeki işaretine sağ tıkla. Daha kapsamlı değişiklikler için **Son noktayı sil** veya **Rotayı temizle** seçeneklerini kullan. Yeni noktalar eklemek için dünyaya dön.
 
-Sağ tıkla rota noktalarını seç, Shift + sağ tıkla planlayıcıyı aç. Viraj için ara noktalar ekle, şerit sayısı ve genişliğini seç, rotayı önizle ve gerekirse son yolu geri al. İsteğe bağlı kesik şerit ve düz kenar çizgileri virajı takip eder ve Boya Fırçası ile yapılmış çizgilere bağlanır. Açılı birleşimlerde kaplama boşlukları doldurulur.
+## Genişliği, yüksekliği ve çizgileri ayarla
+
+1. Şerit sayısını, şerit başına blok sayısını ve yol malzemesini seç. Dar bir çift yönlü yol için üçer blokluk iki şerit dene. Toplam yol genişliği altı blok olur.
+2. **Düz parçalar** veya **Viraj · 3 nokta veya daha fazla** seçeneğini seç. Eğimli yol için **Yükseklik · Noktaları izle**, düz zemin için **Düz · İlk noktanın seviyesi** seçeneğini kullan.
+3. Kesik şerit ayırıcıları ve kesintisiz kenar çizgileri için **Çizgiler** ayarını aç. Bu çizgiler virajı izler ve uyumlu [Boya Fırçası çizgileriyle](./lines.mdx) birleşebilir. Yol mevcut kaplamaya bağlanırken, özellikle açılı birleşimlerde, önizlemeyi kontrol et.
+
+## İnşa et, kontrol et ve geri al
+
+1. Rotayı ve malzeme sayılarını incele. Hayatta Kalma modunda seçtiğin yol bloklarını ve eğim katmanlarını hazırla. Mevcut blokların üzerine yol yapacaksan **Blokları Değiştir** ayarını kontrol et. Ayar kapalıysa engel oluşturan bloklar yerinde kalır.
+2. **Yolu yap** düğmesine bas ve inşaat bitene kadar aracı elinde tut. Bu araçla yaptığın son yolu geri almak için aynı boyutta planlayıcıyı yeniden açıp **Yolu geri al** düğmesine bas. Bölgeyi yüklü tut ve geri almadan önce yolu değiştirme.
+3. Rota geçersizse noktaların aynı boyutta ve eğimin yeterince yumuşak olduğunu kontrol et. Bir rotada en fazla 32 nokta olabilir. Varsayılan sınırlar yatay rota uzunluğunda 256, toplam yol genişliğinde 21 bloktur. Sunucular uzunluk ve genişlik sınırlarını ayarlayabilir.

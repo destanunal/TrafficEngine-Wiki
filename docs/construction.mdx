@@ -2,12 +2,23 @@
 title: "Road Construction Tool"
 ---
 
-import Kit, {Figure} from "@site/src/components/Kit"
+import Kit from "@site/src/components/Kit"
 
-<Kit ids="netherite_road_construction_tool asphalt asphalt_slope"/>
+<Kit ids="netherite_road_construction_tool asphalt asphalt_slope concrete concrete_slope"/>
 
-<Figure file="construction" alt="Road construction between A and B"/>
+## Set the route in the world
 
-## Road Construction
+1. With the Road Construction Tool in hand, right-click the ground along the road’s centerline. Click in driving order, from the start to the end. Use two points for a straight road and at least three for a smooth curve.
+2. Shift + right-click to open the **Road planner**. To correct a point, right-click its marker in the preview. Use **Remove last** or **Clear route** to make broader changes. Return to the world to add points.
 
-Select route points with right-click and open the planner with Shift + right-click. Add intermediate points for curves, choose the lane count and width, preview the route, and undo the last build if needed. Optional dashed lane dividers and solid edge lines follow the curves and join existing Paint Brush markings. Angled joins fill gaps in the pavement.
+## Set the width, height and markings
+
+1. Choose the number of lanes, the blocks per lane and the road material. For a small two-way street, try two lanes of three blocks each. The total width is six blocks.
+2. Choose **Straight segments** or **Curve · 3 or more points**. Choose **Height · Follow points** for a slope or **Flat · First point height** for a level road.
+3. Turn on **Road markings** for dashed lane dividers and solid edge lines. They follow curves and can join compatible [Paint Brush markings](./lines.mdx). Check the preview where the road meets existing pavement, especially at an angle.
+
+## Build, check and undo
+
+1. Inspect the route and the material counts. In Survival, bring the selected road blocks and slope layers. Check **Replace Blocks** before building over existing blocks. When it is off, the planner leaves obstructing blocks in place.
+2. Select **Build road** and keep the tool in hand until construction finishes. To revert the last build made with this tool, reopen the planner in the same dimension and select **Undo road**. Keep the route loaded and avoid editing it before undoing.
+3. If the route is invalid, check that the points are in the same dimension and the slope is gentle enough. A route can have at most 32 points. The default limits are 256 blocks of horizontal route length and 21 blocks of total width. Servers can configure the length and width limits.

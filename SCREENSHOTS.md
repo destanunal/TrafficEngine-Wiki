@@ -8,13 +8,13 @@ Aşağıdaki üç görsel [Traffic Engine galerisinden](https://www.curseforge.c
 
 ## 2.6 geliştirme istemcisinde çekilen ekranlar
 
-12 Aralık 2026 tarihinde ayrı bir yaratıcı dünyada F2 ile alınan İngilizce ekranlar iki dilde ortak kullanılır. Açıklama noktaları çevrilmiştir. On ana menünün tamamı için görüntü vardır. Aşağıdaki adımlar yeniden çekim içindir.
+12 Aralık 2026 tarihinde ayrı bir yaratıcı dünyada F2 ile alınan İngilizce ekranlar iki dilde ortak kullanılır. Açıklama noktaları çevrilmiştir. Yol planlayıcısının 2.7 ekranı yeniden çekilecek. Aşağıdaki adımlar yeni çekimler içindir.
 
 Kararlı sürümle temiz bir yaratıcı dünya açın. Sohbeti kapatın, arayüz ölçeğini okunur seçin. F2 ile çekin. EN ve TR için oyun dilini değiştirin. Profilin screenshots klasöründen PNG alın. Sunucu adı ve oyuncu bilgilerini kontrol edin.
 
 | Dosya kökü | Görüntüye ulaşma |
 | --- | --- |
-| construction | Yol yapım aracıyla iki yüzeye, sonra havaya sağ tıklayın. Malzemeler ve önizleme görünsün. |
+| construction | 2.7’de Yol Yapım Aracıyla üç rota noktası seçip Shift + sağ tıkla planlayıcıyı açın. Rota, malzemeler ve çizgi ayarı görünsün. Mevcut 2.6 ekranı rehberden kaldırıldı. |
 | controller, schedule | Kontrolcüye anahtarla sağ tıklayın. Program düzenleyicisini de iki yönle çekin. |
 | stencil | Fırçayla havaya sağ tıklayıp özel çizimi açın. Kalem ve PNG içe aktarımı görünsün. |
 | workbench, parking, catalogue | Levha çalışma masasına katalog yerleştirin. Artı ile şekil seçip çizim ekranını açın. |
