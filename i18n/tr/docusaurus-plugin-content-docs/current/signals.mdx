@@ -2,22 +2,20 @@
 title: "Lambalar ve Semboller"
 ---
 
-import Kit, {Figure} from "@site/src/components/Kit"
+import Kit from "@site/src/components/Kit"
 
 <Kit ids="traffic_light horizontal_traffic_light double_traffic_light wrench"/>
 
-<Figure file="signals" alt="Lambalar ve semboller"/>
-
 ## Doğru yüzü ayarla
 
-Dikey lambayı şeridin yanına veya yatay lambayı üstüne yerleştir. Yaklaşım yönünden gövdeye eğilmeden anahtarla sağ tıkla. Çift taraflı lambada tıkladığın yüz seçilir. Bağımsız ayar ve bağlantı için karşı yüzden tekrarla.
+Şeridin yanına dikey, üzerine yatay lamba yerleştir. Araçların geldiği taraftan lambanın gövdesine eğilmeden İngiliz anahtarıyla sağ tıkla. Çift taraflı lambada tıkladığın yüz açılır. Diğer yüzün ayar ve bağlantıları için karşı taraftan tekrarla.
 
-## Genel ve sinyaller
+## Yerleşimi ve sembolleri seç
 
-Genel bölümünde bir ile dört arasında lamba seç. Üç lambayla düz oku dene, geri sayım için sayacı aç. Canlı önizleme dizilimi gösterir. Sinyaller bölümünde yuvaları tek tek seç. Geçitte yaya veya bisiklet simgesi kullan ve kırmızıyla yeşil yuvaları kontrol et.
+Standart dikey trafik lambasının Genel bölümünde **Standart**, **3+1 sol**, **3+1 sağ** ve **2+2** yerleşimleri bulunur. Yan oklu ana sinyal için 3+1, iki lamba çifti için 2+2 kullan. Yan lamba veya sağ ikili ayrı fazda çalışacaksa Kontrol bölümünde ona ayrı kontrolcü ID’si ver.
 
-Özel simge ekleme düğmesi çizim düzenleyicisini açar. Okun çizgileri arasında boşluk bırak. Yoğun çizimler uzaktan dolu görünebilir. Önizlemeyi kontrol et, Tamam ile onayla ve birkaç blok öteden bak.
+Standart yerleşimde lamba sayısını ve geri sayımın gösterilip gösterilmeyeceğini seç. Sinyaller bölümünden her yuvayı düzenle ve önizlemeye bak. Yaya simgesi lambaları otomatik olarak kırmızı ve yeşile geçirir. Yaya geri sayımının rakamları ortada gösterilir. Özel ok çizerken çizgiler arasında boşluk bırak ve sonucu birkaç blok öteden kontrol et.
 
-## Kontrol
+## Kontrol modunu seç
 
-Sabit mod tek sinyali korur. Kendi programı yerel bir sıra çalıştırır. Trafik ışığı kontrolcüsü modunda bağlantı ve eşleşen kimlik gerekir. Sayaç zamanlanmış değişimlerde işe yarar. Bir yüz sabit kalırsa bağlantıyı yenilemeden önce modunu kontrol et.
+Sabit mod seçilen sinyali tutar. Kendi programı yerel bir sıra çalıştırır. Trafik lambası kontrolcüsü modu bağlı kontrolcüyü ve eşleşen ID’yi izler. Geri sayım sabit kalırsa süreli bir fazın çalıştığını kontrol et. Sinyali izleyen LED modülleri için [LED direkleri](./poles.mdx) ve [geçit lambaları](./crossing.mdx) rehberlerine bak.

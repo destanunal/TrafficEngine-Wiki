@@ -4,14 +4,22 @@ title: "Yaya Geçidi Ekle"
 
 import Kit from "@site/src/components/Kit"
 
-<Kit ids="paint_brush traffic_light traffic_light_linker traffic_light_request_button"/>
+<Kit ids="paint_brush traffic_light crossing_light traffic_light_linker traffic_light_request_button"/>
 
-## Geçidi düzenle
+## Geçidi koru
 
-[Örnek kavşakta](./intersection.mdx) kuzey–güney yoluna geçit boya. İki kaldırıma da yaya lambası baksın. Anahtarla yaya simgesini ve uzaktan kontrolü seç. Yürüme yolunu kesen hareket 1 olduğu için bu kimliği gir. İki lambayı kontrolcüye bağla.
+[Örnek kavşakta](./intersection.mdx) kuzey–güney yoluna yaya geçidi çiz. İki kaldırıma da bakan birer yaya lambası koy. İngiliz anahtarıyla lamba ayarlarını açıp yaya simgesini seç. Lamba otomatik olarak kırmızı ve yeşile geçer. Kontrolcü modunda, yaya yoluyla çakışan araç yönü için ID 1’i gir. İki lambayı da kontrolcüye bağla.
 
-Listelenen çakışan araç kimliklerinden biri yeşilken yaya lambası kırmızı olmalı. Geçidi kesen diğer dönüşlerin kimliklerini ekle. İki kaldırımdan çevrimi izle. Bisiklet yolu için bisiklet simgesi ve kendi çakışma listesiyle tekrarla.
+Geçitle çakışan başka dönüşler varsa onların ID’lerini de ekle. Listelenen araç yönlerinden biri yeşilken yaya lambası kırmızı olmalı. Döngüyü iki kaldırımdan da kontrol et. Bisiklet yolu için bisiklet simgesini ve o yolla çakışan yönleri kullan.
 
-## Çevrim talep et
+## Yaya geçidi zemin lambalarını ekle
 
-Program tetikleyicisini istek üzerine çalışacak şekilde ayarla. Erişilebilir yere istek düğmesi koy. Bağlayıcı kaydını temizle, bağlama modunda önce programı yöneten bloğa sonra düğmeye sağ tıkla. Ortak örnekte kontrolcüyü, yerel programda lambayı seç. Düğmeye basıp sırayı izle. İstek ayarlanan diziyi başlatır, yeşil beklemeden önce ilk faza bak.
+1. Kaldırım kenarına bir Yaya Geçidi Zemin Lambası koy. İngiliz anahtarıyla sağ tıkla ve **Kare lamba**, **Yuvarlak lamba**, **Kesintisiz şerit** veya **Kenar şeridi** seçeneklerinden birini seç. Parlaklığı ve yaya lambasındaki çakışan yönlerle aynı ID’leri ayarla.
+2. Kontrolcü modunu seç. Bağlayıcıyla önce kontrolcüye, sonra zemin lambasına sağ tıkla. Ayarları devralmaları için diğer lambaları ayarladığın modüle bitişik yerleştir. Şeritler köşeleri takip edebilir. Birbirinden ayrı her sıranın ilk lambasını ayrı ayarla ve bağla.
+3. Zemin lambalarıyla yaya lambalarını bir tam döngü boyunca izle. Bir sıranın rengi farklıysa kontrolcü bağlantısını ve çakışan yön ID’lerini kontrol et.
+
+## Geçiş talebi gönder
+
+Programın tetikleyicisini **Talep Üzerine** yap. Bağlayıcıdaki eski kaynağı temizleyip bağlama modunu seç. Önce program sahibine, sonra düğmeye sağ tıkla. Ortak program için kontrolcüyü, kendi programı olan lamba için lambayı kullan.
+
+Düğmeye bas. Onay halkası 1,25 saniye yanar. Ekran yayalara yeşil yanana kadar bekleme, yeşilden sonra geçiş göstergesini vurgular. Talep en erken beş saniye sonra başlar. Ortak kontrolcü uygun sarı geçişini beklediği için yoğun bir kavşakta süre daha uzun olabilir. Araçların ayarlanan sarı süresini ve yeşile dönüşünü de izle.

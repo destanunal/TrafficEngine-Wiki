@@ -2,19 +2,20 @@
 title: "Ampeln und Signalsymbole"
 ---
 
-import Kit, {Figure} from "@site/src/components/Kit"
+import Kit from "@site/src/components/Kit"
 
 <Kit ids="traffic_light horizontal_traffic_light double_traffic_light wrench"/>
 
-<Figure file="signals" alt="Ampeln und Signalsymbole"/>
-
 ## Die richtige Seite einstellen
-Platziere eine senkrechte Ampel neben der Fahrspur oder eine waagerechte darüber. Stelle dich an die Zufahrt und rechtsklicke das Gehäuse mit dem Schraubenschlüssel, ohne zu schleichen. Bei zweiseitigen Ampeln entscheidet die angeklickte Fläche. Wiederhole den Vorgang auf der Gegenseite für unabhängige Einstellungen.
 
-## Allgemeines und Signale
-Wähle unter „Allgemein“ eine bis vier Lampen. Teste drei Lampen mit einem Geradeauspfeil und aktiviere für den Countdown den Timer. In der Vorschau siehst du die Anordnung. Unter „Signale“ wählst du einzelne Lampen. Verwende an einem Überweg ein Fußgänger- oder Fahrradsymbol und prüfe Rot und Grün.
+Setze eine senkrechte Ampel an den Fahrbahnrand oder eine waagerechte über die Spur. Rechtsklicke das Gehäuse von der Zufahrt aus mit dem Schraubenschlüssel, ohne zu schleichen. Bei einer doppelseitigen Ampel öffnet sich die angeklickte Seite. Stelle die Gegenseite separat ein und verbinde sie bei Bedarf.
 
-Öffne über „Eigenes Symbol hinzufügen“ den Zeicheneditor. Lass zwischen Strichen Abstand. Dichte Muster können aus der Entfernung wie eine ausgefüllte Fläche aussehen. Prüfe die Vorschau, bestätige und kontrolliere das Ergebnis von der anderen Straßenseite.
+## Gehäuse und Symbole wählen
 
-## Steuerung
-„Statisch“ hält einen Zustand. Ein eigener Zeitplan läuft lokal. Die Ampelsteuerung benötigt eine verknüpfte Steuerung und eine passende ID. Ein Countdown benötigt einen zeitgesteuerten Zustandswechsel. Bleibt eine Seite unverändert, kontrolliere zuerst ihren Modus.
+Bei der normalen senkrechten Ampel findest du unter Allgemein neben Standard die Varianten **3+1 links**, **3+1 rechts** und **2+2**. Nutze 3+1 für ein Hauptsignal mit seitlichem Pfeil und 2+2 für zwei Signalpaare. Vergib unter Steuerung bei Bedarf eine eigene Steuerungs-ID für das Seitensignal oder das rechte Paar.
+
+Wähle im Standardgehäuse die Lampenzahl und ob ein Countdown angezeigt wird. Bearbeite die Plätze unter Signale und prüfe die Vorschau. Das Fußgängersymbol schaltet automatisch auf Rot und Grün um. Die Zahlen des Fußgänger-Countdowns stehen mittig. Lass bei eigenen Pfeilen Platz zwischen den Strichen und prüfe sie aus mehreren Blöcken Entfernung.
+
+## Steuerungsmodus wählen
+
+Statisch hält das gewählte Signal. Der eigene Zeitplan führt eine lokale Folge aus. Die Ampelsteuerung folgt einer verbundenen Steuerung mit passender ID. Steht der Countdown still, prüfe, ob eine Phase mit Zeitangabe läuft. LED-Module, die einem Signal folgen, findest du unter [LED-Masten](./poles.mdx) und [Überweglichtern](./crossing.mdx).

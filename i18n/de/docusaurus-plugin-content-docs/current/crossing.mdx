@@ -4,12 +4,22 @@ title: "Einen Fußgängerüberweg bauen"
 
 import Kit from "@site/src/components/Kit"
 
-<Kit ids="paint_brush traffic_light traffic_light_linker traffic_light_request_button"/>
+<Kit ids="paint_brush traffic_light crossing_light traffic_light_linker traffic_light_request_button"/>
 
-## Den Überweg absichern
-Male einen Überweg über die Nord-Süd-Straße der [Beispielkreuzung](./intersection.mdx). Setze an jeden Gehweg eine Fußgängerampel. Wähle mit dem Schraubenschlüssel das Fußgängersymbol und die externe Steuerung. Trage ID 1 ein, da diese Fahrbewegung den Gehweg kreuzt. Verbinde beide Ampeln mit der Steuerung.
+## Den Überweg sichern
 
-Bei Grün für eine eingetragene Fahrzeugrichtung muss die Fußgängerampel rot anzeigen. Ergänze IDs weiterer kreuzender Bewegungen. Prüfe den Ablauf von beiden Gehwegen aus. Für einen Radweg wiederholst du das mit dem Fahrradsymbol und einer eigenen Liste von Konflikten.
+Markiere an der [Beispielkreuzung](./intersection.mdx) einen Überweg über die Nord-Süd-Straße. Stelle je eine Fußgängerampel zum Gehweg hin auf. Öffne die Ampel mit dem Schraubenschlüssel. Das Fußgängersymbol stellt sie automatisch auf Rot und Grün um. Trage im Steuerungsmodus die ID 1 für die kreuzende Fahrzeugrichtung ein. Verbinde beide Ampeln mit der Steuerung.
 
-## Einen Ablauf anfordern
-Stelle im Zeitplan den Auslöser auf „Bei Anforderung“. Platziere eine Anforderungstaste in Reichweite. Leere die Quelle im Verbindungswerkzeug, wähle „Verbinden“ und rechtsklicke zuerst den Besitzer des Zeitplans und dann die Taste. Das kann die gemeinsame Steuerung oder eine Ampel mit eigenem Plan sein. Drücke die Taste und beobachte die erste Phase.
+Ergänze die IDs weiterer kreuzender Abbiegespuren. Sobald eine dieser Richtungen Grün hat, muss die Fußgängerampel Rot zeigen. Prüfe den Zyklus von beiden Gehwegen aus. Nutze am Radweg das Fahrradsymbol und die dort kreuzenden Richtungen.
+
+## Bodenleuchten am Überweg ergänzen
+
+1. Setze ein Überweglicht an die Gehwegkante. Rechtsklicke es mit dem Schraubenschlüssel und wähle **Quadratisches Licht**, **Rundes Licht**, **Durchgehender Streifen** oder **Randstreifen**. Passe die Helligkeit an und verwende dieselben Konflikt-IDs wie an der Fußgängerampel.
+2. Wähle den Steuerungsmodus. Rechtsklicke mit dem Verbindungswerkzeug zuerst auf die Steuerung, dann auf das Bodenlicht. Setze weitere Module daneben, damit sie die Einstellungen übernehmen. Streifen können um Ecken führen. Richte das erste Modul jeder getrennten Reihe einzeln ein und verbinde es.
+3. Beobachte Bodenlichter und Fußgängerampeln über einen ganzen Zyklus. Zeigt eine Reihe eine andere Farbe, prüfe die Verbindung und die Konflikt-IDs.
+
+## Überweg anfordern
+
+Stelle den Auslöser auf **Auf Anfrage**. Leere die Quelle am Verbindungswerkzeug, wähle Verbinden und rechtsklicke zuerst den Besitzer des Zeitplans, dann den Taster. Verwende die Steuerung für einen gemeinsamen Zeitplan oder die Ampel für ihren eigenen Zeitplan.
+
+Drücke den Taster. Der Bestätigungsring leuchtet 1,25 Sekunden. Die Anzeige hebt das Wartesignal hervor, bis die Fußgänger Grün haben, und wechselt dann zur Gehanzeige. Die Anforderung startet frühestens nach fünf Sekunden. Eine gemeinsame Steuerung wartet auf den passenden Gelbübergang, sodass es länger dauern kann. Prüfe auch das eingestellte Gelbintervall und die Rückkehr zu Grün.

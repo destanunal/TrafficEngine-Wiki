@@ -4,12 +4,14 @@ title: "Düz ve Kavisli Direkler"
 
 import Kit from "@site/src/components/Kit"
 
-<Kit ids="traffic_pole_base traffic_sign_post curved_traffic_pole horizontal_traffic_light"/>
+<Kit ids="traffic_pole_base traffic_sign_post curved_traffic_pole double_curved_traffic_pole illuminated_pole led_curved_traffic_pole led_double_curved_traffic_pole"/>
 
-## Bordürden başla
+## Düz veya kavisli direği yerleştir
 
-Bordürün yanına direk tabanı koy ve direk parçalarını üst üste diz. Yüksekliği yoldan kontrol et. Uygun taban veya tavan desteğini ayarlamak için direkte İngiliz anahtarı kullan. Levhayı yaklaşan trafiğe bakan tarafa tak.
+Bordürün yanına ya da [Yol Ayırıcı Ada](./roads.mdx) üstüne direk tabanını koy ve düz parçaları üst üste diz. Uygun destekleri ayarlamak için direğe İngiliz anahtarıyla tıkla. Tek kavisli kolu yerleştirirken şeride bak. Çift taraflı kavisli kolu yerleştirirken yol boyunca bak ki iki kol yana uzansın. Yerleştirmeden önce yukarıda ve iki yanda boşluk bırak. Lambayı aşağı bakan uçlardan birine tak.
 
-## Şeride uzan
+## LED’leri ayarla ve bağla
 
-Mevcut direğin üzerine şeride doğru boşluk bırakarak kavisli kolu yerleştir. Kol 1,5 blok yükselir ve üç blok uzanır. Lambayı aşağı bakan uca tak. Yerleşim reddedilirse üst sıra dâhil altı hücrenin tamamını kontrol et.
+1. Düz veya kavisli LED direğe İngiliz anahtarıyla sağ tıkla. **İnce şerit** ya da **Kalın şerit** seç. Parlaklığı %20 ile %100 arasında ayarla. **Senkronizasyon** bölümünde **Araç** veya **Yaya** seç.
+2. Kontrol bölümünde trafik lambası kontrolcüsü modunu seç. Araç için yön ID’sini, yaya için geçişle çakışan araç yönünün ID’sini gir. Ayarları onayla, ardından [Bağlayıcıyla](./controller.mdx) önce kontrolcüye, sonra LED parçalarından birine sağ tıkla. Bir tam döngü izle.
+3. Bağlı LED direkler ayarları ve kontrolcü bağlantısını paylaşır. Farklı yönleri izlemeleri gerekiyorsa ayrı gruplar kur. Ayarlanmış bir direğin yanına eklenen parça ayarları devralır. Uyumlu direk tabanları ve lamba destekleri LED şeridini birleşim boyunca devam ettirir. Zemin lambaları için [yaya geçidi rehberine](./crossing.mdx) bak.

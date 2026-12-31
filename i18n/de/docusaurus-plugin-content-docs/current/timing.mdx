@@ -18,3 +18,7 @@ Stelle die Gelbdauer ein und wähle Rot + Gelb, Gelb oder Keiner für den Überg
 
 ## Eigene Phasen
 Wähle für eine einzelne Ampel unter „Steuerung“ einen eigenen Zeitplan. Lege Einträge mit Farbe und Dauer an und kontrolliere die Reihenfolge. Teste Rot für 8, Grün für 6 und Gelb für 2 Sekunden. Prüfe die Wiederholung vor einem externen Auslöser. Unabhängige Abläufe können zeitversetzt beginnen. Nutze zur Synchronisation eine gemeinsame [Steuerung](./controller.mdx).
+
+## Fahrzeugzyklus zwischen Anforderungen
+
+Im Modus **Auf Anfrage** laufen Fahrzeugphasen und Countdowns weiter, während der Überweg wartet. Nach einer Anforderung wartet die Steuerung mindestens fünf Sekunden und nutzt anschließend einen passenden Gelbübergang im Fahrzeugzyklus. Prüfe die Gelbdauer und den Übergang zurück zu Grün im Zeitplan. Teste [Taster und Überweg](./crossing.mdx) gemeinsam.

@@ -87,8 +87,13 @@ const workflow = git(
   "show",
   release.workflow + ":.github/workflows/release.yml",
 );
-assert.match(workflow, /RELEASE_CHANNEL:\s*release\b/);
-assert(workflow.includes("RELEASE_VERSION: " + release.version + "\n"));
+const usesDispatchInputs =
+  workflow.includes("RELEASE_CHANNEL: ${{ inputs.channel }}") &&
+  workflow.includes("RELEASE_VERSION: ${{ inputs.version }}");
+if (!usesDispatchInputs) {
+  assert.match(workflow, /RELEASE_CHANNEL:\s*release\b/);
+  assert(workflow.includes("RELEASE_VERSION: " + release.version + "\n"));
+}
 {
   const res = await fetch(
     "https://api.github.com/repos/destanunal/TrafficEngine/actions/runs/" +
@@ -98,6 +103,35 @@ assert(workflow.includes("RELEASE_VERSION: " + release.version + "\n"));
   const run = await res.json();
   assert.equal(run.head_sha, release.workflow);
   assert.equal(run.conclusion, "success");
+  if (usesDispatchInputs) {
+    // The public run has no channel field for workflow_dispatch. Review the
+    // release settings and exact source checkouts in the job logs before pinning.
+    assert.equal(run.event, "workflow_dispatch");
+    const jobsResponse = await fetch(run.jobs_url);
+    assert(jobsResponse.ok);
+    const { jobs } = await jobsResponse.json();
+    assert(
+      jobs.some(
+        (job) =>
+          job.name === "Check release settings" && job.conclusion === "success",
+      ),
+    );
+    for (const distribution of [
+      "1.20.1 fabric",
+      "1.20.1 forge",
+      "1.21.1 fabric",
+      "1.21.1 neoforge",
+    ]) {
+      assert(
+        jobs.some(
+          (job) =>
+            job.name.endsWith("Upload " + distribution + " to curseforge") &&
+            job.conclusion === "success",
+        ),
+        distribution,
+      );
+    }
+  }
   for (const [mc, sha] of Object.entries(release.sources)) {
     const list = await fetch(
       "https://api.github.com/repos/destanunal/TrafficEngine/commits?sha=mc-" +
@@ -173,8 +207,10 @@ for (const file of ["Blocks", "Items"]) {
     const group = ([
       [/bus_shelter/, "shelter"],
       [/linker|controller|request_button/, "controller"],
+      [/crossing_light$/, "crossing"],
       [/traffic_light/, "signals"],
       [/warning_light/, "warning"],
+      [/^traffic_island$/, "roads"],
       [/street_lamp|tube_lamp/, "lamps"],
       [/blueprint/, "blueprint"],
       [/sign_post|pole/, "poles"],

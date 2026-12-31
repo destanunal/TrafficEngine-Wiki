@@ -4,12 +4,14 @@ title: "Straight & curved poles"
 
 import Kit from "@site/src/components/Kit"
 
-<Kit ids="traffic_pole_base traffic_sign_post curved_traffic_pole horizontal_traffic_light"/>
+<Kit ids="traffic_pole_base traffic_sign_post curved_traffic_pole double_curved_traffic_pole illuminated_pole led_curved_traffic_pole led_double_curved_traffic_pole"/>
 
-## Start at the curb
+## Place a straight or curved pole
 
-Set a pole base beside the curb and stack pole sections. Check the height from street level. Use the wrench on the post to adjust eligible footing or ceiling supports. Mount a sign on the side that faces approaching traffic.
+Start with a pole base beside the curb or on a [Traffic Island](./roads.mdx) and stack straight sections. Use a wrench on a post to adjust eligible supports. Face the lane before placing a single curved arm. For a double curved arm, face along the road so the two arms extend sideways. Clear the space above and on both sides before placement. Attach a signal to a downward tip.
 
-## Reach over a lane
+## Configure and link the LEDs
 
-Place a curved arm on an existing pole with open space toward the lane. The arm rises 1.5 blocks and reaches three blocks out. Attach the signal to the downward tip. Check the whole six-cell footprint for obstacles, including the upper row, if placement is rejected.
+1. Right-click a straight LED pole or a curved LED section with a wrench. Choose **Thin strip** or **Wide strip** and a brightness from 20% to 100%. Under **Follow signal**, choose **Vehicles** or **Pedestrians**.
+2. In Control, select the traffic light controller mode. Enter the vehicle direction ID, or the conflicting vehicle ID for a pedestrian signal. Confirm the settings, then use the [Linker](./controller.mdx) on the controller first and an LED section second. Check one complete cycle.
+3. Connected LED poles share settings and a controller link. Build separate groups if two poles should follow different movements. A section added next to a configured pole inherits its settings. Compatible bases and traffic light supports can carry the strip across a joint. For ground lights, see the [crossing guide](./crossing.mdx).

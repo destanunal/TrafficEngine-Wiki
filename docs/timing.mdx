@@ -21,3 +21,7 @@ Set Yellow duration and choose Red + yellow, Yellow or None for the transition b
 ## Local phases
 
 For a standalone head select Own Schedule in Control and edit its schedule. Add entries, set each color and duration, then check the order. Try red for 8 seconds, green for 6 and yellow for 2. Test a repeating cycle before adding an external trigger. Independent local loops can start at different times. Use one [controller](./controller.mdx) for synchronization.
+
+## Keep vehicles running between requests
+
+A controller set to **On Request** keeps its vehicle cycle and countdowns running while the crossing waits. After a request, it waits at least five seconds and then joins the configured vehicle cycle at an appropriate yellow transition. Check the yellow duration and the transition back to green in the schedule. Test the [request button and crossing](./crossing.mdx) together.

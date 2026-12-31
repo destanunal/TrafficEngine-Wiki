@@ -4,14 +4,22 @@ title: "Add a pedestrian crossing"
 
 import Kit from "@site/src/components/Kit"
 
-<Kit ids="paint_brush traffic_light traffic_light_linker traffic_light_request_button"/>
+<Kit ids="paint_brush traffic_light crossing_light traffic_light_linker traffic_light_request_button"/>
 
 ## Protect the crossing
 
-Paint a crossing across the north–south road in the [example junction](./intersection.mdx). Put a pedestrian head facing each sidewalk. With the wrench choose the pedestrian symbol and remote control. Enter ID 1 because this movement crosses the walking path. Link both heads to the controller.
+Paint a crossing across the north–south road in the [example junction](./intersection.mdx). Put a pedestrian head facing each sidewalk. Open the signal with a wrench and choose the pedestrian symbol to switch to red and green automatically. In controller mode, enter ID 1, the vehicle movement that crosses the walking path. Link both heads to the controller.
 
-When any listed conflicting vehicle ID is green the pedestrian light should be red. Add IDs for other conflicting turns. Check the cycle from both sidewalks. For a cycle path repeat with the bike symbol and its own list of conflicts.
+Add IDs for any other conflicting turns. The pedestrian signal should be red while any listed vehicle direction is green. Check the cycle from both sidewalks. Use the bike symbol and its own conflicts for a cycle path.
+
+## Add ground-level crossing lights
+
+1. Place a Pedestrian Crossing Light Tile at a sidewalk edge. Right-click it with a wrench and select **Square light**, **Round light**, **Continuous strip** or **Edge strip**. Set the brightness and configure the same pedestrian conflicts as on the crossing signal.
+2. Select controller mode, then use the Linker on the controller first and the ground light second. Place more lights next to the configured module to inherit its settings. Strips can follow corners. Set up and link the first module of each disconnected row separately.
+3. Watch the ground lights and pedestrian heads through a full cycle. Check the controller link and conflict IDs if a row shows a different color.
 
 ## Request a cycle
 
-Set the schedule trigger to On Request. Place a request button within reach. Clear the Linker source, select Link and right-click the schedule owner, then the button. Use the controller for the shared example or the traffic light for its own schedule. Press the button and watch the sequence. A request starts the configured sequence, so check the first phase before expecting green.
+Set the schedule trigger to **On Request**. Clear the Linker source, select Link and right-click the schedule owner, then the button. Use the controller for a shared crossing or the traffic light for its own schedule.
+
+Press the button. The ring lights up for 1.25 seconds. The display highlights WAIT until pedestrians have green, then WALK. Allow at least five seconds before the request can start. A shared controller waits for the appropriate yellow transition, so a busy junction can take longer. Watch the vehicles’ configured yellow and return-to-green phases too.

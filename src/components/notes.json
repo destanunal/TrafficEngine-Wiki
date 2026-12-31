@@ -393,5 +393,35 @@
     "Craft with asphalt to add wear. Each use costs one durability.",
     "Asfaltla üretimde kullanarak aşınma ekle. Her işlem bir dayanıklılık harcar.",
     "Kombiniere den Hammer mit Asphalt, um Abnutzung zu erzeugen. Jede Nutzung kostet einen Haltbarkeitspunkt."
+  ],
+  "illuminated_pole": [
+    "Adjust brightness and strip width, then link to a vehicle or pedestrian direction.",
+    "Parlaklığı ve şerit kalınlığını ayarla. Araç ya da yaya sinyaline bağla.",
+    "Helligkeit und Streifenbreite einstellen und mit einem Fahrzeug- oder Fußgängersignal verbinden."
+  ],
+  "led_curved_traffic_pole": [
+    "Reach over one lane with a strip that follows the selected signal.",
+    "Seçilen sinyali izleyen bir LED şeridini şeridin üzerine uzat.",
+    "Führt einen LED-Streifen über eine Spur und folgt dem gewählten Signal."
+  ],
+  "led_double_curved_traffic_pole": [
+    "Two LED arms share the pole’s settings. Leave room on both sides.",
+    "İki LED kolu direğin ayarlarını paylaşır. İki yanda boşluk bırak.",
+    "Zwei LED-Arme teilen die Masteinstellungen. Auf beiden Seiten Platz lassen."
+  ],
+  "double_curved_traffic_pole": [
+    "Leave room for arms and hanging signals on both sides.",
+    "İki tarafta kavisli kollar ve asılı lambalar için boşluk bırak.",
+    "Auf beiden Seiten Platz für Ausleger und hängende Ampeln lassen."
+  ],
+  "crossing_light": [
+    "Pick a ground module and use the same conflicting vehicle IDs as the pedestrian signal.",
+    "Zemin modülünü seç ve yaya lambasıyla aynı çakışan araç yönü ID’lerini kullan.",
+    "Bodenmodul auswählen und dieselben Konflikt-IDs wie an der Fußgängerampel verwenden."
+  ],
+  "traffic_island": [
+    "Place adjacent blocks to join their edges. Mount compatible equipment above.",
+    "Kenarların birleşmesi için blokları bitişik koy. Üstüne uyumlu sokak donanımı yerleştir.",
+    "Blöcke nebeneinandersetzen, um die Kanten zu verbinden. Passende Ausstattung darauf montieren."
   ]
 }

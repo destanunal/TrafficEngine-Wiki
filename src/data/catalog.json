@@ -1,5 +1,5 @@
 {
-  "version": "2.7",
+  "version": "2.8",
   "entries": [
     {
       "id": "asphalt",
@@ -637,9 +637,9 @@
       "helper": false,
       "group": "poles",
       "name": [
-        "Traffic Sign Post",
-        "Trafik Levhası Direği",
-        "Verkehrszeichenmast"
+        "Traffic Pole",
+        "Trafik Direği",
+        "Verkehrsmast"
       ],
       "model": "trafficengine:block/traffic_sign_post",
       "state": 15,
@@ -657,6 +657,48 @@
       ],
       "model": "item/curved_traffic_pole",
       "state": 80,
+      "color": false
+    },
+    {
+      "id": "double_curved_traffic_pole",
+      "block": true,
+      "helper": false,
+      "group": "poles",
+      "name": [
+        "Double Curved Traffic Pole",
+        "Çift Taraflı Kavisli Trafik Direği",
+        "Doppelseitiger Bogenmast"
+      ],
+      "model": "item/double_curved_traffic_pole",
+      "state": 60,
+      "color": false
+    },
+    {
+      "id": "led_curved_traffic_pole",
+      "block": true,
+      "helper": false,
+      "group": "poles",
+      "name": [
+        "Curved LED Traffic Pole",
+        "Ledli Kavisli Trafik Direği",
+        "Gebogener LED-Verkehrsmast"
+      ],
+      "model": "item/led_curved_traffic_pole",
+      "state": 80,
+      "color": false
+    },
+    {
+      "id": "led_double_curved_traffic_pole",
+      "block": true,
+      "helper": false,
+      "group": "poles",
+      "name": [
+        "Double Curved LED Traffic Pole",
+        "Ledli Çift Taraflı Kavisli Trafik Direği",
+        "Doppelseitig gebogener LED-Verkehrsmast"
+      ],
+      "model": "item/led_double_curved_traffic_pole",
+      "state": 60,
       "color": false
     },
     {
@@ -730,6 +772,48 @@
       "color": true
     },
     {
+      "id": "illuminated_pole",
+      "block": true,
+      "helper": false,
+      "group": "poles",
+      "name": [
+        "LED Traffic Pole",
+        "Ledli Trafik Direği",
+        "LED-Verkehrsmast"
+      ],
+      "model": "minecraft:block/block",
+      "state": 472,
+      "color": false
+    },
+    {
+      "id": "crossing_light",
+      "block": true,
+      "helper": false,
+      "group": "crossing",
+      "name": [
+        "Pedestrian Crossing Light Tile",
+        "Yaya Geçidi Zemin Lambası",
+        "Bodenampel für Fußgänger"
+      ],
+      "model": "minecraft:block/block",
+      "state": 56,
+      "color": false
+    },
+    {
+      "id": "traffic_island",
+      "block": true,
+      "helper": false,
+      "group": "roads",
+      "name": [
+        "Traffic Island",
+        "Yol Ayırıcı Ada",
+        "Verkehrsinsel"
+      ],
+      "model": "trafficengine:block/traffic_island/cap_cap",
+      "state": 17,
+      "color": false
+    },
+    {
       "id": "traffic_light",
       "block": true,
       "helper": false,
@@ -740,7 +824,7 @@
         "Ampel"
       ],
       "model": "trafficengine:block/traffic_light/preview",
-      "state": 32,
+      "state": 128,
       "color": true
     },
     {
@@ -795,7 +879,7 @@
         "Trafik Lambası Talep Butonu",
         "Ampel-Anforderungstaster"
       ],
-      "model": "trafficengine:block/traffic_light_request_button",
+      "model": "minecraft:block/block",
       "state": 152,
       "color": false
     },
@@ -1903,6 +1987,26 @@
       ]
     },
     {
+      "file": "crossing_light.json",
+      "type": "minecraft:crafting_shapeless",
+      "grid": [
+        [
+          "minecraft:iron_nugget"
+        ],
+        [
+          "minecraft:redstone"
+        ],
+        [
+          "minecraft:glowstone_dust"
+        ]
+      ],
+      "result": "crossing_light",
+      "count": 1,
+      "loaders": [
+        "common"
+      ]
+    },
+    {
       "file": "curved_traffic_pole.json",
       "type": "minecraft:crafting_shaped",
       "grid": [
@@ -2093,6 +2197,23 @@
       ]
     },
     {
+      "file": "double_curved_traffic_pole.json",
+      "type": "minecraft:crafting_shapeless",
+      "grid": [
+        [
+          "trafficengine:curved_traffic_pole"
+        ],
+        [
+          "trafficengine:curved_traffic_pole"
+        ]
+      ],
+      "result": "double_curved_traffic_pole",
+      "count": 1,
+      "loaders": [
+        "common"
+      ]
+    },
+    {
       "file": "double_traffic_light.json",
       "type": "minecraft:crafting_shapeless",
       "grid": [
@@ -2272,6 +2393,26 @@
       ]
     },
     {
+      "file": "illuminated_pole.json",
+      "type": "minecraft:crafting_shapeless",
+      "grid": [
+        [
+          "trafficengine:traffic_sign_post"
+        ],
+        [
+          "minecraft:redstone"
+        ],
+        [
+          "minecraft:glowstone_dust"
+        ]
+      ],
+      "result": "illuminated_pole",
+      "count": 1,
+      "loaders": [
+        "common"
+      ]
+    },
+    {
       "file": "large_road_direction_sign.json",
       "type": "minecraft:crafting_shaped",
       "grid": [
@@ -2342,6 +2483,40 @@
         ]
       ],
       "result": "large_traffic_display",
+      "count": 1,
+      "loaders": [
+        "common"
+      ]
+    },
+    {
+      "file": "led_curved_traffic_pole.json",
+      "type": "minecraft:crafting_shapeless",
+      "grid": [
+        [
+          "trafficengine:curved_traffic_pole"
+        ],
+        [
+          "trafficengine:illuminated_pole"
+        ]
+      ],
+      "result": "led_curved_traffic_pole",
+      "count": 1,
+      "loaders": [
+        "common"
+      ]
+    },
+    {
+      "file": "led_double_curved_traffic_pole.json",
+      "type": "minecraft:crafting_shapeless",
+      "grid": [
+        [
+          "trafficengine:double_curved_traffic_pole"
+        ],
+        [
+          "trafficengine:illuminated_pole"
+        ]
+      ],
+      "result": "led_double_curved_traffic_pole",
       "count": 1,
       "loaders": [
         "common"
@@ -2920,6 +3095,23 @@
       ],
       "result": "traffic_display",
       "count": 1,
+      "loaders": [
+        "common"
+      ]
+    },
+    {
+      "file": "traffic_island.json",
+      "type": "minecraft:crafting_shapeless",
+      "grid": [
+        [
+          "trafficengine:sidewalk"
+        ],
+        [
+          "trafficengine:concrete_curb"
+        ]
+      ],
+      "result": "traffic_island",
+      "count": 4,
       "loaders": [
         "common"
       ]

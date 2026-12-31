@@ -2,22 +2,20 @@
 title: "Signal heads & symbols"
 ---
 
-import Kit, {Figure} from "@site/src/components/Kit"
+import Kit from "@site/src/components/Kit"
 
 <Kit ids="traffic_light horizontal_traffic_light double_traffic_light wrench"/>
-
-<Figure file="signals" alt="Signal heads & symbols"/>
 
 ## Configure the right face
 
 Place a vertical head beside a lane or a horizontal head above it. Stand on the approach and right-click the housing with a wrench without sneaking. On a double-sided head the hit selects the face. Repeat from the opposite side for independent settings and links.
 
-## General and Signals
+## Choose the housing and symbols
 
-In General choose one to four lamps. Try three with the straight arrow, then switch Timer on for a countdown. The live preview shows the arrangement. Signals lets you select each slot. For a crossing use a pedestrian or bike icon and check the red and green slots.
+In General, the standard vertical traffic light offers **3+1 Left**, **3+1 Right** and **2+2** in addition to Standard. Use 3+1 for a main signal with a side arrow and 2+2 for two pairs. Open Control to give the side lamp or right pair a separate controller ID when it needs its own phase.
 
-Add Custom Icon opens the drawing editor. Keep a clear gap between arrow strokes. A dense drawing can look filled from the far side of the road. Check the preview, confirm with Done, then inspect from several blocks away.
+With the Standard housing, choose the lamp count and whether to show a countdown. Use Signals to edit each slot and preview the result. Selecting the pedestrian symbol switches to red and green automatically and the pedestrian countdown is centered. For a custom icon, leave a visible gap between arrow strokes and inspect it from several blocks away.
 
-## Control
+## Choose a control mode
 
-Static holds a signal. Own Schedule runs a local sequence. Traffic Light Controller uses a linked controller and matching ID. A timer needs a changing timed state to be useful. If a face stays fixed, check its mode before rewiring.
+Static holds the chosen signal. Own Schedule runs a local sequence. Traffic Light Controller follows a linked controller and matching ID. If the countdown stays fixed, check whether a timed state is active. For LED modules that follow a signal, see [LED poles](./poles.mdx) and [crossing lights](./crossing.mdx).

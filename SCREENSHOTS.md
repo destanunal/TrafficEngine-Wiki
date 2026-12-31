@@ -6,6 +6,12 @@ Aşağıdaki üç görsel [Traffic Engine galerisinden](https://www.curseforge.c
 - [Boya fırçası](https://media.forgecdn.net/attachments/2174/816/pbm-png.png) → static/brush.png
 - [Trafik lambası](https://media.forgecdn.net/attachments/2174/900/2026-11-06_16-39-44-png.png) → static/signals.png
 
+## Yeniden çekilecek ekranlar
+
+- 2.8 trafik lambası ayarlarında Genel bölümünü, 3+1 veya 2+2 yerleşimini ve ayrı ID ayarını kaydedin. Önceki arayüz görseli lamba rehberinden kaldırıldı.
+- Kavisli bir LED direğin şerit, parlaklık ve senkronizasyon seçeneklerini çekin. Yaya geçidi zemin lambası için modül seçimini ve geçidin bitmiş hâlini ayrıca kaydedin.
+- Talep düğmesini bekleme, onay halkası ve geçiş göstergesi durumlarında çekin.
+
 ## 2.6 geliştirme istemcisinde çekilen ekranlar
 
 12 Aralık 2026 tarihinde ayrı bir yaratıcı dünyada F2 ile alınan İngilizce ekranlar iki dilde ortak kullanılır. Açıklama noktaları çevrilmiştir. Yol planlayıcısının 2.7 ekranı yeniden çekilecek. Aşağıdaki adımlar yeni çekimler içindir.

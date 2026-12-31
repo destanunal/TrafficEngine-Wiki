@@ -1,10 +1,10 @@
 {
-  "version": "2.7",
+  "version": "2.8",
   "channel": "release",
-  "run": 52210286282,
-  "workflow": "5be605ea467f44b5e57b13e820a7f17cb43c1ace",
+  "run": 52894739063,
+  "workflow": "beafedd5263749a93e9d19e95c73ff609788cde7",
   "sources": {
-    "1.21.1": "710b8566896123b25d4a542e13d19daf573170e5",
-    "1.20.1": "5be605ea467f44b5e57b13e820a7f17cb43c1ace"
+    "1.21.1": "7d7702b346d906ca1c2f501088603199d77cc90e",
+    "1.20.1": "beafedd5263749a93e9d19e95c73ff609788cde7"
   }
 }

@@ -18,14 +18,20 @@ for (const run of runs.workflow_runs) {
       .content,
     "base64",
   ).toString();
-  if (
-    !/RELEASE_CHANNEL:\s*release\b/.test(workflow) ||
-    !workflow.includes("RELEASE_VERSION: " + m[1] + "\n")
-  )
-    continue;
+  const fixedRelease =
+    /RELEASE_CHANNEL:\s*release\b/.test(workflow) &&
+    workflow.includes("RELEASE_VERSION: " + m[1] + "\n");
+  const dispatchRelease =
+    run.event === "workflow_dispatch" &&
+    workflow.includes("RELEASE_CHANNEL: ${{ inputs.channel }}") &&
+    workflow.includes("RELEASE_VERSION: ${{ inputs.version }}");
+  if (!fixedRelease && !dispatchRelease) continue;
+
+  const current = JSON.parse(fs.readFileSync("release.json"));
+  const reviewed = current.run === run.id && current.channel === "release";
   const candidate = {
     version: m[1],
-    channel: "release",
+    channel: fixedRelease || reviewed ? "release" : null,
     run: run.id,
     workflow: run.head_sha,
     sources: {},
@@ -45,8 +51,11 @@ for (const run of runs.workflow_runs) {
     assert.equal(properties.match(/mod_version\s*=\s*(\S+)/)[1], m[1]);
     candidate.sources[mc] = commit.sha;
   }
-  const current = JSON.parse(fs.readFileSync("release.json"));
   console.log(run.html_url, JSON.stringify(candidate, null, 2));
+  if (dispatchRelease && !reviewed)
+    console.warn(
+      "Verify the release channel and exact source checkouts in the publication job logs before pinning this candidate.",
+    );
   if (JSON.stringify(candidate) !== JSON.stringify(current))
     console.warn(
       "Review the source commits against the publication before changing release.json.",

@@ -4,6 +4,8 @@ import fs from "node:fs";
 import path from "node:path";
 import assert from "node:assert/strict";
 const base = process.env.WIKI_BASE || "/TrafficEngine-Wiki/";
+const catalogue = JSON.parse(fs.readFileSync("src/data/catalog.json", "utf8"));
+const blockCount = catalogue.entries.filter((entry) => entry.block).length;
 const server = http.createServer((req, res) => {
   let p = decodeURIComponent(new URL(req.url, "http://localhost").pathname);
   const file = path.resolve(
@@ -140,8 +142,14 @@ try {
       /#c:nuggets\/iron/,
     );
     await go(lang + "docs/blocks/");
-    assert.equal(await page.locator(".tiles a img").count(), 84);
-    for (const part of ["boom_barrier_part", "led_device_part"]) {
+    assert.equal(await page.locator(".tiles a img").count(), blockCount);
+    for (const part of [
+      "boom_barrier_part",
+      "led_device_part",
+      "crossing_light",
+      "led_double_curved_traffic_pole",
+      "traffic_island",
+    ]) {
       const card = el('.tiles a[href$="=' + part + '"]');
       assert.doesNotMatch(await card.innerText(), /_/);
       await card.locator("img").evaluate((img) => {
@@ -257,10 +265,15 @@ try {
       }
     }
     await page.locator(".releaseNotesLink").click();
-    await page.waitForURL("**/" + locale + "docs/updates-27/");
+    await page.waitForURL("**/" + locale + "docs/updates-28/");
     const sections = page.locator("article .markdown h2");
     await sections.nth(2).waitFor({ state: "visible" });
     assert.equal(await sections.count(), 3);
+    await go(locale + "docs/crossing/");
+    await page
+      .locator('article a[href*="id=crossing_light"]')
+      .first()
+      .waitFor();
   }
   await page.setViewportSize({ width: 1430, height: 950 });
   await go("de/docs/construction/");

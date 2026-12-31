@@ -193,44 +193,23 @@ export default function Home() {
                     width="58"
                     height="58"
                     loading="lazy"
-                    src={root + "icons/netherite_road_construction_tool.png"}
+                    src={root + "icons/illuminated_pole.png"}
                     alt=""
                   />
                   <div>
-                    <Link to={url("construction")}>
-                      {titles.construction[l]} →
-                    </Link>
-                    <p>
+                    <Link to={url("poles")}>
                       {t(
-                        "Plan straight and curved roads with waypoints. Set width, preview the route, and add lane and edge lines as you build.",
-                        "Rota noktalarıyla düz ve virajlı yollar planla. Genişliği ayarla, önizle ve yolu döşerken şerit ile kenar çizgilerini ekle.",
-                        "Plane gerade Straßen und Kurven mit Wegpunkten. Lege die Breite fest, prüfe die Vorschau und baue Trenn- und Randlinien gleich mit.",
-                      )}
-                    </p>
-                  </div>
-                </div>
-                <div className="highlight">
-                  <img
-                    width="58"
-                    height="58"
-                    loading="lazy"
-                    src={root + "icons/pedestrian_railing.png"}
-                    alt=""
-                  />
-                  <div>
-                    <Link to={url("street")}>
-                      {t(
-                        "Barriers & railings",
-                        "Bariyerler ve Korkuluklar",
-                        "Absperrungen und Geländer",
+                        "LED poles & crossing lights",
+                        "LED Direkler ve Geçit Lambaları",
+                        "LED-Masten und Überweglichter",
                       )}{" "}
                       →
                     </Link>
                     <p>
                       {t(
-                        "Connect safety barriers to walls and fences, walk between folded scissor barriers, and paint railing sections separately.",
-                        "Güvenlik bariyerlerini duvar ve çitlerle birleştir, katlı makas bariyerlerin arasından geç ve korkuluk bölümlerini ayrı ayrı boya.",
-                        "Verbinde Schutzgitter mit Mauern und Zäunen, gehe zwischen gefalteten Scherensperren hindurch und streiche Geländerteile einzeln.",
+                        "Set brightness and strip width, then link the modules to vehicle or pedestrian signals.",
+                        "Parlaklığı ve şerit kalınlığını seç, modülleri araç ya da yaya sinyallerine bağla.",
+                        "Stelle Helligkeit und Streifenbreite ein und verbinde die Module mit Fahrzeug- oder Fußgängersignalen.",
                       )}
                     </p>
                   </div>
@@ -240,28 +219,54 @@ export default function Home() {
                     width="58"
                     height="58"
                     loading="lazy"
-                    src={root + "icons/street_lamp.png"}
+                    src={root + "icons/traffic_light.png"}
                     alt=""
                   />
                   <div>
-                    <Link
-                      to={
-                        url("updates-27") +
-                        ["#performance", "#performans", "#leistung"][l]
-                      }
-                    >
-                      {t("Performance", "Performans", "Leistung")} →
+                    <Link to={url("signals")}>
+                      {t(
+                        "Signal layouts & requests",
+                        "Lamba Yerleşimleri ve Yaya Talepleri",
+                        "Ampelvarianten und Anforderungen",
+                      )}{" "}
+                      →
                     </Link>
                     <p>
                       {t(
-                        "Road placement and lighting updates are spread out, and identical road markings share geometry in memory.",
-                        "Yol döşeme işi tiklere dağıtılıyor, aydınlatma güncellemeleri toplu işleniyor ve aynı çizgiler bellekte geometriyi paylaşıyor.",
-                        "Der Straßenbau verteilt die Arbeit auf mehrere Ticks, Beleuchtungsänderungen werden gebündelt und gleiche Markierungen teilen sich Geometrie.",
+                        "Try the 3+1 and 2+2 layouts. Vehicle signals keep their cycle and timers running between pedestrian requests.",
+                        "3+1 ve 2+2 yerleşimlerini dene. Araç sinyalleri yaya talepleri arasında döngüyü ve geri sayımı sürdürür.",
+                        "Probiere 3+1 und 2+2 aus. Zwischen Überweganforderungen laufen Fahrzeugphasen und Countdowns weiter.",
                       )}
                     </p>
                   </div>
                 </div>
-                <Link className="releaseNotesLink" to={url("updates-27")}>
+                <div className="highlight">
+                  <img
+                    width="58"
+                    height="58"
+                    loading="lazy"
+                    src={root + "icons/traffic_island.png"}
+                    alt=""
+                  />
+                  <div>
+                    <Link to={url("roads")}>
+                      {t(
+                        "Traffic islands & double curved poles",
+                        "Yol Ayırıcı Adalar ve Çift Kavisli Direkler",
+                        "Verkehrsinseln und doppelt gebogene Masten",
+                      )}{" "}
+                      →
+                    </Link>
+                    <p>
+                      {t(
+                        "Join island blocks to form a median. Mount railings and poles, including the new two-armed models.",
+                        "Ada bloklarını birleştirip refüj yap. Üzerine korkuluk ve yeni çift kollu direkleri yerleştir.",
+                        "Verbinde Inselblöcke zum Mittelstreifen und setze Geländer oder Masten mit zwei Armen darauf.",
+                      )}
+                    </p>
+                  </div>
+                </div>
+                <Link className="releaseNotesLink" to={url("updates-28")}>
                   {t(
                     "Read the full release notes",
                     "Tüm yenilikleri oku",
